@@ -7,3 +7,5 @@ data/raw/fide/
 media/video/
 media/audio/
 .venv/
+data/raw/chesscom_pages/
+*.bundle

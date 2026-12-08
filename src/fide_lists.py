@@ -9,7 +9,8 @@ Definitions (FIDE's, not ours):
              previous 12 months. So the Jan 2021 list reflects play during 2020.
 - "new"    = FIDE ID not on the previous January list: earned a first standard rating that year.
 
-Writes data/processed/fide_summary.csv, fide_active_by_fed.csv, fide_active_by_age.csv.
+Writes data/processed/fide_summary.csv, fide_active_by_fed.csv, fide_active_by_age.csv,
+fide_time_controls.csv (standard vs rapid vs blitz).
 """
 from __future__ import annotations
 
@@ -30,14 +31,29 @@ AGE_BANDS = [(0, 11, "under 12"), (12, 17, "12-17"), (18, 29, "18-29"), (30, 49,
 
 def download() -> None:
     RAW.mkdir(parents=True, exist_ok=True)
-    for y in YEARS:
-        name = f"standard_jan{y % 100:02d}frl.zip"
-        if not (RAW / name).exists():
-            urllib.request.urlretrieve(f"https://ratings.fide.com/download/{name}", RAW / name)
+    for kind in ("standard", "rapid", "blitz"):
+        for y in YEARS:
+            name = f"{kind}_jan{y % 100:02d}frl.zip"
+            if not (RAW / name).exists():
+                urllib.request.urlretrieve(f"https://ratings.fide.com/download/{name}", RAW / name)
 
 
-def read_list(year: int) -> pd.DataFrame:
-    with zipfile.ZipFile(RAW / f"standard_jan{year % 100:02d}frl.zip") as z:
+def time_controls() -> None:
+    """Active players per year on the standard, rapid and blitz lists -> fide_time_controls.csv."""
+    rows = []
+    for kind in ("standard", "rapid", "blitz"):
+        prev = None
+        for y in YEARS:
+            d = read_list(y, kind)
+            new = len(d[~d["id"].isin(prev)]) if prev is not None else None
+            rows.append({"list": kind, "activity_year": y - 1, "rated": len(d), "active": int(d["active"].sum()),
+                         "new": new})
+            prev = set(d["id"])
+    pd.DataFrame(rows).to_csv(OUT / "fide_time_controls.csv", index=False)
+
+
+def read_list(year: int, kind: str = "standard") -> pd.DataFrame:
+    with zipfile.ZipFile(RAW / f"{kind}_jan{year % 100:02d}frl.zip") as z:
         lines = z.read(z.namelist()[0]).decode("latin-1").splitlines()
     header = lines[0]
     cols = {"id": "ID Number", "fed": "Fed", "sex": "Sex", "rating": f"JAN{year % 100:02d}", "games": "Gms",
@@ -81,6 +97,7 @@ def main() -> None:
     pd.DataFrame(summary).to_csv(OUT / "fide_summary.csv", index=False)
     pd.concat(by_fed, axis=1).fillna(0).astype(int).to_csv(OUT / "fide_active_by_fed.csv", index_label="fed")
     pd.concat(by_age, axis=1).fillna(0).astype(int).to_csv(OUT / "fide_active_by_age.csv", index_label="age_band")
+    time_controls()
 
 
 if __name__ == "__main__":

@@ -49,3 +49,44 @@ Active rated over-the-board players, by year of play:
 - **Countries diverge.** 2019→2025 active: USA +74%, India +52%, Netherlands +49%, Italy +38%, Poland +36%, France +26%, Spain +18%, Germany +14%; Russia -37% (FIDE sanctions after 2022, a non-pandemic confounder), Iran -21%.
 
 Caveats to check: FIDE rating regulation changes (2024: floor raised to 1400 and ratings below 2000 compressed; initial-rating rules changed) could affect "new" counts and median ratings (new-player median rating jumps 1284 → 1571 in 2024). Need per-capita for country comparisons.
+
+## 2026-12-08 — Variants (Lichess) and in-person time controls (FIDE)
+**Lichess variants** (`data/processed/lichess_variants_monthly.csv`, from database.lichess.org/<variant>/counts.txt). Avg rated games/month, thousands:
+
+| Year | Standard | Chess960 | Crazyhouse | Atomic | Antichess |
+|---|---|---|---|---|---|
+| 2019 | 36,403 | 109 | 155 | 104 | 157 |
+| 2021 | 93,581 | 315 | 325 | 414 | 418 |
+| 2025 | 92,853 | 390 | 280 | 280 | 369 |
+
+- Variants jumped with everything else in 2020-21 and are a small, steady share (~1.6-2% of games since 2019).
+- **Chess960 (Fischer Random) is the only one still growing after 2021**: 328K (2022) → 390K (2025), while standard is flat and other variants fell back. Lead to check: Freestyle Chess events (from 2024) and Chess.com/Lichess promotion. Timing only.
+
+**FIDE rapid and blitz lists** (`data/processed/fide_time_controls.csv`). Active players:
+
+| Year played | Standard | Rapid | Blitz |
+|---|---|---|---|
+| 2019 | 173,542 | 99,684 | 65,293 |
+| 2021 | 149,377 | 85,804 | 51,957 |
+| 2025 | 211,925 | 183,358 | 112,717 |
+| 2019→2025 | +22% | +84% | +73% |
+
+- In person, faster formats grew much more than classical. New rated rapid players (68,797 in 2025) now outnumber new standard players (48,979).
+- **But** rapid and blitz lists were already growing faster before COVID (rapid ~+23%/yr 2015-19, as FIDE rated more rapid events). Post-pandemic rapid growth (~+11%/yr 2019-25) is actually slower than its pre-pandemic pace. Don't present the shift to fast formats as a pandemic effect without this.
+- 2020 has the same inactivity freeze on all three lists (excluded).
+
+## 2026-12-08 — Lichess time controls (sampled)
+`src/lichess_time_controls.py` → `data/processed/lichess_time_controls.csv`. First 40 MB of each January and July file (~130K games each, i.e. the first ~2 hours of the 1st of the month UTC; Jan 1 is New Year's). Same classification rule every year.
+
+Share of rated games, %:
+
+| Sample | Blitz | Bullet | Rapid | Classical | Correspondence |
+|---|---|---|---|---|---|
+| 2019 (avg Jan/Jul) | 47.7 | 35.9 | 12.1 | 3.4 | 0.2 |
+| 2021 | 49.1 | 34.4 | 14.2 | 0.9 | 0.2 |
+| 2025 | 46.9 | 38.2 | 13.5 | 0.5 | 0.1 |
+
+- **The online mix barely moved.** Blitz ~47%, bullet ~36%, rapid ~13% before and after. The boom added players, not a different kind of play.
+- **Online classical shrank** from ~3% to ~0.5% of games after 2019. Correspondence is a rounding error (0.1-0.3%).
+- Contrast with in person, where rapid and blitz grew far faster than classical. Online was always fast; in person is moving toward it.
+- Sample is a few hours at the start of each month: fine for shares and trend, not for absolute counts. Check one month with a full-day or random-offset sample before quoting precise shares.
