@@ -162,7 +162,51 @@ def chesscom_games():
     return save(fig, "09_chesscom_games")
 
 
+def fide_age_groups():
+    """Small multiples, one panel per age group, shared y scale. Active = rating changed or first rating."""
+    import matplotlib.dates as mdates
+    from style import LEFT, RIGHT, TOP, BOTTOM, TICK, LABEL, PX, TEXT, TEXT_2
+
+    k = pd.read_csv(DATA / "fide_active_age_long.csv")
+    k = k[k["age"] >= 0]
+    bins = [0, 10, 14, 18, 25, 35, 50, 65, 200]
+    names = ["0–9", "10–13", "14–17", "18–24", "25–34", "35–49", "50–64", "65+"]
+    k["g"] = pd.cut(k["age"], bins, labels=names, right=False)
+    t = k.groupby(["year", "g"], observed=True)["players"].sum().unstack()
+    t.index = pd.to_datetime(t.index.astype(str) + "-01-01")
+    fig, ax0 = frame("The teenage board",
+                     "Active FIDE-rated players by age group, 2005–2025 (same scale in every panel)",
+                     "FIDE standard rating lists 2005–2026. Active = rating changed during the year, or first rating. "
+                     "List floor lowered 1400→1200 (2009) and →1000 (2012).")
+    ax0.remove()
+    cols, rows, gx, gy = 4, 2, 0.025, 0.09
+    w = (RIGHT - LEFT - gx * (cols - 1)) / cols
+    h = (TOP - BOTTOM - gy * (rows - 1)) / rows
+    top = t.max().max() * 1.15
+    for i, g in enumerate(names):
+        r, c = divmod(i, cols)
+        ax = fig.add_axes([LEFT + c * (w + gx), TOP - (r + 1) * h - r * gy, w, h])
+        pandemic_band(ax, "")
+        s = t[g]
+        ch = (s.iloc[-1] / s[pd.Timestamp("2019-01-01")] - 1) * 100
+        color = IN_PERSON if g in ("14–17", "18–24") else CONTEXT
+        line(ax, s.index, s.values, color, end=False)
+        ax.scatter([s.index[-1]], [s.iloc[-1]], s=(18 * PX) ** 2, color=color, zorder=5, clip_on=False)
+        ax.set_xlim(pd.Timestamp("2005-01-01"), pd.Timestamp("2025-09-01"))
+        ax.xaxis.set_major_locator(mdates.YearLocator(10))
+        ax.xaxis.set_major_formatter(mdates.DateFormatter("%Y"))
+        y_compact(ax, top)
+        ax.yaxis.set_major_locator(__import__("matplotlib.ticker").ticker.FixedLocator([0, 20e3, 40e3]))
+        if c:
+            ax.set_yticklabels([])
+        ax.tick_params(labelsize=(TICK - 4) * PX)
+        ax.text(0, 1.06, g, transform=ax.transAxes, fontsize=LABEL * PX, fontweight="semibold", color=TEXT)
+        ax.text(1, 1.06, f"{compact(s.iloc[-1])} · {ch:+.0f}% vs 2019", transform=ax.transAxes, ha="right",
+                fontsize=(TICK - 4) * PX, color=TEXT if color == IN_PERSON else TEXT_2)
+    return save(fig, "10_fide_age_groups")
+
+
 if __name__ == "__main__":
     for f in (lichess_games, fide_active, fide_new_players, fide_formats, fide_ages, fide_countries,
-              lichess_variants, lichess_time_controls, chesscom_games):
+              lichess_variants, lichess_time_controls, chesscom_games, fide_age_groups):
         print(f())

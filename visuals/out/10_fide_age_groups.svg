@@ -1,0 +1,895 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1382.4pt" height="777.6pt" viewBox="0 0 1382.4 777.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-08T15:28:30.169119</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.4, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 777.6 
+L 1382.4 777.6 
+L 1382.4 0 
+L 0 0 
+z
+" style="fill: #191919"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 124.416 392.688 
+L 368.064 392.688 
+L 368.064 186.624 
+L 124.416 186.624 
+z
+" style="fill: #191919"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 303.181583 392.688 
+L 324.809056 392.688 
+L 324.809056 186.624 
+L 303.181583 186.624 
+z
+" clip-path="url(#padb6698502)" style="fill: #232323"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="fill: #9c9c9c; font: 15.84px 'Inter'; text-anchor: middle" x="183.358932" y="418.2116" transform="rotate(-0 183.358932 418.2116)">2010</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="fill: #9c9c9c; font: 15.84px 'Inter'; text-anchor: middle" x="301.244795" y="418.2116" transform="rotate(-0 301.244795 418.2116)">2020</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_3">
+      <path d="M 124.416 392.688 
+L 368.064 392.688 
+" clip-path="url(#padb6698502)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_4"/>
+     <g id="text_3">
+      <text style="fill: #9c9c9c; font: 15.84px 'Inter'; text-anchor: end" x="110.416" y="398.4498" transform="rotate(-0 110.416 398.4498)">0</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_5">
+      <path d="M 124.416 295.875137 
+L 368.064 295.875137 
+" clip-path="url(#padb6698502)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_6"/>
+     <g id="text_4">
+      <text style="fill: #9c9c9c; font: 15.84px 'Inter'; text-anchor: end" x="110.416" y="301.636937" transform="rotate(-0 110.416 301.636937)">20K</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_7">
+      <path d="M 124.416 199.062275 
+L 368.064 199.062275 
+" clip-path="url(#padb6698502)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_5">
+      <text style="fill: #9c9c9c; font: 15.84px 'Inter'; text-anchor: end" x="110.416" y="204.824075" transform="rotate(-0 110.416 204.824075)">40K</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_4">
+    <path d="M 124.416 392.688 
+L 368.064 392.688 
+" style="fill: none; stroke: #474747; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 124.416 392.552462 
+L 136.19813 392.533099 
+L 147.980261 392.068398 
+L 159.762391 391.719871 
+L 171.576801 391.356823 
+L 183.358932 390.616205 
+L 195.141062 389.90463 
+L 206.923192 388.902617 
+L 218.737603 387.610165 
+L 230.519733 383.423009 
+L 242.301863 376.859097 
+L 254.083994 371.021281 
+L 265.898404 372.357299 
+L 277.680534 372.642897 
+L 289.462665 372.715506 
+L 301.244795 384.850999 
+L 313.059205 385.01074 
+L 324.841335 380.223344 
+L 336.623466 376.704196 
+L 348.405596 370.416201 
+L 360.220006 366.969663 
+" clip-path="url(#padb6698502)" style="fill: none; stroke: #6b6b6b; stroke-width: 4.32; stroke-linecap: round"/>
+   </g>
+   <g id="text_6">
+    <text style="fill: #efefef; font: 600 20.16px 'Inter'; text-anchor: start" x="124.416" y="174.26016" transform="rotate(-0 124.416 174.26016)">0–9</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #9c9c9c; font: 15.84px 'Inter'; text-anchor: end" x="368.064" y="174.26016" transform="rotate(-0 368.064 174.26016)">5.3K · +29% vs 2019</text>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="m481419eccd" d="M 0 6.48 
+C 1.718516 6.48 3.366878 5.797226 4.582052 4.582052 
+C 5.797226 3.366878 6.48 1.718516 6.48 0 
+C 6.48 -1.718516 5.797226 -3.366878 4.582052 -4.582052 
+C 3.366878 -5.797226 1.718516 -6.48 0 -6.48 
+C -1.718516 -6.48 -3.366878 -5.797226 -4.582052 -4.582052 
+C -5.797226 -3.366878 -6.48 -1.718516 -6.48 0 
+C -6.48 1.718516 -5.797226 3.366878 -4.582052 4.582052 
+C -3.366878 5.797226 -1.718516 6.48 0 6.48 
+z
+" style="stroke: #6b6b6b"/>
+    </defs>
+    <g>
+     <use xlink:href="#m481419eccd" x="360.220006" y="366.969663" style="fill: #6b6b6b; stroke: #6b6b6b"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_5">
+    <path d="M 402.624 392.688 
+L 646.272 392.688 
+L 646.272 186.624 
+L 402.624 186.624 
+z
+" style="fill: #191919"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 581.389583 392.688 
+L 603.017056 392.688 
+L 603.017056 186.624 
+L 581.389583 186.624 
+z
+" clip-path="url(#p1e4a9bf74b)" style="fill: #232323"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_3">
+     <g id="line2d_10"/>
+     <g id="text_8">
+      <text style="fill: #9c9c9c; font: 15.84px 'Inter'; text-anchor: middle" x="461.566932" y="418.2116" transform="rotate(-0 461.566932 418.2116)">2010</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_11"/>
+     <g id="text_9">
+      <text style="fill: #9c9c9c; font: 15.84px 'Inter'; text-anchor: middle" x="579.452795" y="418.2116" transform="rotate(-0 579.452795 418.2116)">2020</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_4">
+     <g id="line2d_12">
+      <path d="M 402.624 392.688 
+L 646.272 392.688 
+" clip-path="url(#p1e4a9bf74b)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_13"/>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_14">
+      <path d="M 402.624 295.875137 
+L 646.272 295.875137 
+" clip-path="url(#p1e4a9bf74b)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_15"/>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_16">
+      <path d="M 402.624 199.062275 
+L 646.272 199.062275 
+" clip-path="url(#p1e4a9bf74b)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_17"/>
+    </g>
+   </g>
+   <g id="patch_7">
+    <path d="M 402.624 392.688 
+L 646.272 392.688 
+" style="fill: none; stroke: #474747; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_18">
+    <path d="M 402.624 388.563772 
+L 414.40613 387.876401 
+L 426.188261 384.371775 
+L 437.970391 380.237866 
+L 449.784801 376.694515 
+L 461.566932 370.987397 
+L 473.349062 364.878505 
+L 485.131192 361.248023 
+L 496.945603 354.926143 
+L 508.727733 338.613176 
+L 520.509863 316.181635 
+L 532.291994 296.978804 
+L 544.106404 289.553257 
+L 555.888534 284.543192 
+L 567.670665 278.932886 
+L 579.452795 330.340516 
+L 591.267205 332.078307 
+L 603.049335 312.517268 
+L 614.831466 295.560495 
+L 626.613596 266.54084 
+L 638.428006 245.759959 
+" clip-path="url(#p1e4a9bf74b)" style="fill: none; stroke: #6b6b6b; stroke-width: 4.32; stroke-linecap: round"/>
+   </g>
+   <g id="text_10">
+    <text style="fill: #efefef; font: 600 20.16px 'Inter'; text-anchor: start" x="402.624" y="174.26016" transform="rotate(-0 402.624 174.26016)">10–13</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #9c9c9c; font: 15.84px 'Inter'; text-anchor: end" x="646.272" y="174.26016" transform="rotate(-0 646.272 174.26016)">30K · +29% vs 2019</text>
+   </g>
+   <g id="PathCollection_2">
+    <g>
+     <use xlink:href="#m481419eccd" x="638.428006" y="245.759959" style="fill: #6b6b6b; stroke: #6b6b6b"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_8">
+    <path d="M 680.832 392.688 
+L 924.48 392.688 
+L 924.48 186.624 
+L 680.832 186.624 
+z
+" style="fill: #191919"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 859.597583 392.688 
+L 881.225056 392.688 
+L 881.225056 186.624 
+L 859.597583 186.624 
+z
+" clip-path="url(#p61a5ea6713)" style="fill: #232323"/>
+   </g>
+   <g id="matplotlib.axis_5">
+    <g id="xtick_5">
+     <g id="line2d_19"/>
+     <g id="text_12">
+      <text style="fill: #9c9c9c; font: 15.84px 'Inter'; text-anchor: middle" x="739.774932" y="418.2116" transform="rotate(-0 739.774932 418.2116)">2010</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_20"/>
+     <g id="text_13">
+      <text style="fill: #9c9c9c; font: 15.84px 'Inter'; text-anchor: middle" x="857.660795" y="418.2116" transform="rotate(-0 857.660795 418.2116)">2020</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_6">
+    <g id="ytick_7">
+     <g id="line2d_21">
+      <path d="M 680.832 392.688 
+L 924.48 392.688 
+" clip-path="url(#p61a5ea6713)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_22"/>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_23">
+      <path d="M 680.832 295.875137 
+L 924.48 295.875137 
+" clip-path="url(#p61a5ea6713)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_24"/>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_25">
+      <path d="M 680.832 199.062275 
+L 924.48 199.062275 
+" clip-path="url(#p61a5ea6713)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_26"/>
+    </g>
+   </g>
+   <g id="patch_10">
+    <path d="M 680.832 392.688 
+L 924.48 392.688 
+" style="fill: none; stroke: #474747; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_27">
+    <path d="M 680.832 377.580353 
+L 692.61413 375.987781 
+L 704.396261 370.396838 
+L 716.178391 364.781692 
+L 727.992801 360.642942 
+L 739.774932 354.267815 
+L 751.557062 347.495756 
+L 763.339192 344.06374 
+L 775.153603 339.169849 
+L 786.935733 328.050892 
+L 798.717863 314.995678 
+L 810.499994 302.211539 
+L 822.314404 296.954601 
+L 834.096534 288.619013 
+L 845.878665 280.54482 
+L 857.660795 322.222758 
+L 869.475205 319.395822 
+L 881.257335 287.099051 
+L 893.039466 263.820398 
+L 904.821596 226.378024 
+L 916.636006 213.501913 
+" clip-path="url(#p61a5ea6713)" style="fill: none; stroke: #e76624; stroke-width: 4.32; stroke-linecap: round"/>
+   </g>
+   <g id="text_14">
+    <text style="fill: #efefef; font: 600 20.16px 'Inter'; text-anchor: start" x="680.832" y="174.26016" transform="rotate(-0 680.832 174.26016)">14–17</text>
+   </g>
+   <g id="text_15">
+    <text style="fill: #efefef; font: 15.84px 'Inter'; text-anchor: end" x="924.48" y="174.26016" transform="rotate(-0 924.48 174.26016)">37K · +60% vs 2019</text>
+   </g>
+   <g id="PathCollection_3">
+    <defs>
+     <path id="m61daa235d2" d="M 0 6.48 
+C 1.718516 6.48 3.366878 5.797226 4.582052 4.582052 
+C 5.797226 3.366878 6.48 1.718516 6.48 0 
+C 6.48 -1.718516 5.797226 -3.366878 4.582052 -4.582052 
+C 3.366878 -5.797226 1.718516 -6.48 0 -6.48 
+C -1.718516 -6.48 -3.366878 -5.797226 -4.582052 -4.582052 
+C -5.797226 -3.366878 -6.48 -1.718516 -6.48 0 
+C -6.48 1.718516 -5.797226 3.366878 -4.582052 4.582052 
+C -3.366878 5.797226 -1.718516 6.48 0 6.48 
+z
+" style="stroke: #e76624"/>
+    </defs>
+    <g>
+     <use xlink:href="#m61daa235d2" x="916.636006" y="213.501913" style="fill: #e76624; stroke: #e76624"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_4">
+   <g id="patch_11">
+    <path d="M 959.04 392.688 
+L 1202.688 392.688 
+L 1202.688 186.624 
+L 959.04 186.624 
+z
+" style="fill: #191919"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 1137.805583 392.688 
+L 1159.433056 392.688 
+L 1159.433056 186.624 
+L 1137.805583 186.624 
+z
+" clip-path="url(#p252f2be788)" style="fill: #232323"/>
+   </g>
+   <g id="matplotlib.axis_7">
+    <g id="xtick_7">
+     <g id="line2d_28"/>
+     <g id="text_16">
+      <text style="fill: #9c9c9c; font: 15.84px 'Inter'; text-anchor: middle" x="1017.982932" y="418.2116" transform="rotate(-0 1017.982932 418.2116)">2010</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_29"/>
+     <g id="text_17">
+      <text style="fill: #9c9c9c; font: 15.84px 'Inter'; text-anchor: middle" x="1135.868795" y="418.2116" transform="rotate(-0 1135.868795 418.2116)">2020</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_8">
+    <g id="ytick_10">
+     <g id="line2d_30">
+      <path d="M 959.04 392.688 
+L 1202.688 392.688 
+" clip-path="url(#p252f2be788)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_31"/>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_32">
+      <path d="M 959.04 295.875137 
+L 1202.688 295.875137 
+" clip-path="url(#p252f2be788)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_33"/>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_34">
+      <path d="M 959.04 199.062275 
+L 1202.688 199.062275 
+" clip-path="url(#p252f2be788)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_35"/>
+    </g>
+   </g>
+   <g id="patch_13">
+    <path d="M 959.04 392.688 
+L 1202.688 392.688 
+" style="fill: none; stroke: #474747; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_36">
+    <path d="M 959.04 367.376277 
+L 970.82213 365.076972 
+L 982.604261 359.737742 
+L 994.386391 353.836998 
+L 1006.200801 351.242413 
+L 1017.982932 345.511092 
+L 1029.765062 340.438098 
+L 1041.547192 341.498199 
+L 1053.361603 336.100882 
+L 1065.143733 330.050078 
+L 1076.925863 323.510369 
+L 1088.707994 316.588249 
+L 1100.522404 312.570515 
+L 1112.304534 307.967064 
+L 1124.086665 304.931981 
+L 1135.868795 339.281184 
+L 1147.683205 333.593429 
+L 1159.465335 299.926756 
+L 1171.247466 284.451219 
+L 1183.029596 265.379086 
+L 1194.844006 256.45778 
+" clip-path="url(#p252f2be788)" style="fill: none; stroke: #e76624; stroke-width: 4.32; stroke-linecap: round"/>
+   </g>
+   <g id="text_18">
+    <text style="fill: #efefef; font: 600 20.16px 'Inter'; text-anchor: start" x="959.04" y="174.26016" transform="rotate(-0 959.04 174.26016)">18–24</text>
+   </g>
+   <g id="text_19">
+    <text style="fill: #efefef; font: 15.84px 'Inter'; text-anchor: end" x="1202.688" y="174.26016" transform="rotate(-0 1202.688 174.26016)">28K · +55% vs 2019</text>
+   </g>
+   <g id="PathCollection_4">
+    <g>
+     <use xlink:href="#m61daa235d2" x="1194.844006" y="256.45778" style="fill: #e76624; stroke: #e76624"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_5">
+   <g id="patch_14">
+    <path d="M 124.416 668.736 
+L 368.064 668.736 
+L 368.064 462.672 
+L 124.416 462.672 
+z
+" style="fill: #191919"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 303.181583 668.736 
+L 324.809056 668.736 
+L 324.809056 462.672 
+L 303.181583 462.672 
+z
+" clip-path="url(#p98efa7272c)" style="fill: #232323"/>
+   </g>
+   <g id="matplotlib.axis_9">
+    <g id="xtick_9">
+     <g id="line2d_37"/>
+     <g id="text_20">
+      <text style="fill: #9c9c9c; font: 15.84px 'Inter'; text-anchor: middle" x="183.358932" y="694.2596" transform="rotate(-0 183.358932 694.2596)">2010</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_38"/>
+     <g id="text_21">
+      <text style="fill: #9c9c9c; font: 15.84px 'Inter'; text-anchor: middle" x="301.244795" y="694.2596" transform="rotate(-0 301.244795 694.2596)">2020</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_10">
+    <g id="ytick_13">
+     <g id="line2d_39">
+      <path d="M 124.416 668.736 
+L 368.064 668.736 
+" clip-path="url(#p98efa7272c)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_40"/>
+     <g id="text_22">
+      <text style="fill: #9c9c9c; font: 15.84px 'Inter'; text-anchor: end" x="110.416" y="674.4978" transform="rotate(-0 110.416 674.4978)">0</text>
+     </g>
+    </g>
+    <g id="ytick_14">
+     <g id="line2d_41">
+      <path d="M 124.416 571.923137 
+L 368.064 571.923137 
+" clip-path="url(#p98efa7272c)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_42"/>
+     <g id="text_23">
+      <text style="fill: #9c9c9c; font: 15.84px 'Inter'; text-anchor: end" x="110.416" y="577.684937" transform="rotate(-0 110.416 577.684937)">20K</text>
+     </g>
+    </g>
+    <g id="ytick_15">
+     <g id="line2d_43">
+      <path d="M 124.416 475.110275 
+L 368.064 475.110275 
+" clip-path="url(#p98efa7272c)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_44"/>
+     <g id="text_24">
+      <text style="fill: #9c9c9c; font: 15.84px 'Inter'; text-anchor: end" x="110.416" y="480.872075" transform="rotate(-0 110.416 480.872075)">40K</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_16">
+    <path d="M 124.416 668.736 
+L 368.064 668.736 
+" style="fill: none; stroke: #474747; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_45">
+    <path d="M 124.416 636.269806 
+L 136.19813 635.103211 
+L 147.980261 630.456194 
+L 159.762391 625.15569 
+L 171.576801 622.580468 
+L 183.358932 617.304167 
+L 195.141062 611.916531 
+L 206.923192 611.68418 
+L 218.737603 605.609173 
+L 230.519733 599.79556 
+L 242.301863 591.2131 
+L 254.083994 584.624985 
+L 265.898404 580.616932 
+L 277.680534 579.280915 
+L 289.462665 578.458006 
+L 301.244795 614.283605 
+L 313.059205 611.374379 
+L 324.841335 580.321653 
+L 336.623466 568.282974 
+L 348.405596 557.87075 
+L 360.220006 551.965166 
+" clip-path="url(#p98efa7272c)" style="fill: none; stroke: #6b6b6b; stroke-width: 4.32; stroke-linecap: round"/>
+   </g>
+   <g id="text_25">
+    <text style="fill: #efefef; font: 600 20.16px 'Inter'; text-anchor: start" x="124.416" y="450.30816" transform="rotate(-0 124.416 450.30816)">25–34</text>
+   </g>
+   <g id="text_26">
+    <text style="fill: #9c9c9c; font: 15.84px 'Inter'; text-anchor: end" x="368.064" y="450.30816" transform="rotate(-0 368.064 450.30816)">24K · +29% vs 2019</text>
+   </g>
+   <g id="PathCollection_5">
+    <g>
+     <use xlink:href="#m481419eccd" x="360.220006" y="551.965166" style="fill: #6b6b6b; stroke: #6b6b6b"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_6">
+   <g id="patch_17">
+    <path d="M 402.624 668.736 
+L 646.272 668.736 
+L 646.272 462.672 
+L 402.624 462.672 
+z
+" style="fill: #191919"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 581.389583 668.736 
+L 603.017056 668.736 
+L 603.017056 462.672 
+L 581.389583 462.672 
+z
+" clip-path="url(#p198bedd53d)" style="fill: #232323"/>
+   </g>
+   <g id="matplotlib.axis_11">
+    <g id="xtick_11">
+     <g id="line2d_46"/>
+     <g id="text_27">
+      <text style="fill: #9c9c9c; font: 15.84px 'Inter'; text-anchor: middle" x="461.566932" y="694.2596" transform="rotate(-0 461.566932 694.2596)">2010</text>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_47"/>
+     <g id="text_28">
+      <text style="fill: #9c9c9c; font: 15.84px 'Inter'; text-anchor: middle" x="579.452795" y="694.2596" transform="rotate(-0 579.452795 694.2596)">2020</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_12">
+    <g id="ytick_16">
+     <g id="line2d_48">
+      <path d="M 402.624 668.736 
+L 646.272 668.736 
+" clip-path="url(#p198bedd53d)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_49"/>
+    </g>
+    <g id="ytick_17">
+     <g id="line2d_50">
+      <path d="M 402.624 571.923137 
+L 646.272 571.923137 
+" clip-path="url(#p198bedd53d)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_51"/>
+    </g>
+    <g id="ytick_18">
+     <g id="line2d_52">
+      <path d="M 402.624 475.110275 
+L 646.272 475.110275 
+" clip-path="url(#p198bedd53d)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_53"/>
+    </g>
+   </g>
+   <g id="patch_19">
+    <path d="M 402.624 668.736 
+L 646.272 668.736 
+" style="fill: none; stroke: #474747; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_54">
+    <path d="M 402.624 614.912889 
+L 414.40613 610.241668 
+L 426.188261 599.41799 
+L 437.970391 588.303874 
+L 449.784801 581.759324 
+L 461.566932 573.922323 
+L 473.349062 567.450383 
+L 485.131192 566.0708 
+L 496.945603 556.157163 
+L 508.727733 552.618652 
+L 520.509863 540.366985 
+L 532.291994 529.151215 
+L 544.106404 522.708319 
+L 555.888534 523.821666 
+L 567.670665 523.371487 
+L 579.452795 577.272048 
+L 591.267205 585.980365 
+L 603.049335 551.9216 
+L 614.831466 540.502523 
+L 626.613596 528.236333 
+L 638.428006 524.97374 
+" clip-path="url(#p198bedd53d)" style="fill: none; stroke: #6b6b6b; stroke-width: 4.32; stroke-linecap: round"/>
+   </g>
+   <g id="text_29">
+    <text style="fill: #efefef; font: 600 20.16px 'Inter'; text-anchor: start" x="402.624" y="450.30816" transform="rotate(-0 402.624 450.30816)">35–49</text>
+   </g>
+   <g id="text_30">
+    <text style="fill: #9c9c9c; font: 15.84px 'Inter'; text-anchor: end" x="646.272" y="450.30816" transform="rotate(-0 646.272 450.30816)">30K · -1% vs 2019</text>
+   </g>
+   <g id="PathCollection_6">
+    <g>
+     <use xlink:href="#m481419eccd" x="638.428006" y="524.97374" style="fill: #6b6b6b; stroke: #6b6b6b"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_7">
+   <g id="patch_20">
+    <path d="M 680.832 668.736 
+L 924.48 668.736 
+L 924.48 462.672 
+L 680.832 462.672 
+z
+" style="fill: #191919"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 859.597583 668.736 
+L 881.225056 668.736 
+L 881.225056 462.672 
+L 859.597583 462.672 
+z
+" clip-path="url(#p18e9b4840f)" style="fill: #232323"/>
+   </g>
+   <g id="matplotlib.axis_13">
+    <g id="xtick_13">
+     <g id="line2d_55"/>
+     <g id="text_31">
+      <text style="fill: #9c9c9c; font: 15.84px 'Inter'; text-anchor: middle" x="739.774932" y="694.2596" transform="rotate(-0 739.774932 694.2596)">2010</text>
+     </g>
+    </g>
+    <g id="xtick_14">
+     <g id="line2d_56"/>
+     <g id="text_32">
+      <text style="fill: #9c9c9c; font: 15.84px 'Inter'; text-anchor: middle" x="857.660795" y="694.2596" transform="rotate(-0 857.660795 694.2596)">2020</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_14">
+    <g id="ytick_19">
+     <g id="line2d_57">
+      <path d="M 680.832 668.736 
+L 924.48 668.736 
+" clip-path="url(#p18e9b4840f)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_58"/>
+    </g>
+    <g id="ytick_20">
+     <g id="line2d_59">
+      <path d="M 680.832 571.923137 
+L 924.48 571.923137 
+" clip-path="url(#p18e9b4840f)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_60"/>
+    </g>
+    <g id="ytick_21">
+     <g id="line2d_61">
+      <path d="M 680.832 475.110275 
+L 924.48 475.110275 
+" clip-path="url(#p18e9b4840f)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_62"/>
+    </g>
+   </g>
+   <g id="patch_22">
+    <path d="M 680.832 668.736 
+L 924.48 668.736 
+" style="fill: none; stroke: #474747; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_63">
+    <path d="M 680.832 644.310115 
+L 692.61413 639.638894 
+L 704.396261 631.10484 
+L 716.178391 621.065346 
+L 727.992801 613.034719 
+L 739.774932 600.482932 
+L 751.557062 592.127982 
+L 763.339192 586.062656 
+L 775.153603 573.14782 
+L 786.935733 565.276934 
+L 798.717863 548.23303 
+L 810.499994 532.87851 
+L 822.314404 522.747044 
+L 834.096534 517.799906 
+L 845.878665 513.709563 
+L 857.660795 560.673483 
+L 869.475205 574.328937 
+L 881.257335 536.363773 
+L 893.039466 522.388836 
+L 904.821596 513.491734 
+L 916.636006 513.094801 
+" clip-path="url(#p18e9b4840f)" style="fill: none; stroke: #6b6b6b; stroke-width: 4.32; stroke-linecap: round"/>
+   </g>
+   <g id="text_33">
+    <text style="fill: #efefef; font: 600 20.16px 'Inter'; text-anchor: start" x="680.832" y="450.30816" transform="rotate(-0 680.832 450.30816)">50–64</text>
+   </g>
+   <g id="text_34">
+    <text style="fill: #9c9c9c; font: 15.84px 'Inter'; text-anchor: end" x="924.48" y="450.30816" transform="rotate(-0 924.48 450.30816)">32K · +0% vs 2019</text>
+   </g>
+   <g id="PathCollection_7">
+    <g>
+     <use xlink:href="#m481419eccd" x="916.636006" y="513.094801" style="fill: #6b6b6b; stroke: #6b6b6b"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_8">
+   <g id="patch_23">
+    <path d="M 959.04 668.736 
+L 1202.688 668.736 
+L 1202.688 462.672 
+L 959.04 462.672 
+z
+" style="fill: #191919"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 1137.805583 668.736 
+L 1159.433056 668.736 
+L 1159.433056 462.672 
+L 1137.805583 462.672 
+z
+" clip-path="url(#p2c0ab0cb3b)" style="fill: #232323"/>
+   </g>
+   <g id="matplotlib.axis_15">
+    <g id="xtick_15">
+     <g id="line2d_64"/>
+     <g id="text_35">
+      <text style="fill: #9c9c9c; font: 15.84px 'Inter'; text-anchor: middle" x="1017.982932" y="694.2596" transform="rotate(-0 1017.982932 694.2596)">2010</text>
+     </g>
+    </g>
+    <g id="xtick_16">
+     <g id="line2d_65"/>
+     <g id="text_36">
+      <text style="fill: #9c9c9c; font: 15.84px 'Inter'; text-anchor: middle" x="1135.868795" y="694.2596" transform="rotate(-0 1135.868795 694.2596)">2020</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_16">
+    <g id="ytick_22">
+     <g id="line2d_66">
+      <path d="M 959.04 668.736 
+L 1202.688 668.736 
+" clip-path="url(#p2c0ab0cb3b)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_67"/>
+    </g>
+    <g id="ytick_23">
+     <g id="line2d_68">
+      <path d="M 959.04 571.923137 
+L 1202.688 571.923137 
+" clip-path="url(#p2c0ab0cb3b)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_69"/>
+    </g>
+    <g id="ytick_24">
+     <g id="line2d_70">
+      <path d="M 959.04 475.110275 
+L 1202.688 475.110275 
+" clip-path="url(#p2c0ab0cb3b)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_71"/>
+    </g>
+   </g>
+   <g id="patch_25">
+    <path d="M 959.04 668.736 
+L 1202.688 668.736 
+" style="fill: none; stroke: #474747; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_72">
+    <path d="M 959.04 657.762262 
+L 970.82213 655.738873 
+L 982.604261 651.769546 
+L 994.386391 648.172948 
+L 1006.200801 645.408941 
+L 1017.982932 640.999115 
+L 1029.765062 636.376301 
+L 1041.547192 632.150419 
+L 1053.361603 626.075412 
+L 1065.143733 622.047997 
+L 1076.925863 611.90685 
+L 1088.707994 602.661221 
+L 1100.522404 596.93474 
+L 1112.304534 590.53541 
+L 1124.086665 584.988033 
+L 1135.868795 607.705171 
+L 1147.683205 616.147253 
+L 1159.465335 590.249812 
+L 1171.247466 578.056232 
+L 1183.029596 567.208351 
+L 1194.844006 561.249519 
+" clip-path="url(#p2c0ab0cb3b)" style="fill: none; stroke: #6b6b6b; stroke-width: 4.32; stroke-linecap: round"/>
+   </g>
+   <g id="text_37">
+    <text style="fill: #efefef; font: 600 20.16px 'Inter'; text-anchor: start" x="959.04" y="450.30816" transform="rotate(-0 959.04 450.30816)">65+</text>
+   </g>
+   <g id="text_38">
+    <text style="fill: #9c9c9c; font: 15.84px 'Inter'; text-anchor: end" x="1202.688" y="450.30816" transform="rotate(-0 1202.688 450.30816)">22K · +28% vs 2019</text>
+   </g>
+   <g id="PathCollection_8">
+    <g>
+     <use xlink:href="#m481419eccd" x="1194.844006" y="561.249519" style="fill: #6b6b6b; stroke: #6b6b6b"/>
+    </g>
+   </g>
+  </g>
+  <g id="text_39">
+   <text style="fill: #efefef; font: 600 38.88px 'Inter'; text-anchor: start" x="124.416" y="66.096" transform="rotate(-0 124.416 66.096)">The teenage board</text>
+  </g>
+  <g id="text_40">
+   <text style="fill: #9c9c9c; font: 23.04px 'Inter'; text-anchor: start" x="124.416" y="112.752" transform="rotate(-0 124.416 112.752)">Active FIDE-rated players by age group, 2005–2025 (same scale in every panel)</text>
+  </g>
+  <g id="text_41">
+   <text style="fill: #9c9c9c; font: 14.4px 'Inter'; text-anchor: start" x="124.416" y="742.608" transform="rotate(-0 124.416 742.608)">Source: FIDE standard rating lists 2005–2026. Active = rating changed during the year, or first rating. List floor lowered 1400→1200 (2009) and →1000 (2012).</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="padb6698502">
+   <rect x="124.416" y="186.624" width="243.648" height="206.064"/>
+  </clipPath>
+  <clipPath id="p1e4a9bf74b">
+   <rect x="402.624" y="186.624" width="243.648" height="206.064"/>
+  </clipPath>
+  <clipPath id="p61a5ea6713">
+   <rect x="680.832" y="186.624" width="243.648" height="206.064"/>
+  </clipPath>
+  <clipPath id="p252f2be788">
+   <rect x="959.04" y="186.624" width="243.648" height="206.064"/>
+  </clipPath>
+  <clipPath id="p98efa7272c">
+   <rect x="124.416" y="462.672" width="243.648" height="206.064"/>
+  </clipPath>
+  <clipPath id="p198bedd53d">
+   <rect x="402.624" y="462.672" width="243.648" height="206.064"/>
+  </clipPath>
+  <clipPath id="p18e9b4840f">
+   <rect x="680.832" y="462.672" width="243.648" height="206.064"/>
+  </clipPath>
+  <clipPath id="p2c0ab0cb3b">
+   <rect x="959.04" y="462.672" width="243.648" height="206.064"/>
+  </clipPath>
+ </defs>
+</svg>
