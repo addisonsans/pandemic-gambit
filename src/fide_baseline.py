@@ -121,3 +121,23 @@ def age_table() -> None:
 if __name__ == "__main__":
     main()
     age_table()
+
+
+def first_year() -> None:
+    """First-year players per year (first ever appearance on a Jan list) by age band, plus how many sit
+    at the list floor (on the post-2024 scale that's 1400, which old-rule sub-1000 players now land on).
+    Writes data/processed/fide_first_year.csv."""
+    lists = {y: load(y) for y in range(2005, 2027)}
+    seen: set[str] = set()
+    rows = []
+    for y in range(2005, 2026):
+        seen |= set(lists[y].index)
+        nxt = lists[y + 1]
+        new = nxt[~nxt.index.isin(seen)]
+        age = y - new["born"]
+        floor = nxt["rating"].min()
+        for band, m in (("under 18", age < 18), ("18-29", (age >= 18) & (age < 30)), ("30+", age >= 30),
+                        ("unknown", age.isna())):
+            rows.append({"year": y, "age": band, "players": int(m.sum()),
+                         "at_floor": int((m & (new["rating"] <= floor + 5)).sum())})
+    pd.DataFrame(rows).to_csv(ROOT / "data/processed/fide_first_year.csv", index=False)

@@ -206,6 +206,45 @@ def fide_age_groups():
     return save(fig, "10_fide_age_groups")
 
 
+def fide_first_year():
+    """First-year FIDE players per year by age, three periods compared: just before, just after, last two."""
+    from style import LEFT, RIGHT, TOP, BOTTOM, TICK, LABEL, PX, TEXT, TEXT_2, GRID
+
+    d = pd.read_csv(DATA / "fide_first_year.csv")
+    d = d[(d["year"] >= 2015) & (d["age"] != "unknown")]
+    t = d.pivot(index="year", columns="age", values="players")
+    periods = {"Before": (2018, 2019), "After": (2021, 2022), "Last two": (2024, 2025)}
+    fig, ax0 = frame("A record wave of first-time players",
+                     "First FIDE standard rating, by age. Orange: 2018–19 (before), 2021–22 (after), 2024–25 (last two)",
+                     "FIDE standard rating lists 2015–2026. First-year = first appearance on any January list.")
+    ax0.remove()
+    groups = [("under 18", "Under 18"), ("18-29", "18–29"), ("30+", "30 and over")]
+    gx = 0.04
+    w = (RIGHT - LEFT - gx * 2) / 3
+    top = t.max().max() * 1.18
+    for i, (key, name) in enumerate(groups):
+        ax = fig.add_axes([LEFT + i * (w + gx), BOTTOM, w, TOP - BOTTOM - 0.04])
+        s = t[key]
+        hl = {y for a, b in periods.values() for y in (a, b)}
+        ax.bar(s.index, s.values, width=0.72, zorder=3,
+               color=[IN_PERSON if y in hl else "#3a3a3a" for y in s.index])
+        ax.set_ylim(0, top)
+        y_compact(ax, top)
+        if i:
+            ax.set_yticklabels([])
+        ax.set_xticks([2015, 2020, 2025])
+        ax.tick_params(labelsize=(TICK - 4) * PX)
+        ax.text(0, 1.03, name, transform=ax.transAxes, fontsize=LABEL * PX, fontweight="semibold", color=TEXT)
+        base = s.loc[2018:2019].mean()
+        for label, (a, b) in periods.items():
+            avg = s.loc[a:b].mean()
+            note = "" if label == "Before" else f"\n{(avg / base - 1) * 100:+.0f}%"
+            ax.annotate(f"{compact(avg)}{note}", ((a + b) / 2, s.loc[a:b].max()), xytext=(0, 10),
+                        textcoords="offset points", ha="center", va="bottom", fontsize=(TICK - 6) * PX,
+                        color=TEXT, linespacing=1.1)
+    return save(fig, "11_fide_first_year")
+
+
 if __name__ == "__main__":
     for f in (lichess_games, fide_active, fide_new_players, fide_formats, fide_ages, fide_countries,
               lichess_variants, lichess_time_controls, chesscom_games, fide_age_groups):
