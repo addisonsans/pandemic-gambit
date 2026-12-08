@@ -7,6 +7,9 @@ Investigate how the COVID-19 pandemic affected the chess world in the years afte
 
 Final product: an independently researched, data-driven video essay, **10 minutes max**, that works for someone who doesn't care about chess *and* for someone who lived through it. The video is the product; the research repo is what makes it credible.
 
+## Time window
+**2015 to present.** Enough pre-pandemic years to show the trend before COVID, then everything since. Earlier data only when needed to explain something.
+
 ## Primary question
 Years after the pandemic, how did it change the chess world, online and in person, and how did each side affect the other?
 

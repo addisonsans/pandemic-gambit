@@ -53,6 +53,10 @@ RING = 4                # surface-colored ring around dots
 # Title-safe area: everything inside 6% horizontal / 8% vertical margins.
 LEFT, RIGHT, TOP, BOTTOM = 0.09, 0.87, 0.76, 0.14
 
+# Study window: every time chart runs from here to the latest data unless there's a reason not to.
+START = pd.Timestamp("2015-01-01")
+END = pd.Timestamp("2026-12-31")
+
 PANDEMIC = (pd.Timestamp("2020-03-01"), pd.Timestamp("2021-12-31"))
 EVENTS = {
     "lockdowns": pd.Timestamp("2020-03-15"),
@@ -137,7 +141,8 @@ def event(ax, when, text: str, y: float = 0.97, align: str = "right"):
                 ha=align, va="top", fontsize=(TICK - 2) * PX, color=TEXT_2)
 
 
-def years_axis(ax, start: str, end: str):
+def years_axis(ax, start=START, end=END):
+    """Year ticks over the study window (2015 to now) by default."""
     ax.set_xlim(pd.Timestamp(start), pd.Timestamp(end))
     ax.xaxis.set_major_locator(mdates.YearLocator())
     ax.xaxis.set_major_formatter(mdates.DateFormatter("%Y"))

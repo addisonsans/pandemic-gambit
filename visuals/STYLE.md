@@ -21,6 +21,7 @@ Inter (bundled in `fonts/`; install it on your machine so After Effects titles m
 - **Title says the finding** ("In-person chess came back bigger"), subtitle says the measure ("Players who played at least one FIDE-rated game that year").
 - **Y axis starts at zero.** Compact ticks: 0 / 50K / 100K.
 - **Label line ends** with name + latest value; no legend box when end labels do the job; no numbers on every point.
+- **Time window: 2015 to present** (`style.START`), unless a chart needs earlier data to make its point.
 - **Pandemic band** (Mar 2020 to Dec 2021) on every time chart, so viewers always know where they are.
 - **Event markers** (lockdowns, The Queen's Gambit) are thin gray lines labeled at the top, text on the side away from the data.
 - **Missing data is a gap**, never a bridged line. Say why in the source line.
