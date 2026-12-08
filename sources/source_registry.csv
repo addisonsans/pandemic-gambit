@@ -1,0 +1,20 @@
+source_id,name,url,priority,data,access,status,notes
+S01,Lichess database index,https://database.lichess.org/standard/counts.txt,A,Monthly rated standard games 2013-present,Open,acquired,Games not players; rated standard only
+S02,Lichess open database (PGN),https://database.lichess.org/,A,Game-level data incl. ratings and time controls,Open (huge files),candidate,Use for unique players per month; months are 30+ GB
+S03,Chess.com Published API,https://www.chess.com/news/view/published-data-api,A,Public profiles and game archives,Open,candidate,No historical census of users
+S04,Chess.com news / corporate statements,https://www.chess.com/news,A,Member milestones and traffic claims,Open,candidate,Self-reported; check definitions (registered vs active)
+S05,FIDE rating lists (KEY: in-person),https://ratings.fide.com/download_lists.php,A,Rated players by federation and birth year,Open,candidate,Historical monthly lists needed for trends
+S06,US Chess Federation,https://new.uschess.org/,A,Membership and rated-event counts,Partial,candidate,Look for annual reports / board docs
+S07,Google Trends,https://trends.google.com/,A,Search interest by time and country,Open,candidate,Relative index not counts
+S08,SullyGnome,https://sullygnome.com/game/Chess,A,Twitch chess viewership by month,Open,candidate,Coverage start date to confirm
+S09,TwitchTracker,https://twitchtracker.com/games/743,A,Twitch chess category history,Open,candidate,
+S10,Oxford COVID-19 Government Response Tracker,https://github.com/OxCGRT/covid-policy-dataset,B,Lockdown timing and stringency by country,Open,candidate,
+S11,Our World in Data,https://ourworldindata.org/coronavirus,B,Pandemic chronology,Open,candidate,
+S12,Wikimedia Pageviews,https://pageviews.wmcloud.org/,B,Article views (Chess / Queen's Gambit),Open,candidate,Data from Jul 2015
+S13,Google Cloud Chess.com case study (Jul 2021),https://cloud.google.com/blog,C,Chess.com account of lockdown vs Queen's Gambit surges,Open,candidate,Find exact URL; primary testimony
+S14,Netflix Top 10,https://www.netflix.com/tudum/top10,B,Queen's Gambit ranking,Open,candidate,Weekly lists only from mid-2021; QG predates
+S15,Internet Archive,https://web.archive.org/,B,Historical club sites and platform stat pages,Open,candidate,
+S16,chess-results.com,https://chess-results.com/,A,Tournament listings and entry counts worldwide,Open (scraping),candidate,Tournament count and size by year/country
+S17,English Chess Federation membership,https://www.englishchess.org.uk/,A,Membership by year,Partial,candidate,Annual reports
+S18,Major open attendance (US Open / World Open / Chicago Open / Reykjavik),various,A,Entries per year 2015-2026,Open,candidate,Tournament sites and crosstables
+S19,US Chess affiliates / clubs,https://new.uschess.org/,A,Affiliated club counts by year,Partial,candidate,Board reports / delegate meeting docs

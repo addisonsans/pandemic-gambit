@@ -1,0 +1,6 @@
+data/raw/*.zst
+data/raw/*.pgn
+production/
+.DS_Store
+__pycache__/
+data/raw/fide/

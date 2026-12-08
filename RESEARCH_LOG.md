@@ -1,0 +1,51 @@
+# Research log
+
+## 2026-12-08 — First dataset: Lichess monthly games
+`src/lichess_counts.py` → `data/processed/lichess_monthly_games.csv` (2013-01 to 2026-11).
+
+Average rated standard games per month:
+
+| Year | Games/month |
+|---|---|
+| 2016 | 6.5M |
+| 2017 | 12.3M |
+| 2018 | 22.1M |
+| 2019 | 36.4M |
+| 2020 | 67.8M |
+| 2021 | 93.6M |
+| 2022 | 91.1M |
+| 2023 | 98.4M |
+| 2024 | 92.8M |
+| 2025 | 92.9M |
+
+- **H01 (accelerated existing trend): supported for Lichess.** Already doubling roughly yearly before COVID.
+- **H02 (two shocks): looks supported.** Feb→Apr 2020 +66%; Oct 2020→Jan 2021 +36%. The second needs a seasonal control (Dec/Jan are high every year).
+- **H03 (persisted): supported, with a twist.** Didn't fall back, but growth stopped dead in 2021. The pre-pandemic doubling trend never resumed. Possible framing: the pandemic pulled years of growth forward into twelve months, then hit a ceiling. Needs Chess.com and player counts (not games) before believing it.
+
+Open: games ≠ players. Unique players per month needs the PGN dumps or another source.
+
+## 2026-12-08 — Reframe
+Focus: the pandemic's lasting effect on the chess world. Online and in-person are equal halves; the link between them is the core question. Hypotheses renumbered in PROJECT_BRIEF.md; old H01-H03 Lichess findings map to new H06/H07. Next data: FIDE rating lists (rated in-person players over time).
+
+## 2026-12-08 — FIDE rating lists (Q3, Q5, Q6)
+`src/fide_lists.py --download` → `data/processed/fide_summary.csv`, `fide_active_by_age.csv`, `fide_active_by_fed.csv`. January lists 2015-2026; "active" = played a rated standard game in the prior 12 months, so each list describes the year before.
+
+Active rated over-the-board players, by year of play:
+
+| Year played | Active | New rated players |
+|---|---|---|
+| 2018 | 167,608 | 31,547 |
+| 2019 | 173,542 | 31,446 |
+| 2020 | (frozen, see below) | 9,682 |
+| 2021 | 149,377 | 16,624 |
+| 2022 | 151,718 | 30,377 |
+| 2023 | 174,450 | 36,907 |
+| 2024 | 194,644 | 50,358 |
+| 2025 | 211,925 | 48,979 |
+
+- **Jan 2021 "active" count (188,388) is not real.** 99.5% of players active in Jan 2020 were still flagged active in Jan 2021 vs 75.6% in a normal year: FIDE evidently froze inactivity flags during 2020. Exclude 2020 from active counts. (Find the FIDE decision to cite.)
+- **In-person collapsed, then came back bigger.** New rated players fell 69% in 2020. Active players were back to 2019 level by 2023 and 22% above it by 2025. Pre-pandemic growth was already slowing (+3.5% 2019 vs 2018).
+- **Younger.** Median age of active players 33 (2019) → 27 (2025). Change 2019→2025 by age: under 12 +24%, 12-17 +44%, 18-29 +46%, 30-49 +3%, 50-64 0%, 65+ +29%. Young adults growing as fast as juniors is notable: the age group most exposed to the online/streaming boom.
+- **Countries diverge.** 2019→2025 active: USA +74%, India +52%, Netherlands +49%, Italy +38%, Poland +36%, France +26%, Spain +18%, Germany +14%; Russia -37% (FIDE sanctions after 2022, a non-pandemic confounder), Iran -21%.
+
+Caveats to check: FIDE rating regulation changes (2024: floor raised to 1400 and ratings below 2000 compressed; initial-rating rules changed) could affect "new" counts and median ratings (new-player median rating jumps 1284 → 1571 in 2024). Need per-capita for country comparisons.
