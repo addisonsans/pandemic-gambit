@@ -90,3 +90,12 @@ Share of rated games, %:
 - **Online classical shrank** from ~3% to ~0.5% of games after 2019. Correspondence is a rounding error (0.1-0.3%).
 - Contrast with in person, where rapid and blitz grew far faster than classical. Online was always fast; in person is moving toward it.
 - Sample is a few hours at the start of each month: fine for shares and trend, not for absolute counts. Check one month with a full-day or random-offset sample before quoting precise shares.
+
+## 2026-12-08 — Chess.com (homepage counters via Internet Archive)
+`src/chesscom_wayback.py` (one Wayback snapshot per month, raw pages cached) → `src/chesscom_series.py` → `data/processed/chesscom_counters.csv`. Chess.com publishes no historical game counts; its homepage shows live counters.
+
+- **Three definition segments, never join them.** A: 2017-02 to 2019-12 ("Games Today", "Players Online", old layout). B: 2020-10 to 2023-10. C: from 2023-11. Between 2023-10-29 and 2023-11-01 "games today" jumped ~25% and "playing now" halved overnight, then held (checked with 19 snapshots across Oct-Nov 2023): a counting change. Jan-Sep 2020 the homepage showed only members. Also a step in Jun 2017 (1.36M → 1.99M) to check.
+- Snapshots are mostly ~00:00-02:00 UTC, so "games today" is a partial-day count. Consistent capture time makes months comparable within a segment, not absolute daily totals.
+- **Games today (snapshot):** ~3.1M (2019) → ~10-11M (2021): roughly 3x, similar to Lichess. Spike to 17M in Mar 2023 (the early-2023 boom; Feb 2023 snapshot returned zeros, likely the server-overload period).
+- **Unlike Lichess, Chess.com kept growing after the boom:** within segment C, ~14M (Nov 2023) → ~19M (late 2025), +35%. Lichess was flat over the same period. The "online plateau" may be a Lichess story, not an online story. Need Chess.com's own statements (members, DAU) to confirm.
+- **Members** (counter until Sep 2020): 11.1M (Jan 2015) → 32.1M (Dec 2019) → 42.1M (Sep 2020). Lockdown added ~8M in six months (Mar-Sep 2020) vs ~6.6M in all of 2019. Registered accounts, not players.

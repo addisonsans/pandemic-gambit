@@ -1,0 +1,323 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1382.4pt" height="777.6pt" viewBox="0 0 1382.4 777.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-08T09:56:02.585563</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.4, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 777.6 
+L 1382.4 777.6 
+L 1382.4 0 
+L 0 0 
+z
+" style="fill: #191919"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 124.416 668.736 
+L 1202.688 668.736 
+L 1202.688 186.624 
+L 124.416 186.624 
+z
+" style="fill: #191919"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 471.735552 668.736 
+L 667.944743 668.736 
+L 667.944743 186.624 
+L 471.735552 186.624 
+z
+" clip-path="url(#p4f5feaf789)" style="fill: #232323"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="fill: #9c9c9c; font: 18.72px 'Inter'; text-anchor: middle" x="133.494336" y="696.3548" transform="rotate(-0 133.494336 696.3548)">2017</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="fill: #9c9c9c; font: 18.72px 'Inter'; text-anchor: middle" x="240.384417" y="696.3548" transform="rotate(-0 240.384417 696.3548)">2018</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="fill: #9c9c9c; font: 18.72px 'Inter'; text-anchor: middle" x="347.274499" y="696.3548" transform="rotate(-0 347.274499 696.3548)">2019</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="fill: #9c9c9c; font: 18.72px 'Inter'; text-anchor: middle" x="454.16458" y="696.3548" transform="rotate(-0 454.16458 696.3548)">2020</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="fill: #9c9c9c; font: 18.72px 'Inter'; text-anchor: middle" x="561.347511" y="696.3548" transform="rotate(-0 561.347511 696.3548)">2021</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6"/>
+     <g id="text_6">
+      <text style="fill: #9c9c9c; font: 18.72px 'Inter'; text-anchor: middle" x="668.237593" y="696.3548" transform="rotate(-0 668.237593 696.3548)">2022</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_7"/>
+     <g id="text_7">
+      <text style="fill: #9c9c9c; font: 18.72px 'Inter'; text-anchor: middle" x="775.127674" y="696.3548" transform="rotate(-0 775.127674 696.3548)">2023</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_8"/>
+     <g id="text_8">
+      <text style="fill: #9c9c9c; font: 18.72px 'Inter'; text-anchor: middle" x="882.017756" y="696.3548" transform="rotate(-0 882.017756 696.3548)">2024</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_9"/>
+     <g id="text_9">
+      <text style="fill: #9c9c9c; font: 18.72px 'Inter'; text-anchor: middle" x="989.200687" y="696.3548" transform="rotate(-0 989.200687 696.3548)">2025</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_10"/>
+     <g id="text_10">
+      <text style="fill: #9c9c9c; font: 18.72px 'Inter'; text-anchor: middle" x="1096.090768" y="696.3548" transform="rotate(-0 1096.090768 696.3548)">2026</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_11">
+      <path d="M 124.416 668.736 
+L 1202.688 668.736 
+" clip-path="url(#p4f5feaf789)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_12"/>
+     <g id="text_11">
+      <text style="fill: #9c9c9c; font: 18.72px 'Inter'; text-anchor: end" x="110.416" y="675.5454" transform="rotate(-0 110.416 675.5454)">0</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_13">
+      <path d="M 124.416 548.208 
+L 1202.688 548.208 
+" clip-path="url(#p4f5feaf789)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_14"/>
+     <g id="text_12">
+      <text style="fill: #9c9c9c; font: 18.72px 'Inter'; text-anchor: end" x="110.416" y="555.0174" transform="rotate(-0 110.416 555.0174)">5M</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_15">
+      <path d="M 124.416 427.68 
+L 1202.688 427.68 
+" clip-path="url(#p4f5feaf789)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_16"/>
+     <g id="text_13">
+      <text style="fill: #9c9c9c; font: 18.72px 'Inter'; text-anchor: end" x="110.416" y="434.4894" transform="rotate(-0 110.416 434.4894)">10M</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_17">
+      <path d="M 124.416 307.152 
+L 1202.688 307.152 
+" clip-path="url(#p4f5feaf789)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_18"/>
+     <g id="text_14">
+      <text style="fill: #9c9c9c; font: 18.72px 'Inter'; text-anchor: end" x="110.416" y="313.9614" transform="rotate(-0 110.416 313.9614)">15M</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_19">
+      <path d="M 124.416 186.624 
+L 1202.688 186.624 
+" clip-path="url(#p4f5feaf789)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_20"/>
+     <g id="text_15">
+      <text style="fill: #9c9c9c; font: 18.72px 'Inter'; text-anchor: end" x="110.416" y="193.4334" transform="rotate(-0 110.416 193.4334)">20M</text>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_21">
+    <path d="M 864.153934 668.736 
+L 864.153934 186.624 
+" clip-path="url(#p4f5feaf789)" style="fill: none; stroke: #474747; stroke-width: 1.44; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 124.416 668.736 
+L 1202.688 668.736 
+" style="fill: none; stroke: #474747; stroke-width: 1.44; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_16">
+    <text style="fill: #9c9c9c; font: 18.72px 'Inter'; text-anchor: middle" x="569.840148" y="173.16171" transform="rotate(-0 569.840148 173.16171)">Pandemic</text>
+   </g>
+   <g id="text_17">
+    <text style="fill: #9c9c9c; font: 17.28px 'Inter'; text-anchor: start" x="874.153934" y="214.07166" transform="rotate(-0 874.153934 214.07166)">Counting change</text>
+   </g>
+   <g id="line2d_22">
+    <path d="M 124.416 636.736708 
+L 133.494336 636.799865 
+L 142.572671 635.842679 
+L 150.772458 636.30934 
+L 159.850794 635.918058 
+L 168.63628 635.874692 
+L 177.714616 620.709521 
+L 186.500102 621.760815 
+L 195.578438 619.886821 
+L 204.656773 617.352575 
+L 213.44226 615.947291 
+L 222.520595 615.249699 
+L 231.306081 612.499877 
+L 240.384417 612.482256 
+L 249.462753 610.65927 
+L 257.66254 607.395227 
+L 266.740876 605.560815 
+L 275.526362 607.652024 
+L 284.604697 607.818762 
+L 293.390184 610.396013 
+L 302.468519 608.132183 
+L 311.546855 606.207665 
+L 320.332341 604.983751 
+L 329.410677 601.846745 
+L 338.196163 595.898688 
+L 347.274499 598.216923 
+L 356.352834 594.405973 
+L 364.552621 594.102459 
+L 373.630957 595.361085 
+L 382.416443 594.139051 
+L 391.494779 593.166848 
+L 400.280265 595.926506 
+L 409.358601 594.357279 
+L 418.436936 600.377412 
+L 427.222423 591.874836 
+L 436.300758 591.369969 
+L 445.086244 589.297924 
+" clip-path="url(#p4f5feaf789)" style="fill: none; stroke: #338ced; stroke-width: 4.32; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_23">
+    <path d="M 534.405354 546.151214 
+L 543.483689 536.484 
+L 552.269175 475.996421 
+L 561.347511 457.901384 
+L 570.425847 406.220134 
+L 578.625634 401.031741 
+L 587.70397 386.87539 
+L 596.489456 402.09704 
+L 605.567791 426.076664 
+L 614.353278 437.991339 
+L 623.431613 456.348067 
+L 632.509949 437.451567 
+L 641.295435 447.561696 
+L 650.373771 458.944312 
+L 659.159257 442.848666 
+L 668.237593 432.053648 
+L 677.315928 412.455843 
+L 685.515715 431.311485 
+L 694.594051 424.217448 
+L 703.379537 446.215832 
+L 712.457873 436.740982 
+L 721.243359 437.317106 
+L 730.321695 435.990864 
+L 739.40003 417.4471 
+L 748.185517 404.891843 
+L 757.263852 410.923522 
+L 766.049338 382.748728 
+L 775.127674 315.667327 
+L 792.405797 257.167014 
+L 801.484133 291.829733 
+L 810.269619 336.539306 
+L 819.347954 356.778295 
+L 828.133441 401.538851 
+L 837.211776 411.211102 
+L 846.290112 393.85507 
+L 855.075598 405.667128 
+" clip-path="url(#p4f5feaf789)" style="fill: none; stroke: #338ced; stroke-width: 4.32; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_24">
+    <path d="M 864.153934 324.675879 
+L 872.93942 335.66702 
+L 882.017756 328.475042 
+L 891.096091 322.41123 
+L 899.588728 329.537015 
+L 908.667064 348.743971 
+L 926.530885 325.071597 
+L 935.316372 351.244373 
+L 944.394707 340.635402 
+L 962.258529 300.143056 
+L 971.336865 292.747193 
+L 980.122351 303.536232 
+L 998.279022 240.180665 
+L 1006.478809 220.603567 
+L 1015.557145 228.622825 
+L 1024.342631 235.579292 
+L 1042.206453 227.106583 
+L 1051.284789 212.428563 
+L 1069.148611 210.266869 
+L 1078.226946 214.261697 
+L 1087.012432 209.194772 
+" clip-path="url(#p4f5feaf789)" style="fill: none; stroke: #338ced; stroke-width: 4.32; stroke-linecap: round"/>
+   </g>
+   <g id="text_18">
+    <text style="fill: #efefef; font: 500 20.16px 'Inter'; text-anchor: start" x="1105.012432" y="214.471022" transform="rotate(-0 1105.012432 214.471022)">Chess.com  19M</text>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="mbd7eeefaca" d="M 0 7.92 
+C 2.100409 7.92 4.115073 7.085499 5.600286 5.600286 
+C 7.085499 4.115073 7.92 2.100409 7.92 0 
+C 7.92 -2.100409 7.085499 -4.115073 5.600286 -5.600286 
+C 4.115073 -7.085499 2.100409 -7.92 0 -7.92 
+C -2.100409 -7.92 -4.115073 -7.085499 -5.600286 -5.600286 
+C -7.085499 -4.115073 -7.92 -2.100409 -7.92 0 
+C -7.92 2.100409 -7.085499 4.115073 -5.600286 5.600286 
+C -4.115073 7.085499 -2.100409 7.92 0 7.92 
+z
+" style="stroke: #191919; stroke-width: 2.88"/>
+    </defs>
+    <g clip-path="url(#p4f5feaf789)">
+     <use xlink:href="#mbd7eeefaca" x="1087.012432" y="209.194772" style="fill: #338ced; stroke: #191919; stroke-width: 2.88"/>
+    </g>
+   </g>
+  </g>
+  <g id="text_19">
+   <text style="fill: #efefef; font: 600 38.88px 'Inter'; text-anchor: start" x="124.416" y="66.096" transform="rotate(-0 124.416 66.096)">Chess.com tripled, and kept growing</text>
+  </g>
+  <g id="text_20">
+   <text style="fill: #9c9c9c; font: 23.04px 'Inter'; text-anchor: start" x="124.416" y="112.752" transform="rotate(-0 124.416 112.752)">Games played on Chess.com so far that day, homepage counter, one snapshot a month</text>
+  </g>
+  <g id="text_21">
+   <text style="fill: #9c9c9c; font: 14.4px 'Inter'; text-anchor: start" x="124.416" y="742.608" transform="rotate(-0 124.416 742.608)">Source: Chess.com homepage via Internet Archive. Gaps: counter not shown Jan-Sep 2020; Chess.com changed how it counts in Nov 2023</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p4f5feaf789">
+   <rect x="124.416" y="186.624" width="1078.272" height="482.112"/>
+  </clipPath>
+ </defs>
+</svg>

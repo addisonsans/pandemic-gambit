@@ -142,7 +142,27 @@ def lichess_time_controls():
     return save(fig, "08_lichess_time_controls")
 
 
+def chesscom_games():
+    c = pd.read_csv(DATA / "chesscom_counters.csv").dropna(subset=["games today"])
+    c["date"] = pd.to_datetime(c["month"] + "-01")
+    c = c[c["date"] >= START]
+    fig, ax = frame("Chess.com tripled, and kept growing",
+                    "Games played on Chess.com so far that day, homepage counter, one snapshot a month",
+                    "Chess.com homepage via Internet Archive. Gaps: counter not shown Jan-Sep 2020; "
+                    "Chess.com changed how it counts in Nov 2023")
+    pandemic_band(ax)
+    event(ax, "2023-11-01", "Counting change", align="left")
+    years_axis(ax)
+    y_compact(ax, 20e6)
+    segs = list(c.groupby("segment"))
+    for i, (seg, g) in enumerate(segs):
+        last = i == len(segs) - 1
+        line(ax, g["date"], g["games today"], ONLINE, "Chess.com" if last else None,
+             compact if last else None, end=last)
+    return save(fig, "09_chesscom_games")
+
+
 if __name__ == "__main__":
     for f in (lichess_games, fide_active, fide_new_players, fide_formats, fide_ages, fide_countries,
-              lichess_variants, lichess_time_controls):
+              lichess_variants, lichess_time_controls, chesscom_games):
         print(f())
