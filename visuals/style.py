@@ -174,3 +174,36 @@ def save(fig, name: str):
     fig.savefig(OUT / f"{name}_alpha.png", dpi=DPI, transparent=True)
     plt.close(fig)
     return OUT / f"{name}.png"
+
+
+def hbars(ax, labels, values, color: str, fmt=lambda v: f"{v:+.0f}%", highlight=None):
+    """Horizontal bars, largest at top, value at each bar end. `highlight` = labels to keep colored;
+    the rest go gray. Zero line drawn; works with negatives."""
+    pos = ax.get_position()
+    ax.set_position([0.20, pos.y0, RIGHT - 0.20, pos.height])  # room for category names
+    pairs = sorted(zip(labels, values), key=lambda p: p[1])
+    ys = range(len(pairs))
+    cols = [color if highlight is None or lab in highlight else CONTEXT for lab, _ in pairs]
+    ax.barh(list(ys), [v for _, v in pairs], height=0.62, color=cols, zorder=3)
+    ax.set_yticks(list(ys), [lab for lab, _ in pairs], fontsize=TICK * PX, color=TEXT)
+    ax.grid(axis="y", visible=False)
+    ax.grid(axis="x", visible=True, color=GRID, linewidth=1.5 * PX)
+    ax.axvline(0, color=BASELINE, linewidth=2 * PX, zorder=4)
+    ax.spines["bottom"].set_visible(False)
+    span = max(abs(v) for _, v in pairs)
+    for y, (_, v) in zip(ys, pairs):
+        ax.annotate(fmt(v), (v, y), xytext=(12 if v >= 0 else -12, 0), textcoords="offset points",
+                    ha="left" if v >= 0 else "right", va="center", fontsize=LABEL * PX, color=TEXT)
+    lo = min(0, min(v for _, v in pairs))
+    ax.set_xlim(lo - span * (0.18 if lo < 0 else 0), max(v for _, v in pairs) + span * 0.18)
+    ax.xaxis.set_major_formatter(mticker.FuncFormatter(lambda v, _: f"{v:+.0f}%" if v else "0"))
+
+
+def columns(ax, x, values, color: str, labels: dict | None = None):
+    """Vertical bars over time. `labels` = {x: text} for the few bars worth labeling."""
+    ax.bar(x, values, width=pd.Timedelta(days=240), color=color, zorder=3)
+    ax.set_xticks(list(x), [f"{d:%Y}" for d in x])  # year label under its own bar
+    for k, text in (labels or {}).items():
+        v = dict(zip(x, values))[k]
+        ax.annotate(text, (k, v), xytext=(0, 10), textcoords="offset points", ha="center", va="bottom",
+                    fontsize=LABEL * PX, color=TEXT)
