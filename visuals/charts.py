@@ -29,7 +29,7 @@ def lichess_games():
 def fide_active():
     s = pd.read_csv(DATA / "fide_summary.csv")
     s = s[(s["activity_year"] != 2020) & (s["activity_year"] >= START.year)]  # FIDE froze inactivity flags in 2020; that year's count isn't real
-    x = pd.to_datetime(s["activity_year"].astype(str) + "-07-01")
+    x = pd.to_datetime(s["activity_year"].astype(str) + "-01-01")
     fig, ax = frame("In-person chess came back bigger",
                     "Players who played at least one FIDE-rated game that year",
                     "FIDE standard rating lists, January 2016-2026 lists. 2020 omitted: FIDE paused inactivity tracking")
@@ -73,7 +73,7 @@ def fide_formats():
     for kind, color, name in (("standard", CONTEXT, "Classical"), ("blitz", CONTEXT, "Blitz"),
                               ("rapid", IN_PERSON, "Rapid")):
         k = t[t["list"] == kind]
-        x = pd.to_datetime(k["activity_year"].astype(str) + "-07-01")
+        x = pd.to_datetime(k["activity_year"].astype(str) + "-01-01")
         pre = k["activity_year"] <= 2019
         line(ax, x[pre], k.loc[pre, "active"], color, end=False)
         line(ax, x[~pre], k.loc[~pre, "active"], color, name, compact)
@@ -111,7 +111,7 @@ def lichess_variants():
     d["year"] = d["month"].str[:4].astype(int)
     y = d[d["year"].between(START.year + 2, 2025)].groupby(["year", "variant"])["games"].mean().unstack()
     idx = y / y.loc[2019] * 100
-    x = pd.to_datetime(idx.index.astype(str) + "-07-01")
+    x = pd.to_datetime(idx.index.astype(str) + "-01-01")
     fig, ax = frame("Chess960 kept growing after everything else stopped",
                     "Lichess rated games per month, indexed to 2019 = 100",
                     "Lichess open database. Yearly averages, 2017-2025")
@@ -129,7 +129,7 @@ def lichess_time_controls():
     d["year"] = d["month"].str[:4].astype(int)
     p = d.groupby(["year", "time_control"])["share"].mean().unstack().fillna(0) * 100
     p = p[p.index <= 2025]
-    x = pd.to_datetime(p.index.astype(str) + "-07-01")
+    x = pd.to_datetime(p.index.astype(str) + "-01-01")
     fig, ax = frame("Online, the mix of formats barely moved",
                     "Share of Lichess rated games by time control",
                     "Lichess open database, sampled January and July each year")

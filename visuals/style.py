@@ -109,6 +109,7 @@ def frame(title: str, subtitle: str = "", source: str = ""):
 def line(ax, x, y, color: str, label: str | None = None, value_fmt=None, z: int = 3, end: bool = True):
     """Data line with a ringed end dot and an end label ('Online  95M'). Label text stays white."""
     x, y = list(x), list(y)
+    ax._first_x = min(getattr(ax, "_first_x", x[0]), x[0])  # save() starts the x axis here
     ax.plot(x, y, color=color, linewidth=LINE_W * PX, zorder=z)
     if not end:
         return
@@ -165,8 +166,12 @@ def y_compact(ax, top: float | None = None):
 
 
 def save(fig, name: str):
-    """Write <name>.png, <name>_alpha.png and <name>.svg into visuals/out/."""
+    """Write <name>.png, <name>_alpha.png and <name>.svg into visuals/out/.
+    Line charts are anchored: the x axis starts exactly at the first data point, so no line floats."""
     OUT.mkdir(exist_ok=True)
+    for ax in fig.axes:
+        if hasattr(ax, "_first_x"):
+            ax.set_xlim(left=ax._first_x)
     fig.savefig(OUT / f"{name}.png", dpi=DPI)
     fig.savefig(OUT / f"{name}.svg")
     for obj in [fig, *fig.axes]:

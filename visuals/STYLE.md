@@ -19,6 +19,7 @@ Inter (bundled in `fonts/`; install it on your machine so After Effects titles m
 
 ## Rules
 - **Title says the finding** ("In-person chess came back bigger"), subtitle says the measure ("Players who played at least one FIDE-rated game that year").
+- **Lines are anchored:** the x axis starts at the first data point, never with empty space before the line (`save()` does this automatically). Yearly points sit on their year tick (Jan 1).
 - **Y axis starts at zero.** Compact ticks: 0 / 50K / 100K.
 - **Label line ends** with name + latest value; no legend box when end labels do the job; no numbers on every point.
 - **Time window: 2015 to present** (`style.START`), unless a chart needs earlier data to make its point.
