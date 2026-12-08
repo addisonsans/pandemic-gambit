@@ -53,7 +53,8 @@ Years after the pandemic, how did it change the chess world, online and in perso
 - Every quantitative claim needs: claim, date/period, original source URL, publication date, quote or number, primary/secondary, confidence, limitations.
 - Keep apart: correlation vs causation; registered accounts vs active players; spectators vs players; online vs physical.
 - Report contradicting evidence. Don't infer causes from timing alone.
-- New claims go in `CLAIMS_REGISTER.csv`; new sources in `sources/source_registry.csv`.
+- New claims go in `CLAIMS_REGISTER.csv`; data sources in `sources/source_registry.csv`; news articles in `sources/news_articles.csv`; clips, images and screenshots in `media/MEDIA_REGISTER.csv` (see `media/README.md`).
+- Run `python3 src/check_registers.py` after adding rows.
 
 ## Using this brief with an AI agent
 Give the agent this brief and `research/prompt.md`, then name the question numbers you want it to work on. Any agent can take any question. Results go in `research/` as one file per run, e.g. `research/2026-12-08_grok_q2-q12.md`.

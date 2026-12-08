@@ -4,3 +4,5 @@ production/
 .DS_Store
 __pycache__/
 data/raw/fide/
+media/video/
+media/audio/

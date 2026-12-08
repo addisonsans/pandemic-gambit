@@ -14,3 +14,9 @@ For each finding give: claim; date or period; original source URL; publication d
 Prefer numbers over time (by year or month) over anecdotes, but do collect news and first-hand accounts for question 12. Report evidence that cuts against the "chess boom" story. Don't infer causes from timing alone. Note when a number counts registered accounts rather than active players.
 
 Do not write a script or propose a thesis. Return a structured report plus a source table. Also list any existing videos, articles or studies covering similar ground.
+
+## Where to put what you find
+- **News articles:** one row each in `sources/news_articles.csv` (headline, outlet, URL, Wayback archive URL if you can make one, date, country, question numbers, 1-2 sentence summary, best quote, any numbers mentioned).
+- **Clips, images, screenshots, posts worth showing on screen:** one row each in `media/MEDIA_REGISTER.csv`, following `media/README.md`. For video, give the timestamps of the useful part. Save images/screenshots under `media/images/` or `media/screenshots/` named `M####_short-description.ext`. Don't upload video files; the URL and timestamps are enough.
+- Leave `rights` as `unknown` unless you actually know the license.
+- Set `added_by` to `grok`.
