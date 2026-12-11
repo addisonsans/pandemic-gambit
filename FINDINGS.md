@@ -241,6 +241,7 @@ January 2023 happened with no lockdown and no TV show.
   - 50–64: 0%
 - 84% of the net growth since 2019 came from players under 30. Players aged 14–17 are now the largest age group.
 - Figures: `visuals/out/10_fide_age_groups.png`, `05_fide_ages.png`
+- Who the online audience is, and whether the two link: see F19 (correlation only).
 
 - **By age group, 2019 → 2025** (chart 20, active players):
 
@@ -346,6 +347,52 @@ January 2023 happened with no lockdown and no TV show.
 - Any rating-based number that crosses 2024 must be converted back to the old scale first.
 - The jump in new players' median first rating (about 1290 → 1570) is the rule change, not stronger newcomers. Don't use it.
 
+## Between online and in person
+
+### F19 The online audience is young, and so are the new rated players. A link between them is not shown. · `USE WITH CARE`
+**The short version:** the Twitch audience skews young (solid), chess viewers skew young (one chess source), and the new Chess.com and rated
+players are young too. They overlap in age. Nothing we found measures people moving from streams or YouTube to a board, so treat it as
+correlation. The only direct accounts are press anecdotes and the federation's own opinion.
+
+**(a) Is the audience young?**
+- **Twitch overall, `SOLID`** (three independent sources, all pre-2023 or dated):
+  - Twitch's own figure: 70% of viewers are 18-34 (internal data, global, 2022; C026).
+  - Pew: 20% of US teens 13-17 ever use Twitch in 2022; 26% of boys, 13% of girls (C027).
+  - US gamers, Oct 2021: 21% of 18-34 year olds often use Twitch for gaming/esports, vs 6% of 45-64 and 0% of 65+; 43% of 18-34 never use it (C028).
+- **Chess viewers, `USE WITH CARE`** (one chess source for 2021, plus a 2026 estimate):
+
+  | Chess.com Twitch + YouTube viewers, 2021 (C029) | Share |
+  |---|---|
+  | Under 18 | 5% |
+  | 18-24 | 34% |
+  | 25-34 | 31% |
+  | 35-44 | 15% |
+  | 45-54 | 8% |
+  | 55+ | 7% |
+
+  - By event on YouTube (C030): PogChamps quarter-final (22 Jun 2020) 18-24 was 47% and 25-34 was 38%. The Speed Chess Championship final and the World Championship final round (Dec 2021) skew a little older: 25-34 was 39% and 37%, and 18-24 was 33% and 32%. The blog's reading: 18-24 year olds prefer influencer events to elite chess.
+  - Streams Charts (Dec 2026, C031, no screenshot): the Twitch "Chess" channel's most common viewer age is 20-24. GWI via a secondary site (C032): Twitch 16-24 41%, 25-34 32%.
+  - YouGov, Jun 2024 (C033): 19% of US adults under 45 follow competitive chess at least somewhat closely (7% very, 12% somewhat), against 2% of those 45+.
+- **Caveats:** young people are over-represented on nearly every platform (YouTube is used by 95% of US teens, Pew 2022), so "young" is not special to chess. Under-13s are not visible in platform analytics. Only 5% of Chess.com's broadcast viewers are under 18, while the biggest rated-play growth is among teens (F05), so **Twitch alone does not look like the teen entry route**. YouTube and short video look likelier, per the sources below.
+
+**(b) Do young players say streams or YouTube got them into it?**
+- **Chess.com's new members were young (online, not rated or OTB).** Per Chess.com's director of news (C034, C035): of 8.9M new registrations in each of Jan and Feb 2023, "The largest age group was 15- to 21-year-olds" and the second was 21-25. He ties it to Levy Rozman's Shorts breakthrough: "They’re the ones following YouTube Shorts and TikTok and getting hooked by these new methods." That is his opinion, not a test.
+- **Executives and students (C036).** Chess.com's CEO: "People like Levy Rozman started to catch the interest of the junior high, high school, college-age dynamic... And once that happens, there’s more TikToks, more memes, and then kids are downloading the app." A 15-year-old in the Washington Post: "learning off YouTube and other social medias has been very entertaining." The same article says "It’s unclear what is driving the sudden adoration".
+- **Online to over-the-board, from the federation (C037-C041):**
+  - US Chess membership: 94,948 (end Feb 2020) → 51,777 (Apr 2021) → 100,179 (19 Feb 2023, first time above 100,000) → all-time high 117,716 (Feb 2024). On 1 Apr 2023, 61,420 of 104,645 members (58%) were 17 or younger.
+  - US Chess's own explanation (Chess Life, May 2023): "Combine this with the tailwind from “The Queen’s Gambit” and the streaming boom, and our members came back in droves." It lists vaccines, kids back in school and a return to over-the-board play first, and its timeline says membership began to "spike sharply as more OTB opportunities arise". That is the federation's opinion; no data split the factors.
+  - The annual report says growth was "fueled by a record-breaking number of new adults and youth". US Chess-rated OTB play was up (regular +63%, blitz +42%) while US Chess-rated online play was down (regular -53%) in the year to May 2023.
+  - Minnesota (Star Tribune, Feb 2024; C041): a surge "among students who found the game online during the pandemic and now are eager to play in person"; the state association says event players have doubled since 2021 and nearly half its members are in K-12.
+
+**Pairing with F05 (`SOLID` for the FIDE side):** the FIDE median age fell from 32 (2019) to 26 (2025), 84% of net growth was under 30, and active players aged 15-19 grew 65% and 20-24 grew 51%. Those are the same bands that dominated Chess.com's Jan-Feb 2023 registrations (15-21 and 21-25) and, at 18-34, its streaming audience. First-year players under 18 were 15.4k in 2018-19 and 27.5k in 2024-25 (F06). The ages line up. That is all it shows.
+
+**What does not fit, or is missing:**
+- **Timing.** Twitch chess peaked in Feb 2021 and fell about 90% (F14). The Chess.com youth wave came in Jan 2023 and rated first-year records in 2024-25. A Twitch-to-board route would need a long lag; press and Chess.com point to YouTube Shorts, TikTok and school word of mouth instead.
+- **No survey** of over-the-board or rated players asks how they found chess (C042). No FIDE or ECF source gives a cause. The ECF's June 2025 membership analysis has age profiles but no cause and changed its junior membership rules in 2022-23. The US Chess data pages and Streams Charts blocked our browser. The NYT piece on Chess.com's push to children (24 Apr 2023) is paywalled and was not read.
+- **Other explanations for young FIDE growth** are not ruled out: scholastic and federation programmes (F11: India, Spain, France), school vouchers inside US Chess's youth count, and reopening itself (F10). US Chess's youth share before 2020 was not found, so the 58% cannot show the board "got younger" on its own.
+- **Not causal.** Say "overlap" or "the same generation", not "streamers brought kids to clubs".
+- Figures/data: no chart yet. Sources are in `sources/news_articles.csv` (A085-A099) and screenshots M0100-M0115.
+
 ---
 
 ## Dropped (don't put these in the script)
@@ -357,7 +404,7 @@ January 2023 happened with no lockdown and no TV show.
 - *The US 2016–17 return dip.* It was a bug in our own code (names were stuck to FIDE IDs). Fixed on 2026-12-11.
 
 ## Open questions (good tasks for an agent)
-1. **Is the link between online and in-person play real?** Find first-hand accounts of people who started online in 2020–21 and later joined a club or played a rated event (Reddit, X), and get US Chess membership by year. This is the story's ending and is still a gap.
+1. **Is the link between online and in-person play real?** (Partly done, F19: US Chess membership by year is in C037, ages overlap, and the federation and press say yes, but no survey measures it. Still open: first-hand accounts from Reddit/X and a survey of new rated players.) Find first-hand accounts of people who started online in 2020–21 and later joined a club or played a rated event (Reddit, X), and get US Chess membership by year. This is the story's ending and is still a gap.
 2. Spain and France: did their federations start FIDE-rating school or junior events after 2021? Find a source.
 3. What explains the return rate beyond lockdowns? Test club density, GDP per capita and region against F07.
 4. Recompute the return rate by rating bracket on the 2018–19 definition. The earlier result (masters 90–95%, under 1400 63%) used 2015 comparisons.
