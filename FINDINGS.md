@@ -256,7 +256,7 @@ January 2023 happened with no lockdown and no TV show.
   | 55–64 | +5% |
   | 65+ | +28% |
 
-  Teens and young adults grew most, and the middle-aged are flat. The 65+ rise is mostly existing players ageing into the band, not newcomers (see F06: first-year players aged 30+ were down 18%).
+  Teens and young adults grew most, and the middle-aged are flat. The 65+ rise is likely existing players ageing into the band rather than newcomers (not yet tested) (see F06: first-year players aged 30+ were down 18%).
 
 ### F06 First-time players: a record wave, partly catch-up · `SOLID`
 - First-year players per year:
