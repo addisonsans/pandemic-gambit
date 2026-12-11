@@ -362,9 +362,10 @@ def youtube_search():
 
 
 def flash_vs_growth():
-    """The thesis in one chart: four measures, each indexed to 2019 = 100, one axis."""
+    """The thesis, honestly scaled: four small panels, each in its own real units, with the 2019 level dashed.
+    (An earlier version put all four on one 2019 = 100 index; that hid the very different sizes and units.)"""
     import matplotlib.ticker as mt
-    from style import LABEL, PX, TEXT
+    from style import LEFT, RIGHT, TOP, BOTTOM, TICK, LABEL, PX, TEXT, TEXT_2
     root = Path(__file__).resolve().parents[1]
     c = pd.read_csv(DATA / "chesscom_counters.csv").dropna(subset=["games today"])
     cc = c.groupby(c["month"].str[:4].astype(int))["games today"].mean()
@@ -374,30 +375,40 @@ def flash_vs_growth():
     t = t[t["month"] < "2026-12"]  # partial month
     tt = t.groupby(t["month"].str[:4].astype(int))["avg_viewers"].mean()
     f = pd.read_csv(DATA / "fide_active_age_long.csv").groupby("year")["players"].sum()
-    d = pd.DataFrame({"twitch": tt, "google": gg, "chesscom": cc, "fide": f}).loc[2017:]
-    d = d / d.loc[2019] * 100
-    fig, ax = frame("The flash faded. The game kept growing.",
-                    "Four measures of chess, each set to 2019 = 100 (yearly averages)",
-                    "TwitchTracker (Chess category; 2026 = Jan–Nov); Chess.com games-today counter (archived); "
-                    "Google Trends (topic Chess); FIDE rating lists.")
-    pandemic_band(ax)
-    ax.axhline(100, color=BASELINE, linewidth=2 * PX, zorder=1, linestyle=(0, (4, 4)))
-    series = [("twitch", WATCHING, "Twitch viewers", 0), ("chesscom", ONLINE, "Chess.com games", 0),
-              ("google", CONTEXT, "Google searches", 14), ("fide", IN_PERSON, "In-person players", -6)]
-    for col, color, name, dy in series:
-        s = d[col].dropna()
-        x = [pd.Timestamp(f"{y}-01-01") for y in s.index]
-        line(ax, x, s.values, color, end=False)
-        ax.scatter([x[-1]], [s.values[-1]], s=(11 * 2 * PX) ** 2, color=color, edgecolor=SURFACE, linewidth=4 * PX, zorder=5)
-        ax.annotate(f"{name}  {s.values[-1]:.0f}", (x[-1], s.values[-1]), xytext=(18, dy), textcoords="offset points",
-                    va="center", fontsize=LABEL * PX * 0.85, color=TEXT, annotation_clip=False)
-    pk = d["twitch"].idxmax()
-    ax.annotate(f"Twitch peak {d['twitch'].max():.0f}", (pd.Timestamp(f"{pk}-01-01"), d["twitch"].max()), xytext=(16, 0),
-                textcoords="offset points", va="center", fontsize=LABEL * PX * 0.85, color=TEXT)
-    years_axis(ax, "2017-01-01", "2026-03-01")
-    ax.set_ylim(0, 720)
-    ax.yaxis.set_major_locator(mt.FixedLocator([0, 100, 200, 300, 400, 500, 600, 700]))
-    axis_labels(ax, "Year", "Index (2019 = 100)")
+    panels = [(tt, WATCHING, "Watching: Twitch chess", "Average viewers at any moment", 20e3),
+              (cc, ONLINE, "Playing online: Chess.com", "Games played per day", 20e6),
+              (f, IN_PERSON, "Playing in person: FIDE", "Players with a rated result", 250e3),
+              (gg, CONTEXT, "Searching: Google", "Search score (peak month = 100)", 100)]
+    fig, ax0 = frame("The flash faded. The game kept growing.",
+                     "Four measures of chess, each in its own units. Dashed line = 2019 level. Yearly averages.",
+                     "TwitchTracker (Chess category; 2026 = Jan–Nov); Chess.com games-today counter (archived snapshots); "
+                     "FIDE rating lists; Google Trends (topic Chess, relative score).")
+    ax0.remove()
+    gx, gy = 0.12, 0.13
+    w = (RIGHT - LEFT - gx) / 2
+    h = (TOP - BOTTOM - gy) / 2
+    for i, (s_, color, name, unit, top) in enumerate(panels):
+        s_ = s_.loc[2017:]
+        col, row = i % 2, i // 2
+        ax = fig.add_axes([LEFT + col * (w + gx), BOTTOM + (1 - row) * (h + gy), w, h])
+        pandemic_band(ax, "")
+        x = [pd.Timestamp(f"{y}-01-01") for y in s_.index]
+        fmt = (lambda v: f"{v:.0f}") if top == 100 else compact
+        line(ax, x, s_.values, color, value_fmt=fmt)
+        ax.axhline(s_.loc[2019], color=TEXT_2, linewidth=1.5 * PX, linestyle=(0, (4, 4)), zorder=1)
+        ax.set_xlim(pd.Timestamp("2017-01-01"), pd.Timestamp("2026-06-01"))
+        ax.xaxis.set_major_locator(__import__("matplotlib.dates").dates.YearLocator(3))
+        ax.xaxis.set_major_formatter(__import__("matplotlib.dates").dates.DateFormatter("%Y"))
+        y_compact(ax, top)
+        ax.yaxis.set_major_locator(mt.MaxNLocator(4))
+        ax.tick_params(labelsize=(TICK - 6) * PX)
+        ax.text(0, 1.06, name, transform=ax.transAxes, fontsize=LABEL * PX * 0.9, fontweight="semibold", color=TEXT)
+        if s_.idxmax() not in (s_.index[-1],):
+            pk = s_.idxmax()
+            ax.annotate(f"Peak {fmt(s_.max())}", (pd.Timestamp(f"{pk}-01-01"), s_.max()), xytext=(12, 0),
+                        textcoords="offset points", va="center", fontsize=(TICK - 6) * PX, color=TEXT)
+        axis_labels(ax, None, unit)
+        ax.yaxis.label.set_size((TICK - 8) * PX)
     return save(fig, "16_flash_vs_growth")
 
 
