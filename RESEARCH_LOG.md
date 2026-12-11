@@ -99,3 +99,27 @@ Share of rated games, %:
 - **Games today (snapshot):** ~3.1M (2019) → ~10-11M (2021): roughly 3x, similar to Lichess. Spike to 17M in Mar 2023 (the early-2023 boom; Feb 2023 snapshot returned zeros, likely the server-overload period).
 - **Unlike Lichess, Chess.com kept growing after the boom:** within segment C, ~14M (Nov 2023) → ~19M (late 2025), +35%. Lichess was flat over the same period. The "online plateau" may be a Lichess story, not an online story. Need Chess.com's own statements (members, DAU) to confirm.
 - **Members** (counter until Sep 2020): 11.1M (Jan 2015) → 32.1M (Dec 2019) → 42.1M (Sep 2020). Lockdown added ~8M in six months (Mar-Sep 2020) vs ~6.6M in all of 2019. Registered accounts, not players.
+
+## 2026-12-11: Who came back, by country, and checks
+
+**Bug fixed.** `fide_lists.read_list` kept the name inside the ID field, so a player whose name FIDE reformatted
+(e.g. middle initial dropped, as happened to ~575 US players in the Jan 2018 list) looked like a dropout plus a
+newcomer. Active counts were unaffected; "new" counts were 3–6% too high (2024: 48,554, not 50,358). C006 corrected.
+`fide_baseline.py` (charts 10–11) parsed IDs correctly and is unaffected.
+
+**Return measure (Addison's definition).** Players active in 2018 or 2019 (213,703); share active again at any time in
+2021–2025: **70.5%** (63.2% by 2022). By federation: `data/processed/fide_return_by_fed.csv`. Lowest: Myanmar 38%,
+China 46%, Indonesia 49%, Malaysia 49%, India 51%, Bolivia 52%, Russia 54%, Iran 54%. Highest: Netherlands 89%,
+Slovakia 89%, Czechia 87%, Austria 86%. USA 71%, Germany 75%, France 78%, Spain 84%.
+
+**Checks (`src/return_checks.py`, `data/processed/fide_return_checks.csv`):**
+1. *Young pools?* Expected return from each federation's age mix (world age-specific rates) only ranges 64–75%.
+   Actual ranges 38–89%, so age explains little. India is 16 points below its age-expected rate, China 20.
+2. *Lockdown length* (OxCGRT days in 2020–22 with public events cancelled or gatherings ≤100): correlation with
+   return −0.45 across 62 federations. Under 600 days: 77.8% returned; 600+ days: 65.7%. Exceptions: Spain (896
+   days, 84%), so it's not the whole story; region/club density likely matter too (not yet tested).
+3. *Russia* is a war/sanctions story, not a pandemic one: active players 11.1k (2019) → 7.6k (2022) → 7.0k (2025);
+   only 491 of 14,819 moved federation (309 to the FIDE flag). Keep Russia out of the pandemic comparison.
+4. *Reopening timing.* First-year players, index 2019 = 100. Shorter-lockdown federations: 114 in 2022, 131 in 2023.
+   Longer-lockdown: 84 in 2022, 109 in 2023. Both ≈150–160 by 2024–25. Intake jumped as soon as events reopened
+   (pent-up demand), and then both groups kept rising to the same level, which points to a common later driver as well.

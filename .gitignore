@@ -9,3 +9,4 @@ media/audio/
 .venv/
 data/raw/chesscom_pages/
 *.bundle
+data/raw/oxcgrt/

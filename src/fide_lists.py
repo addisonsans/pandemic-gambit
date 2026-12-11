@@ -63,6 +63,7 @@ def read_list(year: int, kind: str = "standard") -> pd.DataFrame:
     bounds = {k: (starts[k], starts[order[i + 1]] if i + 1 < len(order) else None) for i, k in enumerate(order)}
     rows = [{k: line[a:b].strip() for k, (a, b) in bounds.items()} for line in lines[1:] if line.strip()]
     df = pd.DataFrame(rows)
+    df["id"] = df["id"].str.split().str[0]  # the ID column runs into Name; keep only the number
     df["rating"] = pd.to_numeric(df["rating"], errors="coerce")
     df["bday"] = pd.to_numeric(df["bday"], errors="coerce").where(lambda s: s > 1900)
     df["active"] = ~df["flag"].str.contains("i", na=False)
