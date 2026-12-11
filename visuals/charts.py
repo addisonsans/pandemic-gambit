@@ -505,10 +505,90 @@ def fide_age_histogram():
     return save(fig, "20_fide_age_histogram")
 
 
+def event_lift():
+    """Twitch Chess viewers during each big event vs the 4 weeks before (median day). Streamer events highlighted."""
+    t = pd.read_csv(DATA / "twitch_event_lift.csv")
+    e = pd.read_csv(Path(__file__).resolve().parents[1] / "data/raw/events/online_chess_events.csv")
+    t = t.merge(e[["event", "type"]], on="event")
+    short = {"World Championship Carlsen-Nepomniachtchi": "World Champ. Carlsen–Nepo", "World Championship Ding-Gukesh": "World Champ. Ding–Gukesh",
+             "World Championship Ding-Nepomniachtchi": "World Champ. Ding–Nepo", "Mogul Chessboxing Championship (Ludwig)": "Ludwig's Chessboxing*",
+             "Magnus Carlsen Invitational": "Carlsen Invitational", "The Queen's Gambit released": "Queen's Gambit release"}
+    short.update({"Candidates Tournament 2024 (Toronto)": "Candidates 2024", "Candidates Tournament 2026 (Cyprus)": "Candidates 2026"})
+    labels = [f"{short.get(n, n)}  ({pd.Timestamp(d):%b %Y})" for n, d in zip(t["event"], t["start"])]
+    fig, ax = frame("Title fights and streamer events move Twitch most",
+                    "Twitch Chess viewers during each event vs the 4 weeks before (average day vs median day)",
+                    "TwitchTracker daily averages (Chess category); event dates from Chess.com, FIDE, Wikipedia. "
+                    "*Streamed on YouTube, so it barely shows on Twitch.")
+    hbars(ax, labels, ((t["lift_avg"] - 1) * 100).tolist(), WATCHING,
+          highlight=[l for l, ty in zip(labels, t["type"]) if ty == "streamer/celebrity"])
+    from style import RIGHT, LABEL, PX, TEXT
+    pos = ax.get_position()
+    ax.set_position([0.36, pos.y0, RIGHT - 0.36, pos.height])
+    for i, (name, color) in enumerate((("Streamer / celebrity event", WATCHING), ("Elite chess or other", CONTEXT))):
+        ax.scatter([0.30 + i * 0.42], [1.05], s=(28 * PX) ** 2, marker="s", color=color, transform=ax.transAxes, clip_on=False)
+        ax.text(0.32 + i * 0.42, 1.05, name, transform=ax.transAxes, va="center", fontsize=LABEL * PX * 0.75, color=TEXT)
+    axis_labels(ax, "Change in daily viewers vs the 4 weeks before", None)
+    return save(fig, "21_event_lift")
+
+
+def event_timeline():
+    """Twitch Chess daily viewers 2020-2026 with the big online and elite events marked at their peak day."""
+    import matplotlib.dates as mdates
+    from style import LABEL, PX, TEXT, TEXT_2, BASELINE
+    root = Path(__file__).resolve().parents[1]
+    v = pd.read_csv(root / "data/raw/twitch/twitchtracker_chess_daily.csv", parse_dates=["date"]).set_index("date")["avg_viewers"]
+    v = v["2020-01-01":]
+    t = pd.read_csv(DATA / "twitch_event_lift.csv", parse_dates=["peak_day"])
+    short = {"Magnus Carlsen Invitational": "Carlsen Invitational", "FIDE Online Olympiad": "Online Olympiad",
+             "The Queen's Gambit released": "Queen's Gambit", "World Championship Carlsen-Nepomniachtchi": "World Ch. 2021",
+             "Mogul Chessboxing Championship (Ludwig)": "Chessboxing (on YouTube)", "World Championship Ding-Nepomniachtchi": "World Ch. 2023",
+             "World Championship Ding-Gukesh": "World Ch. 2024"}
+    short.update({"Candidates Tournament 2024 (Toronto)": "Candidates 2024", "Candidates Tournament 2026 (Cyprus)": "Candidates 2026"})
+    # label position (date, viewers, alignment), set by hand so labels and leader lines don't collide
+    vert = {"Magnus Carlsen Invitational": 0, "PogChamps 1": 0, "FIDE Online Olympiad": -8, "PogChamps 2": 8,
+            "The Queen's Gambit released": 0}  # x nudge in points
+    # (label date, label height, alignment, elbow): elbow leaders run across, then straight down to the dot
+    pos = {"Magnus Carlsen Invitational": ("2020-01-20", 32e3, "left", True), "PogChamps 1": ("2020-01-20", 38e3, "left", True),
+           "FIDE Online Olympiad": ("2020-01-20", 44e3, "left", True), "PogChamps 2": ("2020-01-20", 50e3, "left", True),
+           "The Queen's Gambit released": ("2020-01-20", 56e3, "left", True), "BlockChamps": ("2020-12-01", 64e3, "right", True),
+           "PogChamps 3": ("2021-03-20", 64e3, "left", True), "PogChamps 4": ("2021-08-01", 30e3, "center", False),
+           "World Championship Carlsen-Nepomniachtchi": ("2022-01-15", 58e3, "left", False),
+           "Mogul Chessboxing Championship (Ludwig)": ("2022-09-01", 30e3, "center", False),
+           "World Championship Ding-Nepomniachtchi": ("2023-04-20", 36e3, "center", False), "PogChamps 5": ("2023-10-15", 22e3, "center", False),
+           "Candidates Tournament 2024 (Toronto)": ("2024-03-01", 30e3, "center", False), "World Championship Ding-Gukesh": ("2024-11-01", 25e3, "center", False),
+           "PogChamps 6": ("2025-07-15", 19e3, "center", False), "Candidates Tournament 2026 (Cyprus)": ("2026-04-10", 44e3, "center", False)}
+    fig, ax = frame("The big moments for chess on Twitch",
+                    "Twitch Chess category, average viewers per day (thin) and 7-day average (thick), with major events",
+                    "TwitchTracker daily averages (Chess category). Event dates: Chess.com, FIDE, Wikipedia. "
+                    "Dots mark each event's biggest day.")
+    ax.plot(v.index, v.values, color=CONTEXT, linewidth=1.5 * PX, zorder=2)
+    line(ax, v.index, v.rolling(7, center=True, min_periods=4).mean().values, WATCHING, end=False)
+    for _, r in t.iterrows():
+        x, y = r["peak_day"], v.get(r["peak_day"])
+        ax.scatter([x], [y], s=(16 * PX) ** 2, color=TEXT, edgecolor=SURFACE, linewidth=3 * PX, zorder=6)
+        if r["event"] in vert:  # 2020 cluster: vertical label standing on the dot
+            ax.annotate(short.get(r["event"], r["event"]), (x, y), xytext=(vert[r["event"]], 10), textcoords="offset points",
+                        rotation=90, ha="center", va="bottom", fontsize=LABEL * PX * 0.62, color=TEXT)
+            continue
+        lx, ly, ha, elbow = pos[r["event"]]
+        arrow = dict(arrowstyle="-", color=TEXT_2, linewidth=1.2 * PX, shrinkA=4, shrinkB=6)
+        if elbow:
+            arrow.update(connectionstyle="angle,angleA=0,angleB=90,rad=0", relpos=(1, 0.5) if ha == "left" else (0, 0.5))
+        ax.annotate(short.get(r["event"], r["event"]), (x, y), xytext=(pd.Timestamp(lx), ly), textcoords="data",
+                    ha="right" if (elbow and ha == "right") else ha, va="center", fontsize=LABEL * PX * 0.68, color=TEXT,
+                    arrowprops=arrow)
+    ax.set_xlim(v.index[0], v.index[-1])
+    ax.xaxis.set_major_locator(mdates.YearLocator())
+    ax.xaxis.set_major_formatter(mdates.DateFormatter("%Y"))
+    y_compact(ax, 70e3)
+    axis_labels(ax, "Date", "Average viewers per day")
+    return save(fig, "22_event_timeline")
+
+
 if __name__ == "__main__":
     for f in (lichess_games, fide_active, fide_new_players, fide_formats, fide_ages, fide_countries,
               lichess_variants, lichess_time_controls, chesscom_games, fide_age_groups, fide_first_year,
               google_trends, twitch_chess, youtube_search, twitch_weekday,
               flash_vs_growth, boom_daily, reopening, fide_active_world,
-              fide_age_histogram):
+              fide_age_histogram, event_lift, event_timeline):
         print(f())

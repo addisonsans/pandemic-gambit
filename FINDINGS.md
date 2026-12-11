@@ -40,6 +40,14 @@ all kept rising and are at or near records in 2025–26. The boom era (late 2020
 | In-person players (FIDE) | 60 (low point) | 124 (2025) |
 
 Twitch went up fast and came down. Everything else kept rising. Chess.com overtook Twitch's peak growth by 2025.
+- **What the Chess.com line counts: games, not players.** It's the "games today" counter on Chess.com's homepage, from
+  archived copies of the page. The "players online now" counter is also archived, but it's a single moment that depends on
+  the time of capture, and it looks like it changed definition in 2024 (221k average in 2023 → 98k in 2024). Don't use it. Real player
+  counts (monthly active users) need Chess.com's own statements (open question 5).
+- **Twitch's yearly numbers aren't driven by one-day outliers.** Dropping each year's 10 biggest days barely moves them
+  (2021: 15.9k → 15.1k; 2026: 3.5k → 3.2k).
+- **Twitch is at its floor right now.** The median day in 2026 is 2.7k viewers, the lowest since 2019 (2.0k). Outside big events,
+  Twitch chess is roughly back where it started, though events still spike it (Candidates 2026: 35k on 10 Apr).
 Data: the same files as F02, F04, F13 and F14.
 
 ## The one-paragraph story so far
@@ -219,6 +227,39 @@ January 2023 happened with no lockdown and no TV show.
 - **Second-biggest day ever: Fri 3 Dec 2021,** 53.3k average viewers. Likely World Championship Game 6, Carlsen vs Nepomniachtchi,
   the longest game in world championship history. That's to be verified.
 - Figures: `visuals/out/15_twitch_weekday.png` (weekly cycle), `17_boom_daily.png` (Mar 2020–Dec 2021 day by day: the summer-2020 bump, the run-up after The Queen's Gambit, the PogChamps 3 peak and the World Championship spike) · Data: `data/processed/twitch_weekday.csv` · Script: `src/twitch_weekday.py`
+
+### F18 Big events and Twitch: title fights now move it most · `USE WITH CARE`
+- Event list with dates and sources: `data/raw/events/online_chess_events.csv` (16 events, 2020–2026).
+- Twitch Chess viewers during each event, average day vs the median day of the 4 weeks before:
+
+  | Event | Dates | Change |
+  |---|---|---|
+  | Candidates 2026 (Cyprus) | 28 Mar–16 Apr 2026 | **+220%** (10 Apr: 35k, 13x the usual day) |
+  | World Championship Carlsen–Nepomniachtchi | 26 Nov–10 Dec 2021 | +178% (3 Dec: 53k) |
+  | World Championship Ding–Gukesh | 25 Nov–12 Dec 2024 | +138% |
+  | BlockChamps (Botez, Minecraft streamers) | 16 Jan 2021 | +121% (43k) |
+  | Magnus Carlsen Invitational | 18 Apr–3 May 2020 | +108% |
+  | PogChamps 1 | 5–19 Jun 2020 | +102% |
+  | Candidates 2024 (Toronto) | 3–21 Apr 2024 | +93% (last round 21 Apr: 18k) |
+  | PogChamps 6 | 29 Apr–2 May 2025 | +57% |
+  | PogChamps 3 | 14–23 Feb 2021 | +53% (all-time peak 15 Feb: 55k daily avg, 370k concurrent) |
+  | PogChamps 4 | 29 Aug–12 Sep 2021 | +38% |
+  | PogChamps 5 | 26–30 Jul 2023 (year not verified) | +35% |
+  | World Championship Ding–Nepomniachtchi | 9–30 Apr 2023 | +23% |
+  | FIDE Online Olympiad | 25 Jul–30 Aug 2020 | +17% |
+  | PogChamps 2 | 21 Aug–6 Sep 2020 | −2% |
+  | The Queen's Gambit released | 23 Oct 2020 | −15% (no immediate Twitch effect: the climb came over the next 3 months) |
+  | Ludwig's Mogul Chessboxing | 11 Dec 2022 | −30% (streamed on YouTube, so it doesn't show on Twitch) |
+
+- **The story shifts over time.** In 2020–21, streamer and celebrity events (PogChamps, BlockChamps) drove the peaks.
+  Since 2022 the biggest spikes are elite over-the-board title fights (World Championships, Candidates).
+  The new audience stayed interested in top-level chess even after the celebrity events faded.
+- **Caveats:**
+  - These are Twitch-only, daily averages, not peak concurrent viewers.
+  - The baseline is the 4 weeks before each event, so an event that follows another one looks smaller.
+  - Unexplained spikes remain: 19–20 Apr 2021, 17 Jun 2022.
+- Figures: `visuals/out/21_event_lift.png` (bars) and `22_event_timeline.png` (daily line 2020–2026 with events marked) ·
+  Data: `data/processed/twitch_event_lift.csv`
 
 ---
 
