@@ -24,6 +24,12 @@ Last updated 2026-12-11.
 
 ---
 
+## Working thesis (Addison, 2026-12-11)
+**There was a flash in the pan, and the game kept growing anyway.** The pandemic and The Queen's Gambit created a
+massive, short-lived spike: Twitch chess viewing peaked in January–February 2021 and then fell about 90% (F14). But that
+spike wasn't the story's peak. Search interest (F13, F15), Chess.com activity (F02) and young in-person players (F05, F06)
+all kept rising and are at or near records in 2025–26. The boom era (late 2020 to early 2021) is the part to dig into.
+
 ## The one-paragraph story so far
 The internet was already opening chess up before COVID. Lichess grew 5x from 2016 to 2019, and in-person rated
 chess was growing too. The pandemic blew up online play and shut in-person play for nearly two years. How many in-person
@@ -139,6 +145,30 @@ January 2023 happened with no lockdown and no TV show.
 - **Peaks:** April 2023 (92), December 2024 and February 2025 (91), and November 2026 (100).
 - **Caveat:** Google's YouTube data is missing Jan–Jul 2017 (zeros in the source, shown as a gap).
 - Figure: `visuals/out/14_youtube_search.png` · Data: `data/raw/google_trends/chess_topic_youtube_world.csv`
+
+### F16 Boom-era daily search pattern: weekends and holidays, not Tuesdays · `USE WITH CARE`
+- Daily Google searches for chess, in 90-day windows. Each day is compared with its own week's average (100 = average day):
+
+  | Era | Mon | Tue | Wed | Thu | Fri | Sat | Sun |
+  |---|---|---|---|---|---|---|---|
+  | Before (Sep 2019–Feb 2020) | 96 | 96 | 97 | 98 | 101 | 105 | 107 |
+  | Boom (Oct 2020–Jun 2021) | 98 | 97 | 95 | 96 | 100 | 107 | 109 |
+  | Now (Jun–Nov 2026) | 99 | 99 | 98 | 98 | 100 | 103 | 103 |
+
+  The weekend effect is strongest in the boom era. **There's no Tuesday bump in searches.** That doesn't rule out Titled Tuesday
+  spikes in viewing, because viewers go straight to streams without searching. Testing that needs daily Twitch data (open question 10).
+  YouTube searches are nearly flat across the week (±2%).
+- **Biggest spike days in the boom era** (each compared with its surrounding month):
+
+  | Days | Spike | Likely cause |
+  |---|---|---|
+  | Christmas to New Year 2020–21 | +23–31% | Holidays; the show came out two months earlier |
+  | Sun 1 Nov 2020 | +26% | Not identified |
+  | Sun 14 Feb 2021 | +19% | PogChamps 3 opening day |
+
+- **Biggest recent spike:** 19–21 Sep 2026, up to +79%. The cause isn't identified yet. Check this before using it.
+- **Caveat:** daily values are scaled within each 90-day window, so use them for patterns within a window, not to compare levels across windows.
+- Data: `data/raw/google_trends/daily_*.csv` · Script: `src/google_trends_daily.py`
 
 ---
 
