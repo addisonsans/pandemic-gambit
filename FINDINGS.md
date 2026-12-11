@@ -39,7 +39,7 @@ January 2023 happened with no lockdown and no TV show.
 > **Coverage gap:** the online half leans on Lichess because it's the only site that publishes every game. Chess.com
 > is several times bigger, and all we have from it is homepage counters (F02). Don't present Lichess as "online chess".
 > Name it as one site, or pair it with Chess.com. Wider sources still to collect (open questions 8–11): Google Trends,
-> Chess.com's own published figures, Twitch and YouTube viewing, and app store rankings.
+> Chess.com's own published figures, Twitch and YouTube viewing (see F14), and app store rankings.
 
 ### F01 Lichess exploded, then levelled off · `SOLID`
 - Monthly rated games: 6.5M (2016) → 36M (2019). +66% from Feb to Apr 2020. Doubled from 40.4M (Nov 2019) to 78.3M
@@ -153,6 +153,44 @@ January 2023 happened with no lockdown and no TV show.
 
 ---
 
+
+### F13 Google Trends: “chess” interest rose through the decade · `SOLID` (relative index)
+- Worldwide monthly Google Trends interest for the query **chess** (0–100 within this window), exported 2026-12-11:
+  - 2019 average: **21**
+  - Nov 2020 (Queen’s Gambit month): **38**
+  - Feb 2023 (Chess.com boom month): **58** — higher than the Queen’s Gambit month on this index
+  - Yearly averages: 2019 21 → 2020 25 → 2021 27 → 2022 31 → 2023 **45** → 2024 41 → 2025 44
+- Separate export for **“queen's gambit”** (own 0–100 scale): peaks at **100 in Nov 2020**, then 56 (Dec), 33 (Jan 2021), and falls toward single digits by mid-2021.
+- Netflix’s own claim (article A051): Google search queries for chess “have doubled” and “how to play chess” hit a nine-year peak after the show launched.
+- **Caveats:**
+  - Trends is a **relative** index, not search volume. Don’t treat 58 as “58% of people.”
+  - Dec 2026 equals 100 in the chess series and may be an incomplete/partial month — don’t use it as the story climax.
+  - US-only and multi-term comparisons were rate-limited this run; Claude is pulling daily Oct 2020–Jun 2021 separately — don’t duplicate that work.
+- Figure: `findings/figures/F13_google_trends_chess.png` · Data: `data/raw/google_trends/chess_worldwide_2015_2026.csv`, `queens_gambit_worldwide_2015_2026.csv`
+
+### F14 Twitch was the flash; search, YouTube and play kept growing · `USE WITH CARE`
+- **Twitch Chess category (concurrent viewing, not unique people) — TwitchTracker export 2026-12-11 (A066):**
+  - Daily series: `data/raw/twitch/twitchtracker_chess_by_day.csv` (3,676 days). Monthly: `twitchtracker_chess_by_month.csv` + month table JSON.
+  - **All-time peak viewers: 370,111 on 2021-02-15** (PogChamps 3 window — celebrities, not elite classical). Window CSV: `chess_daily_2021_jan_mar.csv`.
+  - **Feb 2021 month:** avg viewers **32,733**; peak **370,111**; hours watched **21,973,161**.
+  - **Jan 2021:** hours **18,303,746**; **Mar 2021:** hours **16,801,464**.
+  - **Oct 2022 comparison month:** avg **7,040**; peak **50,317**; hours **4,800,864** (−**78%** hours vs Feb 2021). Daily window: `chess_daily_2022_oct.csv`.
+  - Recent months (2025–26 table) often ~**1.5–3.2M** hours — about **85–93%** below the Feb 2021 hours peak, i.e. Addison’s “~90% down” ballpark.
+  - StreamElements press figures still useful as independent corroboration: ~1M hours Feb 2020 → ~21M Feb 2021 (A054–A055).
+- **Everything else did not flash and die:**
+  - Google Trends “chess” yearly average kept climbing into 2023–25 (F13).
+  - Chess.com kept setting records into Jan–Feb 2023 with **no lockdown and no TV show** (F02; A022–A026; A060 app-store #1; A061 third-wave membership numbers).
+  - YouTube teaching scale: GothamChess **4.29M** subscribers and **>1B** views by Oct 2023, with Rozman claiming **300M** views in Jan 2023 alone (A059); ~**400k** new subs in Jan 2023 (A060).
+  - Streamer followings that stuck from 2020: BotezLive **61k → 581k** Twitch followers across 2020 (A058); Hikaru **>10×** Twitch followers by Mar 2021 vs a year earlier (A062).
+  - In-person: young first-time players and return-to-trend boards are F04–F06 — the durable half.
+- **Story line:** Twitch watching was a **celebrity/PogChamps spike** that collapsed; discovery and play (search, YouTube, Chess.com, juniors OTB) kept growing.
+- **Caveats:**
+  - Hours watched and average viewers are **concurrency**, not unique spectators.
+  - Chess **category** only — misses chess streamed under Just Chatting or other games.
+  - 370k peak ≠ “370k chess fans forever”; it was a PogChamps 3 moment.
+  - TwitchTracker daily/monthly series now archived (A066). Streams Charts / SullyGnome live still Cloudflare-blocked in headless. Average viewers = concurrency, not uniques.
+- Sources: A014–A021, A054–A056, A058–A062, A065–A066; media M0071–M0078 · Open questions 5/10 largely closed for peaks/comparison; Streams Charts still open.
+
 ## Dropped (don't put these in the script)
 - *"In-person chess came back bigger than ever, thanks to the pandemic."* It's back on its old trend (F04).
 - *"New young players stick around better since the pandemic."* The +4–8 points is within the 20-year range.
@@ -166,14 +204,13 @@ January 2023 happened with no lockdown and no TV show.
 2. Spain and France: did their federations start FIDE-rating school or junior events after 2021? Find a source.
 3. What explains the return rate beyond lockdowns? Test club density, GDP per capita and region against F07.
 4. Recompute the return rate by rating bracket on the 2018–19 definition. The earlier result (masters 90–95%, under 1400 63%) used 2015 comparisons.
-5. Twitch and YouTube chess viewing since 2015: the spectator side, which has no chart yet.
+5. Twitch and YouTube chess viewing since 2015: **partially answered in F14** (peak + collapse vs durable YouTube). Full monthly Twitch hours series still needed (Cloudflare).
 6. How has chess teaching changed? (From Addison's script outline. No data yet.)
 7. Check the North American Open attendance figures (article A041) and the Seattle club article (A039). Grok's directive covers these.
-8. **Google Trends** for "chess", worldwide and by country, monthly since 2015. It's the one measure of interest that
-   covers every site and casual players. Export the CSV to `data/raw/google_trends/`.
+8. **Google Trends** for "chess": **monthly worldwide done (F13)**. Daily Oct 2020–Jun 2021 and weekday cycle owned by Claude — do not duplicate. US/country exports still useful.
 9. **Chess.com's own numbers over time:** members, daily active users, games per day and records, from their blog,
    press releases and press coverage. One row per figure in `sources/news_articles.csv`, with the verbatim quote.
-10. **Twitch and YouTube chess viewing** since 2015, from SullyGnome, TwitchTracker or Streams Charts: monthly hours watched for the Chess category.
+10. **TwitchTracker daily/monthly archived (F14 / A066).** Streams Charts still Cloudflare-blocked; optional corroboration only.
 11. **App store rankings** for Chess.com and Lichess (the January 2023 #1 free app claim).
 12. **Female interest outside rated play:**
     - US Chess membership by gender over time
