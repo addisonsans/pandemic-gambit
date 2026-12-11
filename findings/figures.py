@@ -77,6 +77,54 @@ def lockdown_vs_return():
     return save(fig, "F08_lockdown_vs_return")
 
 
+def youtube_leaders():
+    """F17: subscribers of the biggest YouTube chess channels, from Wayback snapshots of the channel pages
+    plus the live pages on 2026-12-11. Gaps longer than 200 days are not bridged."""
+    from style import WATCHING
+    raw = pd.read_csv(HERE.parent / "data/raw/youtube_chess/wayback_channel_subs.csv")
+    raw = raw[raw.status == "kept"].copy()
+    raw["d"] = pd.to_datetime(raw.snapshot_date)
+    live = pd.read_csv(HERE.parent / "data/raw/youtube_chess/youtube_live_2026-12-11.csv").set_index("channel")
+    series = [("GothamChess", WATCHING, "GothamChess"), ("GMHikaru", TEXT_2, "Hikaru"),
+              ("agadmator", TEXT, "agadmator"), ("ChessNetwork", CONTEXT, "ChessNetwork"),
+              ("thechesswebsite", CONTEXT, "thechesswebsite")]
+    fig, ax = frame("One channel took the lead in 2021 and kept pulling away",
+                    "YouTube subscribers of the largest chess channels (hand-picked set, not an official ranking)",
+                    "Wayback Machine snapshots of YouTube channel pages; live YouTube pages on 2026-12-11. Gaps over 200 days not bridged.")
+    ax.set_position([style.LEFT, style.BOTTOM, 0.72 - style.LEFT, style.TOP - style.BOTTOM])  # room for end labels
+    pandemic_band(ax)
+    event(ax, style.EVENTS["queens_gambit"], "The Queen's Gambit", align="left")
+    style.years_axis(ax, start="2015-01-01", end="2026-12-31")
+    nudge = {"ChessNetwork": -14, "thechesswebsite": 14}
+    for ch, col, lab in series:
+        t = raw[raw.channel == ch].sort_values("d")
+        t = t[(t.d >= "2015-01-01") & (t.subscribers >= 100_000)]  # skips the very first tiny agadmator snapshots
+        xs, ys = list(t.d), list(t.subscribers)
+        if ch in live.index:
+            xs.append(pd.Timestamp("2026-12-11")); ys.append(float(live.loc[ch, "subscribers_approx"]))
+        seg_x, seg_y = [xs[0]], [ys[0]]
+        segs = []
+        for a, b, c in zip(xs[1:], ys[1:], xs[:-1]):
+            if (a - c).days > 200:
+                segs.append((seg_x, seg_y)); seg_x, seg_y = [], []
+            seg_x.append(a); seg_y.append(b)
+        segs.append((seg_x, seg_y))
+        for i, (sx, sy) in enumerate(segs):
+            if i < len(segs) - 1 or ch not in nudge:
+                line(ax, sx, sy, col, lab if i == len(segs) - 1 else None,
+                     (lambda v: style.compact(v)) if i == len(segs) - 1 else None, end=(i == len(segs) - 1))
+            else:
+                line(ax, sx, sy, col, end=False)
+        if ch in nudge:
+            ax.scatter([xs[-1]], [ys[-1]], s=(11 * 2 * PX) ** 2, color=col, edgecolor=style.SURFACE, linewidth=2 * PX, zorder=5)
+            ax.annotate(f"{lab}  {style.compact(ys[-1])}", (xs[-1], ys[-1]), xytext=(18, nudge[ch]), textcoords="offset points",
+                        fontsize=LABEL * PX, color=TEXT, va="center", fontweight="medium", annotation_clip=False)
+    ax.set_ylim(0, 10_000_000)
+    style.y_compact(ax)
+    axis_labels(ax, "Year", "YouTube subscribers")
+    return save(fig, "F17_youtube_chess_leaders")
+
+
 if __name__ == "__main__":
-    for f in (girls_share, return_by_country, lockdown_vs_return):
+    for f in (girls_share, return_by_country, lockdown_vs_return, youtube_leaders):
         print(f())
