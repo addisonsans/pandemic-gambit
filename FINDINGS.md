@@ -110,7 +110,14 @@ January 2023 happened with no lockdown and no TV show.
   | Sep 2026 | 3.6k | 52 | 0.61M |
   | Dec 2026 (live) | 8.2k | 88 | 1.37M |
 
-- All-time peak: 370,111 concurrent viewers on 2021-02-15. Peak live channels: 337 on 2021-01-29.
+- All-time peak: 370,111 concurrent viewers on 2021-02-15 (Streams Charts: 21:30). Peak live channels: 337 on 2021-01-29.
+  - **The peak was PogChamps 3,** Chess.com's amateur tournament for streamers and celebrities (xQc, MrBeast, Pokimane,
+    Ludwig and others). It started on Feb 14, 2021 and ran through Feb 23.
+  - Before that, the single-stream record belonged to BlockChamps (Jan 2021, 150k+ peak).
+  - Feb 2021 was a monthly record for the category: 21M hours watched. Sources: chess.com news; gameworldobserver.com, 2021-03-16. Not yet in the source registry.
+  - So the biggest moment for watching chess was an online celebrity event, not elite chess.
+- **What these numbers cover:** only the Twitch Chess category. They miss YouTube, Kick, chess.com's own site, and streamers who
+  play chess under another category (e.g. Just Chatting). Viewer figures are concurrent viewers (people watching at the same moment), not unique viewers.
 - **Viewers are down about 90% from the January 2021 peak** (to 3–4k in 2024–26), and streamers are down about two-thirds
   (164 → about 50). The December 2026 reading is higher, but it's one week and may reflect the November 2026 event.
 - **This doesn't mean people stopped watching chess.** YouTube searches kept rising (F15), and Google searches too (F13).
@@ -246,6 +253,7 @@ January 2023 happened with no lockdown and no TV show.
 10. Twitch: partly done (F14, sparse snapshots). Still needed:
     - monthly hours watched and streamers since 2016 (TwitchTracker's monthly table, visible in a normal browser; a screenshot or CSV works)
     - a pre-pandemic baseline
+    - **daily data for Jan–Mar 2021 and a normal later month,** to test the weekly cycle (e.g. Titled Tuesday spikes) and event spikes. TwitchTracker's Daily chart or Streams Charts would have it.
     - whether big chess streamers moved to YouTube or Kick, and when
     - YouTube chess channel views and subscribers over time (GothamChess, Hikaru, chess.com), from Social Blade or similar
 11. **App store rankings** for Chess.com and Lichess (the January 2023 #1 free app claim).
