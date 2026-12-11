@@ -36,6 +36,11 @@ January 2023 happened with no lockdown and no TV show.
 
 ## Online
 
+> **Coverage gap:** the online half leans on Lichess because it's the only site that publishes every game. Chess.com
+> is several times bigger, and all we have from it is homepage counters (F02). Don't present Lichess as "online chess".
+> Name it as one site, or pair it with Chess.com. Wider sources still to collect (open questions 8–11): Google Trends,
+> Chess.com's own published figures, Twitch and YouTube viewing, and app store rankings.
+
 ### F01 Lichess exploded, then levelled off · `SOLID`
 - Monthly rated games: 6.5M (2016) → 36M (2019). +66% from Feb to Apr 2020. Doubled from 40.4M (Nov 2019) to 78.3M
   (Nov 2020). About 90M a month since 2021.
@@ -115,13 +120,16 @@ January 2023 happened with no lockdown and no TV show.
 - **Russia is a war story:** active players went 11.1k (2019) → 7.6k (2022) → 7.0k (2025), and only 491 players moved federation. Keep it out of pandemic comparisons.
 - Figure: `findings/figures/F08_lockdown_vs_return.png` · Data: `data/raw/oxcgrt/` (not committed; download URL is in `src/return_checks.py`)
 
-### F09 The Queen's Gambit didn't bring girls to rated chess · `SOLID` (for FIDE-rated play)
+### F09 The Queen's Gambit didn't change who enters rated tournaments · `SOLID` for rated play; `OPEN` for interest overall
 - Girls and women as a share of first-year players: 11.6% (2019) → 11.3% (2022) → 12.4% (2025), within the 2015–19 range of 11.2–11.9%.
 - **Teenagers went the other way:** the share among 14–17 year-olds fell from 15.3% (2019) to 13.5% (2025).
 - **US (the show's home market):** 8.5% in both 2018–19 and 2024–25.
 - The number of girls doubled, but only in line with boys. Girls stay as well as boys or better: 60–65% are still active two years on, against 57–63% of boys.
 - Share of women among active players: 8.8%, unchanged since 2019. The BBC's 16.5% claim (article A049) is not supported by FIDE's lists.
-- **Caveat:** rated in-person chess is a narrow funnel. A Queen's Gambit effect could exist online or in unrated school chess, where this data can't see it.
+- **What this does NOT show:** that female interest didn't rise. FIDE-rated play is the most competitive slice of
+  chess, and most new players (Addison included) never enter it. Interest most likely went online or into casual play,
+  where FIDE can't see it. A possible story point: *the show sparked interest, but very little of it turned into tournament play.*
+- **Next:** measure female interest outside rated play (open question 12).
 - Figure: `findings/figures/F09_girls_share_new.png` · Data: `data/processed/fide_girls_share_new.csv`, `fide_girls_new_by_fed.csv`
 
 ### F10 Reopening timing: pent-up demand, then a shared wave · `USE WITH CARE`
@@ -148,7 +156,8 @@ January 2023 happened with no lockdown and no TV show.
 ## Dropped (don't put these in the script)
 - *"In-person chess came back bigger than ever, thanks to the pandemic."* It's back on its old trend (F04).
 - *"New young players stick around better since the pandemic."* The +4–8 points is within the 20-year range.
-- *"The Queen's Gambit brought a wave of girls into chess."* Not in rated play (F09).
+- *"The Queen's Gambit brought a wave of girls into **rated tournament** chess."* It didn't (F09). Whether it raised
+  female interest overall is still open, so don't claim either way yet.
 - *"Women went from 10% to 16.5% of FIDE players"* (BBC). Not supported by the lists, and the definition is unknown.
 - *The US 2016–17 return dip.* It was a bug in our own code (names were stuck to FIDE IDs). Fixed on 2026-12-11.
 
@@ -160,3 +169,14 @@ January 2023 happened with no lockdown and no TV show.
 5. Twitch and YouTube chess viewing since 2015: the spectator side, which has no chart yet.
 6. How has chess teaching changed? (From Addison's script outline. No data yet.)
 7. Check the North American Open attendance figures (article A041) and the Seattle club article (A039). Grok's directive covers these.
+8. **Google Trends** for "chess", worldwide and by country, monthly since 2015. It's the one measure of interest that
+   covers every site and casual players. Export the CSV to `data/raw/google_trends/`.
+9. **Chess.com's own numbers over time:** members, daily active users, games per day and records, from their blog,
+   press releases and press coverage. One row per figure in `sources/news_articles.csv`, with the verbatim quote.
+10. **Twitch and YouTube chess viewing** since 2015, from SullyGnome, TwitchTracker or Streams Charts: monthly hours watched for the Chess category.
+11. **App store rankings** for Chess.com and Lichess (the January 2023 #1 free app claim).
+12. **Female interest outside rated play:**
+    - US Chess membership by gender over time
+    - Chess.com statements on women and girls signing up after The Queen's Gambit
+    - surveys of who plays chess, broken down by gender (YouGov etc.)
+    - female chess streamers' follower growth (e.g. the Botez sisters, 61K → 450K Twitch followers in 2020)
