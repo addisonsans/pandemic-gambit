@@ -36,3 +36,5 @@ Inter (bundled in `fonts/`; install it on your machine so After Effects titles m
 | `NAME.png` | 1920x1080 on the dark background: drop straight into the edit |
 | `NAME_alpha.png` | transparent background: composite over footage in AE |
 | `NAME.svg` | vector with live text: animate parts separately in AE/Illustrator |
+
+- **Label both axes on every chart** (`axis_labels(ax, x, y)`; small multiples use `fig_axis_labels(fig, x, y)`). Small and gray, so the data stays the focus.
