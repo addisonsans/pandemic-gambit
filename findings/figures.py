@@ -78,7 +78,7 @@ def lockdown_vs_return():
 
 
 def youtube_leaders():
-    """F17: subscribers of the biggest YouTube chess channels, from Wayback snapshots of the channel pages
+    """F18: subscribers of the biggest YouTube chess channels, from Wayback snapshots of the channel pages
     plus the live pages on 2026-12-11. Gaps longer than 200 days are not bridged."""
     from style import WATCHING
     raw = pd.read_csv(HERE.parent / "data/raw/youtube_chess/wayback_channel_subs.csv")
@@ -122,7 +122,7 @@ def youtube_leaders():
     ax.set_ylim(0, 10_000_000)
     style.y_compact(ax)
     axis_labels(ax, "Year", "YouTube subscribers")
-    return save(fig, "F17_youtube_chess_leaders")
+    return save(fig, "F18_youtube_chess_leaders")
 
 
 if __name__ == "__main__":

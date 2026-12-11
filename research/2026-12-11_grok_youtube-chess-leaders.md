@@ -1,6 +1,6 @@
 # Who led the YouTube chess category over time (Grok, 2026-12-11)
 
-Branch `grok/youtube-chess-leaders` (from main 1cc0396). Not pushed. Finding: F17. Claims: C015-C025. Articles: A067-A084. Media: M0079-M0099. Sources: S20-S24.
+Branch `grok/youtube-chess-leaders` (from main 1cc0396). Not pushed. Finding: F18. Claims: C015-C025. Articles: A067-A084. Media: M0079-M0099. Sources: S20-S24.
 Open questions touched: 5, 10 (YouTube subscribers, done in part), 8 (a lead for the Nov 2026 peak).
 
 ## Method
@@ -10,7 +10,7 @@ Open questions touched: 5, 10 (YouTube subscribers, done in part), 8 (a lead for
 4. Pre-2018: Chess.com Head of Community Sam Copeland's bar-chart-race video (A067); I read the top 3 off frames at 1/2016, 9/2016, 9/2017 (M0080-M0082). Playback failed after 9/2017.
 5. Cross-checks: Chess.com News May 2024 top-12 table (A068) and Sam's 18 Sep 2021 "1,170,000" (A067). Six channels match the table; GothamChess matches to within 10K.
 
-## Timeline (top 3 by subscribers, nearest snapshot; see F17 for the table)
+## Timeline (top 3 by subscribers, nearest snapshot; see F18 for the table)
 - 2010-2011 vorotjsov then jrobichess; thechesswebsite #1 from 2012 to 2017 (C019, pending, from video frames).
 - Dec 2018: near three-way tie (ChessNetwork 327,857, agadmator 327,587, thechesswebsite 308,266 on 13 Dec). agadmator ahead by 29 Dec (342,620 vs ChessNetwork ~329.6K on 21 Dec) (C025).
 - 2019 to Aug 2021: agadmator #1 (520K Dec 2019, 674K Jun 2020, 895K Dec 2020, 1M first on 7 Feb 2021, 1.13M Jun 2021).

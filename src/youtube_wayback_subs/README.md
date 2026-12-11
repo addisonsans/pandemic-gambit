@@ -1,6 +1,6 @@
 # youtube_wayback_subs
 
-Scripts that rebuilt the YouTube chess-channel subscriber series for F17 (research/2026-12-11_grok_youtube-chess-leaders.md).
+Scripts that rebuilt the YouTube chess-channel subscriber series for F18 (research/2026-12-11_grok_youtube-chess-leaders.md).
 They are the working scripts from the session, copied unedited, so some paths still point at the original scratch folder
 (`/workspace/yt-work`) and they need `curl`, Playwright with system Chrome (live.py, pw.py) and network access to web.archive.org.
 

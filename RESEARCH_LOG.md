@@ -125,4 +125,4 @@ Slovakia 89%, Czechia 87%, Austria 86%. USA 71%, Germany 75%, France 78%, Spain 
    (pent-up demand), and then both groups kept rising to the same level, which points to a common later driver as well.
 
 ## 2026-12-11 — Who led YouTube chess (Grok, branch grok/youtube-chess-leaders)
-F17. Subscriber series for ~20 chess channels from Wayback (2017-2026) plus live reads. Leaders: thechesswebsite/ChessNetwork to 2018, agadmator Dec 2018 to Sep 2021, GothamChess since (9.4M now). Also checked the PogChamps 3 peak: the Feb 15 2021 peak match was xQc vs Rubius; no xQc vs MrBeast game exists in any source. Notes: `research/2026-12-11_grok_youtube-chess-leaders.md`. Data: `data/raw/youtube_chess/`.
+F18. Subscriber series for ~20 chess channels from Wayback (2017-2026) plus live reads. Leaders: thechesswebsite/ChessNetwork to 2018, agadmator Dec 2018 to Sep 2021, GothamChess since (9.4M now). Also checked the PogChamps 3 peak: the Feb 15 2021 peak match was xQc vs Rubius; no xQc vs MrBeast game exists in any source. Notes: `research/2026-12-11_grok_youtube-chess-leaders.md`. Data: `data/raw/youtube_chess/`.

@@ -180,7 +180,7 @@ January 2023 happened with no lockdown and no TV show.
 
 ---
 
-### F17 Who led YouTube chess: thechesswebsite and ChessNetwork, then agadmator, then GothamChess · `USE WITH CARE`
+### F18 Who led YouTube chess: thechesswebsite and ChessNetwork, then agadmator, then GothamChess · `USE WITH CARE`
 - **There is no official YouTube chess leaderboard.** This is a reconstruction: subscribers of a hand-picked set of about 20 large
   chess channels, read from Wayback Machine copies of each channel page (nearest snapshot to each date, within 60 days unless
   noted) and from live YouTube pages on 2026-12-11. Subscribers are not views and not viewing time.
@@ -223,7 +223,7 @@ January 2023 happened with no lockdown and no TV show.
   - Chess Talk's Jun 2020 point is a 21 Jul snapshot.
   - Subscriber counts above 1,000 are rounded by YouTube; the exact figures are only shown on pages from before 2019.
   - The Wayback values rely on our parsing; the cross-checks above are the main validation.
-- Figure: `findings/figures/F17_youtube_chess_leaders.png` · Data: `data/raw/youtube_chess/` · Script: `findings/figures.py` (`youtube_leaders`), scraping code in `src/youtube_wayback_subs/`
+- Figure: `findings/figures/F18_youtube_chess_leaders.png` · Data: `data/raw/youtube_chess/` · Script: `findings/figures.py` (`youtube_leaders`), scraping code in `src/youtube_wayback_subs/`
 
 ## In person (FIDE)
 
@@ -339,7 +339,7 @@ January 2023 happened with no lockdown and no TV show.
     - a pre-pandemic baseline
     - **daily data for Jan–Mar 2021 and a normal later month,** to test the weekly cycle (e.g. Titled Tuesday spikes) and event spikes. TwitchTracker's Daily chart or Streams Charts would have it.
     - whether big chess streamers moved to YouTube or Kick, and when
-    - ~~YouTube chess channel subscribers over time~~: done (F17, from Wayback). Still needed: channel *views* over time (Social Blade blocked scripted access), and Magnus Carlsen and non-English channels
+    - ~~YouTube chess channel subscribers over time~~: done (F18, from Wayback). Still needed: channel *views* over time (Social Blade blocked scripted access), and Magnus Carlsen and non-English channels
 11. **App store rankings** for Chess.com and Lichess (the January 2023 #1 free app claim).
 12. **Female interest outside rated play:**
     - US Chess membership by gender over time
