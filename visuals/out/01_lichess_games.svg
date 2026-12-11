@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-11T14:13:28.937254</dc:date>
+    <dc:date>2026-12-11T14:54:42.616597</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -43,7 +43,7 @@ L 753.366989 668.736
 L 753.366989 186.624 
 L 588.501119 186.624 
 z
-" clip-path="url(#p2d243b33c4)" style="fill: #232323"/>
+" clip-path="url(#pb11fb9dc8d)" style="fill: #232323"/>
    </g>
    <g id="matplotlib.axis_1">
     <g id="xtick_1">
@@ -118,16 +118,19 @@ z
       <text style="fill: #9c9c9c; font: 18.72px 'Inter'; text-anchor: middle" x="1113.11908" y="696.3548" transform="rotate(-0 1113.11908 696.3548)">2026</text>
      </g>
     </g>
+    <g id="text_13">
+     <text style="fill: #9c9c9c; font: 15.84px 'Inter'; text-anchor: middle" x="663.552" y="721.69845" transform="rotate(-0 663.552 721.69845)">Month</text>
+    </g>
    </g>
    <g id="matplotlib.axis_2">
     <g id="ytick_1">
      <g id="line2d_13">
       <path d="M 124.416 668.736 
 L 1202.688 668.736 
-" clip-path="url(#p2d243b33c4)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+" clip-path="url(#pb11fb9dc8d)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
      </g>
      <g id="line2d_14"/>
-     <g id="text_13">
+     <g id="text_14">
       <text style="fill: #9c9c9c; font: 18.72px 'Inter'; text-anchor: end" x="110.416" y="675.5454" transform="rotate(-0 110.416 675.5454)">0</text>
      </g>
     </g>
@@ -135,10 +138,10 @@ L 1202.688 668.736
      <g id="line2d_15">
       <path d="M 124.416 568.296 
 L 1202.688 568.296 
-" clip-path="url(#p2d243b33c4)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+" clip-path="url(#pb11fb9dc8d)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
      </g>
      <g id="line2d_16"/>
-     <g id="text_14">
+     <g id="text_15">
       <text style="fill: #9c9c9c; font: 18.72px 'Inter'; text-anchor: end" x="110.416" y="575.1054" transform="rotate(-0 110.416 575.1054)">25M</text>
      </g>
     </g>
@@ -146,10 +149,10 @@ L 1202.688 568.296
      <g id="line2d_17">
       <path d="M 124.416 467.856 
 L 1202.688 467.856 
-" clip-path="url(#p2d243b33c4)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+" clip-path="url(#pb11fb9dc8d)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
      </g>
      <g id="line2d_18"/>
-     <g id="text_15">
+     <g id="text_16">
       <text style="fill: #9c9c9c; font: 18.72px 'Inter'; text-anchor: end" x="110.416" y="474.6654" transform="rotate(-0 110.416 474.6654)">50M</text>
      </g>
     </g>
@@ -157,10 +160,10 @@ L 1202.688 467.856
      <g id="line2d_19">
       <path d="M 124.416 367.416 
 L 1202.688 367.416 
-" clip-path="url(#p2d243b33c4)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+" clip-path="url(#pb11fb9dc8d)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
      </g>
      <g id="line2d_20"/>
-     <g id="text_16">
+     <g id="text_17">
       <text style="fill: #9c9c9c; font: 18.72px 'Inter'; text-anchor: end" x="110.416" y="374.2254" transform="rotate(-0 110.416 374.2254)">75M</text>
      </g>
     </g>
@@ -168,36 +171,39 @@ L 1202.688 367.416
      <g id="line2d_21">
       <path d="M 124.416 266.976 
 L 1202.688 266.976 
-" clip-path="url(#p2d243b33c4)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+" clip-path="url(#pb11fb9dc8d)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
      </g>
      <g id="line2d_22"/>
-     <g id="text_17">
+     <g id="text_18">
       <text style="fill: #9c9c9c; font: 18.72px 'Inter'; text-anchor: end" x="110.416" y="273.7854" transform="rotate(-0 110.416 273.7854)">100M</text>
      </g>
+    </g>
+    <g id="text_19">
+     <text style="fill: #9c9c9c; font: 15.84px 'Inter'; text-anchor: middle" x="44.852525" y="427.68" transform="rotate(-90 44.852525 427.68)">Rated games per month</text>
     </g>
    </g>
    <g id="line2d_23">
     <path d="M 591.946078 668.736 
 L 591.946078 186.624 
-" clip-path="url(#p2d243b33c4)" style="fill: none; stroke: #474747; stroke-width: 1.44; stroke-linecap: round"/>
+" clip-path="url(#pb11fb9dc8d)" style="fill: none; stroke: #474747; stroke-width: 1.44; stroke-linecap: round"/>
    </g>
    <g id="line2d_24">
     <path d="M 646.573276 668.736 
 L 646.573276 186.624 
-" clip-path="url(#p2d243b33c4)" style="fill: none; stroke: #474747; stroke-width: 1.44; stroke-linecap: round"/>
+" clip-path="url(#pb11fb9dc8d)" style="fill: none; stroke: #474747; stroke-width: 1.44; stroke-linecap: round"/>
    </g>
    <g id="patch_4">
     <path d="M 124.416 668.736 
 L 1202.688 668.736 
 " style="fill: none; stroke: #474747; stroke-width: 1.44; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
-   <g id="text_18">
+   <g id="text_20">
     <text style="fill: #9c9c9c; font: 18.72px 'Inter'; text-anchor: middle" x="670.934054" y="173.16171" transform="rotate(-0 670.934054 173.16171)">Pandemic</text>
    </g>
-   <g id="text_19">
+   <g id="text_21">
     <text style="fill: #9c9c9c; font: 17.28px 'Inter'; text-anchor: end" x="581.946078" y="213.65856" transform="rotate(-0 581.946078 213.65856)">Lockdowns</text>
    </g>
-   <g id="text_20">
+   <g id="text_22">
     <text style="fill: #9c9c9c; font: 17.28px 'Inter'; text-anchor: start" x="656.573276" y="213.65856" transform="rotate(-0 656.573276 213.65856)">The Queen's Gambit</text>
    </g>
    <g id="line2d_25">
@@ -344,14 +350,14 @@ L 1172.913716 308.692902
 L 1180.29577 285.474525 
 L 1187.923892 286.475851 
 L 1187.923892 286.475851 
-" clip-path="url(#p2d243b33c4)" style="fill: none; stroke: #338ced; stroke-width: 4.32; stroke-linecap: round"/>
+" clip-path="url(#pb11fb9dc8d)" style="fill: none; stroke: #338ced; stroke-width: 4.32; stroke-linecap: round"/>
    </g>
-   <g id="text_21">
+   <g id="text_23">
     <text style="fill: #efefef; font: 500 20.16px 'Inter'; text-anchor: start" x="1205.923892" y="291.752101" transform="rotate(-0 1205.923892 291.752101)">Online  95M</text>
    </g>
    <g id="PathCollection_1">
     <defs>
-     <path id="m81326acd0d" d="M 0 7.92 
+     <path id="m21dbb5c0ce" d="M 0 7.92 
 C 2.100409 7.92 4.115073 7.085499 5.600286 5.600286 
 C 7.085499 4.115073 7.92 2.100409 7.92 0 
 C 7.92 -2.100409 7.085499 -4.115073 5.600286 -5.600286 
@@ -363,23 +369,23 @@ C -4.115073 7.085499 -2.100409 7.92 0 7.92
 z
 " style="stroke: #191919; stroke-width: 2.88"/>
     </defs>
-    <g clip-path="url(#p2d243b33c4)">
-     <use xlink:href="#m81326acd0d" x="1187.923892" y="286.475851" style="fill: #338ced; stroke: #191919; stroke-width: 2.88"/>
+    <g clip-path="url(#pb11fb9dc8d)">
+     <use xlink:href="#m21dbb5c0ce" x="1187.923892" y="286.475851" style="fill: #338ced; stroke: #191919; stroke-width: 2.88"/>
     </g>
    </g>
   </g>
-  <g id="text_22">
+  <g id="text_24">
    <text style="fill: #efefef; font: 600 38.88px 'Inter'; text-anchor: start" x="124.416" y="66.096" transform="rotate(-0 124.416 66.096)">Online chess exploded, then stopped growing</text>
   </g>
-  <g id="text_23">
+  <g id="text_25">
    <text style="fill: #9c9c9c; font: 23.04px 'Inter'; text-anchor: start" x="124.416" y="112.752" transform="rotate(-0 124.416 112.752)">Rated games played on Lichess each month</text>
   </g>
-  <g id="text_24">
+  <g id="text_26">
    <text style="fill: #9c9c9c; font: 14.4px 'Inter'; text-anchor: start" x="124.416" y="742.608" transform="rotate(-0 124.416 742.608)">Source: Lichess open database (database.lichess.org)</text>
   </g>
  </g>
  <defs>
-  <clipPath id="p2d243b33c4">
+  <clipPath id="pb11fb9dc8d">
    <rect x="124.416" y="186.624" width="1078.272" height="482.112"/>
   </clipPath>
  </defs>

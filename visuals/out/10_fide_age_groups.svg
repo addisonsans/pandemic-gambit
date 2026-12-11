@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-11T14:13:30.297590</dc:date>
+    <dc:date>2026-12-11T14:54:44.018194</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -43,7 +43,7 @@ L 324.809056 392.688
 L 324.809056 186.624 
 L 303.181583 186.624 
 z
-" clip-path="url(#p2f9af9e721)" style="fill: #232323"/>
+" clip-path="url(#p5576863bc5)" style="fill: #232323"/>
    </g>
    <g id="matplotlib.axis_1">
     <g id="xtick_1">
@@ -64,7 +64,7 @@ z
      <g id="line2d_3">
       <path d="M 124.416 392.688 
 L 368.064 392.688 
-" clip-path="url(#p2f9af9e721)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+" clip-path="url(#p5576863bc5)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
      </g>
      <g id="line2d_4"/>
      <g id="text_3">
@@ -75,7 +75,7 @@ L 368.064 392.688
      <g id="line2d_5">
       <path d="M 124.416 295.875137 
 L 368.064 295.875137 
-" clip-path="url(#p2f9af9e721)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+" clip-path="url(#p5576863bc5)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
      </g>
      <g id="line2d_6"/>
      <g id="text_4">
@@ -86,7 +86,7 @@ L 368.064 295.875137
      <g id="line2d_7">
       <path d="M 124.416 199.062275 
 L 368.064 199.062275 
-" clip-path="url(#p2f9af9e721)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+" clip-path="url(#p5576863bc5)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
      </g>
      <g id="line2d_8"/>
      <g id="text_5">
@@ -121,7 +121,7 @@ L 324.841335 380.223344
 L 336.623466 376.704196 
 L 348.405596 370.416201 
 L 360.220006 366.969663 
-" clip-path="url(#p2f9af9e721)" style="fill: none; stroke: #6b6b6b; stroke-width: 4.32; stroke-linecap: round"/>
+" clip-path="url(#p5576863bc5)" style="fill: none; stroke: #6b6b6b; stroke-width: 4.32; stroke-linecap: round"/>
    </g>
    <g id="text_6">
     <text style="fill: #efefef; font: 600 20.16px 'Inter'; text-anchor: start" x="124.416" y="174.26016" transform="rotate(-0 124.416 174.26016)">0–9</text>
@@ -131,7 +131,7 @@ L 360.220006 366.969663
    </g>
    <g id="PathCollection_1">
     <defs>
-     <path id="mb845198c86" d="M 0 6.48 
+     <path id="mac94db8181" d="M 0 6.48 
 C 1.718516 6.48 3.366878 5.797226 4.582052 4.582052 
 C 5.797226 3.366878 6.48 1.718516 6.48 0 
 C 6.48 -1.718516 5.797226 -3.366878 4.582052 -4.582052 
@@ -144,7 +144,7 @@ z
 " style="stroke: #6b6b6b"/>
     </defs>
     <g>
-     <use xlink:href="#mb845198c86" x="360.220006" y="366.969663" style="fill: #6b6b6b; stroke: #6b6b6b"/>
+     <use xlink:href="#mac94db8181" x="360.220006" y="366.969663" style="fill: #6b6b6b; stroke: #6b6b6b"/>
     </g>
    </g>
   </g>
@@ -163,7 +163,7 @@ L 603.017056 392.688
 L 603.017056 186.624 
 L 581.389583 186.624 
 z
-" clip-path="url(#p3cf94d98c3)" style="fill: #232323"/>
+" clip-path="url(#p27b3c174c9)" style="fill: #232323"/>
    </g>
    <g id="matplotlib.axis_3">
     <g id="xtick_3">
@@ -184,7 +184,7 @@ z
      <g id="line2d_12">
       <path d="M 402.624 392.688 
 L 646.272 392.688 
-" clip-path="url(#p3cf94d98c3)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+" clip-path="url(#p27b3c174c9)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
      </g>
      <g id="line2d_13"/>
     </g>
@@ -192,7 +192,7 @@ L 646.272 392.688
      <g id="line2d_14">
       <path d="M 402.624 295.875137 
 L 646.272 295.875137 
-" clip-path="url(#p3cf94d98c3)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+" clip-path="url(#p27b3c174c9)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
      </g>
      <g id="line2d_15"/>
     </g>
@@ -200,7 +200,7 @@ L 646.272 295.875137
      <g id="line2d_16">
       <path d="M 402.624 199.062275 
 L 646.272 199.062275 
-" clip-path="url(#p3cf94d98c3)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+" clip-path="url(#p27b3c174c9)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
      </g>
      <g id="line2d_17"/>
     </g>
@@ -232,7 +232,7 @@ L 603.049335 312.517268
 L 614.831466 295.560495 
 L 626.613596 266.54084 
 L 638.428006 245.759959 
-" clip-path="url(#p3cf94d98c3)" style="fill: none; stroke: #6b6b6b; stroke-width: 4.32; stroke-linecap: round"/>
+" clip-path="url(#p27b3c174c9)" style="fill: none; stroke: #6b6b6b; stroke-width: 4.32; stroke-linecap: round"/>
    </g>
    <g id="text_10">
     <text style="fill: #efefef; font: 600 20.16px 'Inter'; text-anchor: start" x="402.624" y="174.26016" transform="rotate(-0 402.624 174.26016)">10–13</text>
@@ -242,7 +242,7 @@ L 638.428006 245.759959
    </g>
    <g id="PathCollection_2">
     <g>
-     <use xlink:href="#mb845198c86" x="638.428006" y="245.759959" style="fill: #6b6b6b; stroke: #6b6b6b"/>
+     <use xlink:href="#mac94db8181" x="638.428006" y="245.759959" style="fill: #6b6b6b; stroke: #6b6b6b"/>
     </g>
    </g>
   </g>
@@ -261,7 +261,7 @@ L 881.225056 392.688
 L 881.225056 186.624 
 L 859.597583 186.624 
 z
-" clip-path="url(#pf895d2f169)" style="fill: #232323"/>
+" clip-path="url(#p83aa9e3fc3)" style="fill: #232323"/>
    </g>
    <g id="matplotlib.axis_5">
     <g id="xtick_5">
@@ -282,7 +282,7 @@ z
      <g id="line2d_21">
       <path d="M 680.832 392.688 
 L 924.48 392.688 
-" clip-path="url(#pf895d2f169)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+" clip-path="url(#p83aa9e3fc3)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
      </g>
      <g id="line2d_22"/>
     </g>
@@ -290,7 +290,7 @@ L 924.48 392.688
      <g id="line2d_23">
       <path d="M 680.832 295.875137 
 L 924.48 295.875137 
-" clip-path="url(#pf895d2f169)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+" clip-path="url(#p83aa9e3fc3)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
      </g>
      <g id="line2d_24"/>
     </g>
@@ -298,7 +298,7 @@ L 924.48 295.875137
      <g id="line2d_25">
       <path d="M 680.832 199.062275 
 L 924.48 199.062275 
-" clip-path="url(#pf895d2f169)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+" clip-path="url(#p83aa9e3fc3)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
      </g>
      <g id="line2d_26"/>
     </g>
@@ -330,7 +330,7 @@ L 881.257335 287.099051
 L 893.039466 263.820398 
 L 904.821596 226.378024 
 L 916.636006 213.501913 
-" clip-path="url(#pf895d2f169)" style="fill: none; stroke: #e76624; stroke-width: 4.32; stroke-linecap: round"/>
+" clip-path="url(#p83aa9e3fc3)" style="fill: none; stroke: #e76624; stroke-width: 4.32; stroke-linecap: round"/>
    </g>
    <g id="text_14">
     <text style="fill: #efefef; font: 600 20.16px 'Inter'; text-anchor: start" x="680.832" y="174.26016" transform="rotate(-0 680.832 174.26016)">14–17</text>
@@ -340,7 +340,7 @@ L 916.636006 213.501913
    </g>
    <g id="PathCollection_3">
     <defs>
-     <path id="mdae4ea8667" d="M 0 6.48 
+     <path id="m3ddb8704a5" d="M 0 6.48 
 C 1.718516 6.48 3.366878 5.797226 4.582052 4.582052 
 C 5.797226 3.366878 6.48 1.718516 6.48 0 
 C 6.48 -1.718516 5.797226 -3.366878 4.582052 -4.582052 
@@ -353,7 +353,7 @@ z
 " style="stroke: #e76624"/>
     </defs>
     <g>
-     <use xlink:href="#mdae4ea8667" x="916.636006" y="213.501913" style="fill: #e76624; stroke: #e76624"/>
+     <use xlink:href="#m3ddb8704a5" x="916.636006" y="213.501913" style="fill: #e76624; stroke: #e76624"/>
     </g>
    </g>
   </g>
@@ -372,7 +372,7 @@ L 1159.433056 392.688
 L 1159.433056 186.624 
 L 1137.805583 186.624 
 z
-" clip-path="url(#p7d8efd5597)" style="fill: #232323"/>
+" clip-path="url(#pff5a2743c1)" style="fill: #232323"/>
    </g>
    <g id="matplotlib.axis_7">
     <g id="xtick_7">
@@ -393,7 +393,7 @@ z
      <g id="line2d_30">
       <path d="M 959.04 392.688 
 L 1202.688 392.688 
-" clip-path="url(#p7d8efd5597)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+" clip-path="url(#pff5a2743c1)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
      </g>
      <g id="line2d_31"/>
     </g>
@@ -401,7 +401,7 @@ L 1202.688 392.688
      <g id="line2d_32">
       <path d="M 959.04 295.875137 
 L 1202.688 295.875137 
-" clip-path="url(#p7d8efd5597)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+" clip-path="url(#pff5a2743c1)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
      </g>
      <g id="line2d_33"/>
     </g>
@@ -409,7 +409,7 @@ L 1202.688 295.875137
      <g id="line2d_34">
       <path d="M 959.04 199.062275 
 L 1202.688 199.062275 
-" clip-path="url(#p7d8efd5597)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+" clip-path="url(#pff5a2743c1)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
      </g>
      <g id="line2d_35"/>
     </g>
@@ -441,7 +441,7 @@ L 1159.465335 299.926756
 L 1171.247466 284.451219 
 L 1183.029596 265.379086 
 L 1194.844006 256.45778 
-" clip-path="url(#p7d8efd5597)" style="fill: none; stroke: #e76624; stroke-width: 4.32; stroke-linecap: round"/>
+" clip-path="url(#pff5a2743c1)" style="fill: none; stroke: #e76624; stroke-width: 4.32; stroke-linecap: round"/>
    </g>
    <g id="text_18">
     <text style="fill: #efefef; font: 600 20.16px 'Inter'; text-anchor: start" x="959.04" y="174.26016" transform="rotate(-0 959.04 174.26016)">18–24</text>
@@ -451,7 +451,7 @@ L 1194.844006 256.45778
    </g>
    <g id="PathCollection_4">
     <g>
-     <use xlink:href="#mdae4ea8667" x="1194.844006" y="256.45778" style="fill: #e76624; stroke: #e76624"/>
+     <use xlink:href="#m3ddb8704a5" x="1194.844006" y="256.45778" style="fill: #e76624; stroke: #e76624"/>
     </g>
    </g>
   </g>
@@ -470,7 +470,7 @@ L 324.809056 668.736
 L 324.809056 462.672 
 L 303.181583 462.672 
 z
-" clip-path="url(#pfe91596230)" style="fill: #232323"/>
+" clip-path="url(#pdb224ee500)" style="fill: #232323"/>
    </g>
    <g id="matplotlib.axis_9">
     <g id="xtick_9">
@@ -491,7 +491,7 @@ z
      <g id="line2d_39">
       <path d="M 124.416 668.736 
 L 368.064 668.736 
-" clip-path="url(#pfe91596230)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+" clip-path="url(#pdb224ee500)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
      </g>
      <g id="line2d_40"/>
      <g id="text_22">
@@ -502,7 +502,7 @@ L 368.064 668.736
      <g id="line2d_41">
       <path d="M 124.416 571.923137 
 L 368.064 571.923137 
-" clip-path="url(#pfe91596230)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+" clip-path="url(#pdb224ee500)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
      </g>
      <g id="line2d_42"/>
      <g id="text_23">
@@ -513,7 +513,7 @@ L 368.064 571.923137
      <g id="line2d_43">
       <path d="M 124.416 475.110275 
 L 368.064 475.110275 
-" clip-path="url(#pfe91596230)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+" clip-path="url(#pdb224ee500)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
      </g>
      <g id="line2d_44"/>
      <g id="text_24">
@@ -548,7 +548,7 @@ L 324.841335 580.321653
 L 336.623466 568.282974 
 L 348.405596 557.87075 
 L 360.220006 551.965166 
-" clip-path="url(#pfe91596230)" style="fill: none; stroke: #6b6b6b; stroke-width: 4.32; stroke-linecap: round"/>
+" clip-path="url(#pdb224ee500)" style="fill: none; stroke: #6b6b6b; stroke-width: 4.32; stroke-linecap: round"/>
    </g>
    <g id="text_25">
     <text style="fill: #efefef; font: 600 20.16px 'Inter'; text-anchor: start" x="124.416" y="450.30816" transform="rotate(-0 124.416 450.30816)">25–34</text>
@@ -558,7 +558,7 @@ L 360.220006 551.965166
    </g>
    <g id="PathCollection_5">
     <g>
-     <use xlink:href="#mb845198c86" x="360.220006" y="551.965166" style="fill: #6b6b6b; stroke: #6b6b6b"/>
+     <use xlink:href="#mac94db8181" x="360.220006" y="551.965166" style="fill: #6b6b6b; stroke: #6b6b6b"/>
     </g>
    </g>
   </g>
@@ -577,7 +577,7 @@ L 603.017056 668.736
 L 603.017056 462.672 
 L 581.389583 462.672 
 z
-" clip-path="url(#p6fc6bff439)" style="fill: #232323"/>
+" clip-path="url(#p803797ba71)" style="fill: #232323"/>
    </g>
    <g id="matplotlib.axis_11">
     <g id="xtick_11">
@@ -598,7 +598,7 @@ z
      <g id="line2d_48">
       <path d="M 402.624 668.736 
 L 646.272 668.736 
-" clip-path="url(#p6fc6bff439)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+" clip-path="url(#p803797ba71)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
      </g>
      <g id="line2d_49"/>
     </g>
@@ -606,7 +606,7 @@ L 646.272 668.736
      <g id="line2d_50">
       <path d="M 402.624 571.923137 
 L 646.272 571.923137 
-" clip-path="url(#p6fc6bff439)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+" clip-path="url(#p803797ba71)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
      </g>
      <g id="line2d_51"/>
     </g>
@@ -614,7 +614,7 @@ L 646.272 571.923137
      <g id="line2d_52">
       <path d="M 402.624 475.110275 
 L 646.272 475.110275 
-" clip-path="url(#p6fc6bff439)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+" clip-path="url(#p803797ba71)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
      </g>
      <g id="line2d_53"/>
     </g>
@@ -646,7 +646,7 @@ L 603.049335 551.9216
 L 614.831466 540.502523 
 L 626.613596 528.236333 
 L 638.428006 524.97374 
-" clip-path="url(#p6fc6bff439)" style="fill: none; stroke: #6b6b6b; stroke-width: 4.32; stroke-linecap: round"/>
+" clip-path="url(#p803797ba71)" style="fill: none; stroke: #6b6b6b; stroke-width: 4.32; stroke-linecap: round"/>
    </g>
    <g id="text_29">
     <text style="fill: #efefef; font: 600 20.16px 'Inter'; text-anchor: start" x="402.624" y="450.30816" transform="rotate(-0 402.624 450.30816)">35–49</text>
@@ -656,7 +656,7 @@ L 638.428006 524.97374
    </g>
    <g id="PathCollection_6">
     <g>
-     <use xlink:href="#mb845198c86" x="638.428006" y="524.97374" style="fill: #6b6b6b; stroke: #6b6b6b"/>
+     <use xlink:href="#mac94db8181" x="638.428006" y="524.97374" style="fill: #6b6b6b; stroke: #6b6b6b"/>
     </g>
    </g>
   </g>
@@ -675,7 +675,7 @@ L 881.225056 668.736
 L 881.225056 462.672 
 L 859.597583 462.672 
 z
-" clip-path="url(#pef8fd81fbb)" style="fill: #232323"/>
+" clip-path="url(#p8434b86159)" style="fill: #232323"/>
    </g>
    <g id="matplotlib.axis_13">
     <g id="xtick_13">
@@ -696,7 +696,7 @@ z
      <g id="line2d_57">
       <path d="M 680.832 668.736 
 L 924.48 668.736 
-" clip-path="url(#pef8fd81fbb)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+" clip-path="url(#p8434b86159)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
      </g>
      <g id="line2d_58"/>
     </g>
@@ -704,7 +704,7 @@ L 924.48 668.736
      <g id="line2d_59">
       <path d="M 680.832 571.923137 
 L 924.48 571.923137 
-" clip-path="url(#pef8fd81fbb)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+" clip-path="url(#p8434b86159)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
      </g>
      <g id="line2d_60"/>
     </g>
@@ -712,7 +712,7 @@ L 924.48 571.923137
      <g id="line2d_61">
       <path d="M 680.832 475.110275 
 L 924.48 475.110275 
-" clip-path="url(#pef8fd81fbb)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+" clip-path="url(#p8434b86159)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
      </g>
      <g id="line2d_62"/>
     </g>
@@ -744,7 +744,7 @@ L 881.257335 536.363773
 L 893.039466 522.388836 
 L 904.821596 513.491734 
 L 916.636006 513.094801 
-" clip-path="url(#pef8fd81fbb)" style="fill: none; stroke: #6b6b6b; stroke-width: 4.32; stroke-linecap: round"/>
+" clip-path="url(#p8434b86159)" style="fill: none; stroke: #6b6b6b; stroke-width: 4.32; stroke-linecap: round"/>
    </g>
    <g id="text_33">
     <text style="fill: #efefef; font: 600 20.16px 'Inter'; text-anchor: start" x="680.832" y="450.30816" transform="rotate(-0 680.832 450.30816)">50–64</text>
@@ -754,7 +754,7 @@ L 916.636006 513.094801
    </g>
    <g id="PathCollection_7">
     <g>
-     <use xlink:href="#mb845198c86" x="916.636006" y="513.094801" style="fill: #6b6b6b; stroke: #6b6b6b"/>
+     <use xlink:href="#mac94db8181" x="916.636006" y="513.094801" style="fill: #6b6b6b; stroke: #6b6b6b"/>
     </g>
    </g>
   </g>
@@ -773,7 +773,7 @@ L 1159.433056 668.736
 L 1159.433056 462.672 
 L 1137.805583 462.672 
 z
-" clip-path="url(#pababe27819)" style="fill: #232323"/>
+" clip-path="url(#p166d9f175b)" style="fill: #232323"/>
    </g>
    <g id="matplotlib.axis_15">
     <g id="xtick_15">
@@ -794,7 +794,7 @@ z
      <g id="line2d_66">
       <path d="M 959.04 668.736 
 L 1202.688 668.736 
-" clip-path="url(#pababe27819)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+" clip-path="url(#p166d9f175b)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
      </g>
      <g id="line2d_67"/>
     </g>
@@ -802,7 +802,7 @@ L 1202.688 668.736
      <g id="line2d_68">
       <path d="M 959.04 571.923137 
 L 1202.688 571.923137 
-" clip-path="url(#pababe27819)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+" clip-path="url(#p166d9f175b)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
      </g>
      <g id="line2d_69"/>
     </g>
@@ -810,7 +810,7 @@ L 1202.688 571.923137
      <g id="line2d_70">
       <path d="M 959.04 475.110275 
 L 1202.688 475.110275 
-" clip-path="url(#pababe27819)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+" clip-path="url(#p166d9f175b)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
      </g>
      <g id="line2d_71"/>
     </g>
@@ -842,7 +842,7 @@ L 1159.465335 590.249812
 L 1171.247466 578.056232 
 L 1183.029596 567.208351 
 L 1194.844006 561.249519 
-" clip-path="url(#pababe27819)" style="fill: none; stroke: #6b6b6b; stroke-width: 4.32; stroke-linecap: round"/>
+" clip-path="url(#p166d9f175b)" style="fill: none; stroke: #6b6b6b; stroke-width: 4.32; stroke-linecap: round"/>
    </g>
    <g id="text_37">
     <text style="fill: #efefef; font: 600 20.16px 'Inter'; text-anchor: start" x="959.04" y="450.30816" transform="rotate(-0 959.04 450.30816)">65+</text>
@@ -852,7 +852,7 @@ L 1194.844006 561.249519
    </g>
    <g id="PathCollection_8">
     <g>
-     <use xlink:href="#mb845198c86" x="1194.844006" y="561.249519" style="fill: #6b6b6b; stroke: #6b6b6b"/>
+     <use xlink:href="#mac94db8181" x="1194.844006" y="561.249519" style="fill: #6b6b6b; stroke: #6b6b6b"/>
     </g>
    </g>
   </g>
@@ -865,30 +865,36 @@ L 1194.844006 561.249519
   <g id="text_41">
    <text style="fill: #9c9c9c; font: 14.4px 'Inter'; text-anchor: start" x="124.416" y="742.608" transform="rotate(-0 124.416 742.608)">Source: FIDE standard rating lists 2005–2026. Active = rating changed during the year, or first rating. List floor lowered 1400→1200 (2009) and →1000 (2012).</text>
   </g>
+  <g id="text_42">
+   <text style="fill: #9c9c9c; font: 15.84px 'Inter'; text-anchor: middle" x="663.552" y="723.0276" transform="rotate(-0 663.552 723.0276)">Year</text>
+  </g>
+  <g id="text_43">
+   <text style="fill: #9c9c9c; font: 15.84px 'Inter'" transform="translate(52.688025 480.919725) rotate(-90)">Active players</text>
+  </g>
  </g>
  <defs>
-  <clipPath id="p2f9af9e721">
+  <clipPath id="p5576863bc5">
    <rect x="124.416" y="186.624" width="243.648" height="206.064"/>
   </clipPath>
-  <clipPath id="p3cf94d98c3">
+  <clipPath id="p27b3c174c9">
    <rect x="402.624" y="186.624" width="243.648" height="206.064"/>
   </clipPath>
-  <clipPath id="pf895d2f169">
+  <clipPath id="p83aa9e3fc3">
    <rect x="680.832" y="186.624" width="243.648" height="206.064"/>
   </clipPath>
-  <clipPath id="p7d8efd5597">
+  <clipPath id="pff5a2743c1">
    <rect x="959.04" y="186.624" width="243.648" height="206.064"/>
   </clipPath>
-  <clipPath id="pfe91596230">
+  <clipPath id="pdb224ee500">
    <rect x="124.416" y="462.672" width="243.648" height="206.064"/>
   </clipPath>
-  <clipPath id="p6fc6bff439">
+  <clipPath id="p803797ba71">
    <rect x="402.624" y="462.672" width="243.648" height="206.064"/>
   </clipPath>
-  <clipPath id="pef8fd81fbb">
+  <clipPath id="p8434b86159">
    <rect x="680.832" y="462.672" width="243.648" height="206.064"/>
   </clipPath>
-  <clipPath id="pababe27819">
+  <clipPath id="p166d9f175b">
    <rect x="959.04" y="462.672" width="243.648" height="206.064"/>
   </clipPath>
  </defs>

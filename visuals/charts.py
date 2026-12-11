@@ -5,7 +5,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from style import (START, CONTEXT, WATCHING, columns, hbars, EVENTS, IN_PERSON, ONLINE, compact, event, frame, line, pandemic_band, save,
+from style import (axis_labels, fig_axis_labels, START, CONTEXT, WATCHING, columns, hbars, EVENTS, IN_PERSON, ONLINE, compact, event, frame, line, pandemic_band, save,
                    y_compact, years_axis)
 
 DATA = Path(__file__).resolve().parents[1] / "data/processed"
@@ -23,6 +23,7 @@ def lichess_games():
     years_axis(ax)
     y_compact(ax, 120e6)
     line(ax, d["month"], d["rated_standard_games"], ONLINE, "Online", compact)
+    axis_labels(ax, "Month", "Rated games per month")
     return save(fig, "01_lichess_games")
 
 
@@ -30,7 +31,7 @@ def fide_active():
     s = pd.read_csv(DATA / "fide_summary.csv")
     s = s[(s["activity_year"] != 2020) & (s["activity_year"] >= START.year)]  # FIDE froze inactivity flags in 2020; that year's count isn't real
     x = pd.to_datetime(s["activity_year"].astype(str) + "-01-01")
-    fig, ax = frame("In-person chess came back bigger",
+    fig, ax = frame("In-person chess fell, then got back on track",
                     "Players who played at least one FIDE-rated game that year",
                     "FIDE standard rating lists, January 2016-2026 lists. 2020 omitted: FIDE paused inactivity tracking")
     pandemic_band(ax)
@@ -42,6 +43,7 @@ def fide_active():
     ax.axhline(s.loc[s["activity_year"] == 2019, "active"].iloc[0], color=CONTEXT, linewidth=2 * 0.72, zorder=2)
     ax.annotate("2019 level", (START + pd.DateOffset(months=2), s.loc[s["activity_year"] == 2019, "active"].iloc[0]),
                 xytext=(0, 10), textcoords="offset points", fontsize=24 * 0.72, color="#9c9c9c")
+    axis_labels(ax, "Year", "Active players")
     return save(fig, "02_fide_active")
 
 
@@ -58,6 +60,7 @@ def fide_new_players():
     y_compact(ax, 60e3)
     pick = {x[i]: compact(v[i]) for i, yr in enumerate(s["activity_year"]) if yr in (2019, 2020, 2024)}
     columns(ax, x, v, IN_PERSON, pick)
+    axis_labels(ax, "Year", "New players")
     return save(fig, "03_fide_new_players")
 
 
@@ -77,6 +80,7 @@ def fide_formats():
         pre = k["activity_year"] <= 2019
         line(ax, x[pre], k.loc[pre, "active"], color, end=False)
         line(ax, x[~pre], k.loc[~pre, "active"], color, name, compact)
+    axis_labels(ax, "Year", "Active players")
     return save(fig, "04_fide_formats")
 
 
@@ -89,6 +93,7 @@ def fide_ages():
                     "FIDE standard rating lists, January 2020 and January 2026")
     hbars(ax, [f"Age {o}" if o[0].isdigit() else o.capitalize() for o in order], [ch[o] for o in order], IN_PERSON,
           highlight={"Age 12-17", "Age 18-29"})
+    axis_labels(ax, "Change in active players, 2019 to 2025", "Age group")
     return save(fig, "05_fide_ages")
 
 
@@ -103,6 +108,7 @@ def fide_countries():
                     "Change in active FIDE-rated players, 2019 to 2025 (12 largest federations)",
                     "FIDE standard rating lists. *Russia: FIDE sanctions from 2022, not the pandemic")
     hbars(ax, [names.get(c, c) for c in ch.index], list(ch), IN_PERSON)
+    axis_labels(ax, "Change in active players, 2019 to 2025", "Federation")
     return save(fig, "06_fide_countries")
 
 
@@ -121,6 +127,7 @@ def lichess_variants():
     for v, color, name in (("standard", CONTEXT, "Standard"), ("crazyhouse", CONTEXT, "Crazyhouse"),
                            ("chess960", ONLINE, "Chess960")):
         line(ax, x, idx[v], color, name, lambda n: f"{n:.0f}")
+    axis_labels(ax, "Year", "Games per month (2019 = 100)")
     return save(fig, "07_lichess_variants")
 
 
@@ -139,6 +146,7 @@ def lichess_time_controls():
     ax.yaxis.set_major_formatter(__import__("matplotlib").ticker.FuncFormatter(lambda v, _: f"{v:.0f}%"))
     for tc, color in (("classical", CONTEXT), ("rapid", CONTEXT), ("bullet", CONTEXT), ("blitz", ONLINE)):
         line(ax, x, p[tc], color, tc.capitalize(), lambda n: f"{n:.0f}%" if n >= 1 else f"{n:.1f}%")
+    axis_labels(ax, "Year", "Share of rated games")
     return save(fig, "08_lichess_time_controls")
 
 
@@ -159,6 +167,7 @@ def chesscom_games():
         last = i == len(segs) - 1
         line(ax, g["date"], g["games today"], ONLINE, "Chess.com" if last else None,
              compact if last else None, end=last)
+    axis_labels(ax, "Month", "Games played that day")
     return save(fig, "09_chesscom_games")
 
 
@@ -203,6 +212,7 @@ def fide_age_groups():
         ax.text(0, 1.06, g, transform=ax.transAxes, fontsize=LABEL * PX, fontweight="semibold", color=TEXT)
         ax.text(1, 1.06, f"{compact(s.iloc[-1])} · {ch:+.0f}% vs 2019", transform=ax.transAxes, ha="right",
                 fontsize=(TICK - 4) * PX, color=TEXT if color == IN_PERSON else TEXT_2)
+    fig_axis_labels(fig, "Year", "Active players")
     return save(fig, "10_fide_age_groups")
 
 
@@ -242,6 +252,7 @@ def fide_first_year():
             ax.annotate(f"{compact(avg)}{note}", ((a + b) / 2, s.loc[a:b].max()), xytext=(0, 10),
                         textcoords="offset points", ha="center", va="bottom", fontsize=(TICK - 6) * PX,
                         color=TEXT, linespacing=1.1)
+    fig_axis_labels(fig, "Year", "First-year players")
     return save(fig, "11_fide_first_year")
 
 
@@ -260,10 +271,65 @@ def google_trends():
     ax.set_ylim(0, 110)
     ax.yaxis.set_major_locator(__import__("matplotlib.ticker").ticker.FixedLocator([0, 25, 50, 75, 100]))
     line(ax, c["date"], c["chess_topic"], WATCHING, "Searches", lambda v: f"{v:.0f}")
+    axis_labels(ax, "Month", "Search interest (peak month = 100)")
     return save(fig, "12_google_trends")
+
+
+def twitch_chess():
+    """Two panels on their own scales (different measures): average viewers and average live channels."""
+    import matplotlib.dates as mdates
+    from style import LEFT, RIGHT, TOP, BOTTOM, TICK, LABEL, PX, TEXT, TEXT_2
+    t = pd.read_csv(Path(__file__).resolve().parents[1] / "data/raw/twitch/twitchtracker_chess_7day.csv",
+                    parse_dates=["date"])
+    fig, ax0 = frame("Twitch chess peaked in January 2021",
+                     "Twitch Chess category, average over the 7 days before each archived snapshot",
+                     "TwitchTracker (game 743) via Internet Archive snapshots, plus TwitchTracker API for Dec 2026. "
+                     "Each dot is one snapshot.")
+    ax0.remove()
+    gx = 0.07
+    w = (RIGHT - LEFT - gx) / 2
+    for i, (col, name, top) in enumerate((("avg_viewers", "Average viewers", 40e3),
+                                          ("avg_channels", "Average live channels (streamers)", 200))):
+        ax = fig.add_axes([LEFT + i * (w + gx), BOTTOM, w, TOP - BOTTOM - 0.04])
+        line(ax, t["date"], t[col], WATCHING, value_fmt=compact)
+        ax.scatter(t["date"], t[col], s=(10 * PX) ** 2, color=WATCHING, zorder=4)
+        ax.set_xlim(pd.Timestamp("2020-12-01"), pd.Timestamp("2027-03-01"))
+        ax.xaxis.set_major_locator(mdates.YearLocator())
+        ax.xaxis.set_major_formatter(mdates.DateFormatter("%Y"))
+        y_compact(ax, top)
+        ax.tick_params(labelsize=(TICK - 4) * PX)
+        ax.text(0, 1.04, name, transform=ax.transAxes, fontsize=LABEL * PX, fontweight="semibold", color=TEXT)
+        peak = t.loc[t[col].idxmax()]
+        ax.annotate(f"Peak {compact(peak[col])}", (peak["date"], peak[col]), xytext=(12, 0),
+                    textcoords="offset points", va="center", fontsize=(TICK - 4) * PX, color=TEXT)
+        axis_labels(ax, "Date of snapshot", name.split(" (")[0])
+    return save(fig, "13_twitch_chess")
+
+
+def youtube_search():
+    from style import LABEL, PX, TEXT_2
+    g = Path(__file__).resolve().parents[1] / "data/raw/google_trends"
+    yt = pd.read_csv(g / "chess_topic_youtube_world.csv", parse_dates=["date"])
+    web = pd.read_csv(g / "chess_topic_world.csv", parse_dates=["date"])
+    yt.loc[yt["date"].between("2017-01-01", "2017-07-01"), "chess_topic_youtube"] = float("nan")  # Google data gap
+    fig, ax = frame("On YouTube too, chess interest kept rising",
+                    "Searches for chess on YouTube vs Google web search, each scaled to its own peak month = 100",
+                    "Google Trends, topic \"Chess\", worldwide. YouTube series missing Jan–Jul 2017 (Google data gap).")
+    pandemic_band(ax)
+    event(ax, EVENTS["queens_gambit"], "The Queen's Gambit", align="left")
+    years_axis(ax)
+    ax.set_ylim(0, 110)
+    ax.yaxis.set_major_locator(__import__("matplotlib.ticker").ticker.FixedLocator([0, 25, 50, 75, 100]))
+    line(ax, web["date"], web["chess_topic"], CONTEXT, end=False)
+    line(ax, yt["date"], yt["chess_topic_youtube"], WATCHING, "YouTube")
+    ax.annotate("Google web search", (pd.Timestamp("2018-02-01"), 47), xytext=(0, 14), textcoords="offset points",
+                ha="center", fontsize=LABEL * PX * 0.85, color=TEXT_2)
+    axis_labels(ax, "Month", "Search interest (peak month = 100)")
+    return save(fig, "14_youtube_search")
 
 
 if __name__ == "__main__":
     for f in (lichess_games, fide_active, fide_new_players, fide_formats, fide_ages, fide_countries,
-              lichess_variants, lichess_time_controls, chesscom_games, fide_age_groups):
+              lichess_variants, lichess_time_controls, chesscom_games, fide_age_groups, fide_first_year,
+              google_trends, twitch_chess, youtube_search):
         print(f())

@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-11T14:13:29.485502</dc:date>
+    <dc:date>2026-12-11T14:54:43.169824</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -42,7 +42,7 @@ z
      <g id="line2d_1">
       <path d="M 276.48 668.736 
 L 276.48 186.624 
-" clip-path="url(#pe81f7a3db2)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+" clip-path="url(#p92ed312668)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
      </g>
      <g id="line2d_2"/>
      <g id="text_1">
@@ -53,7 +53,7 @@ L 276.48 186.624
      <g id="line2d_3">
       <path d="M 446.885974 668.736 
 L 446.885974 186.624 
-" clip-path="url(#pe81f7a3db2)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+" clip-path="url(#p92ed312668)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
      </g>
      <g id="line2d_4"/>
      <g id="text_2">
@@ -64,7 +64,7 @@ L 446.885974 186.624
      <g id="line2d_5">
       <path d="M 617.291949 668.736 
 L 617.291949 186.624 
-" clip-path="url(#pe81f7a3db2)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+" clip-path="url(#p92ed312668)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
      </g>
      <g id="line2d_6"/>
      <g id="text_3">
@@ -75,7 +75,7 @@ L 617.291949 186.624
      <g id="line2d_7">
       <path d="M 787.697923 668.736 
 L 787.697923 186.624 
-" clip-path="url(#pe81f7a3db2)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+" clip-path="url(#p92ed312668)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
      </g>
      <g id="line2d_8"/>
      <g id="text_4">
@@ -86,7 +86,7 @@ L 787.697923 186.624
      <g id="line2d_9">
       <path d="M 958.103898 668.736 
 L 958.103898 186.624 
-" clip-path="url(#pe81f7a3db2)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+" clip-path="url(#p92ed312668)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
      </g>
      <g id="line2d_10"/>
      <g id="text_5">
@@ -97,50 +97,56 @@ L 958.103898 186.624
      <g id="line2d_11">
       <path d="M 1128.509872 668.736 
 L 1128.509872 186.624 
-" clip-path="url(#pe81f7a3db2)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+" clip-path="url(#p92ed312668)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
      </g>
      <g id="line2d_12"/>
      <g id="text_6">
       <text style="fill: #9c9c9c; font: 18.72px 'Inter'; text-anchor: middle" x="1128.509872" y="696.3548" transform="rotate(-0 1128.509872 696.3548)">+50%</text>
      </g>
     </g>
+    <g id="text_7">
+     <text style="fill: #9c9c9c; font: 15.84px 'Inter'; text-anchor: middle" x="739.584" y="722.077125" transform="rotate(-0 739.584 722.077125)">Change in active players, 2019 to 2025</text>
+    </g>
    </g>
    <g id="matplotlib.axis_2">
     <g id="ytick_1">
      <g id="line2d_13"/>
-     <g id="text_7">
+     <g id="text_8">
       <text style="fill: #efefef; font: 18.72px 'Inter'; text-anchor: end" x="262.48" y="629.547568" transform="rotate(-0 262.48 629.547568)">Age 50-64</text>
      </g>
     </g>
     <g id="ytick_2">
      <g id="line2d_14"/>
-     <g id="text_8">
+     <g id="text_9">
       <text style="fill: #efefef; font: 18.72px 'Inter'; text-anchor: end" x="262.48" y="551.574318" transform="rotate(-0 262.48 551.574318)">Age 30-49</text>
      </g>
     </g>
     <g id="ytick_3">
      <g id="line2d_15"/>
-     <g id="text_9">
+     <g id="text_10">
       <text style="fill: #efefef; font: 18.72px 'Inter'; text-anchor: end" x="262.48" y="473.482606" transform="rotate(-0 262.48 473.482606)">Under 12</text>
      </g>
     </g>
     <g id="ytick_4">
      <g id="line2d_16"/>
-     <g id="text_10">
+     <g id="text_11">
       <text style="fill: #efefef; font: 18.72px 'Inter'; text-anchor: end" x="262.48" y="395.588331" transform="rotate(-0 262.48 395.588331)">Age 65+</text>
      </g>
     </g>
     <g id="ytick_5">
      <g id="line2d_17"/>
-     <g id="text_11">
+     <g id="text_12">
       <text style="fill: #efefef; font: 18.72px 'Inter'; text-anchor: end" x="262.48" y="317.601919" transform="rotate(-0 262.48 317.601919)">Age 12-17</text>
      </g>
     </g>
     <g id="ytick_6">
      <g id="line2d_18"/>
-     <g id="text_12">
+     <g id="text_13">
       <text style="fill: #efefef; font: 18.72px 'Inter'; text-anchor: end" x="262.48" y="239.62867" transform="rotate(-0 262.48 239.62867)">Age 18-29</text>
      </g>
+    </g>
+    <g id="text_14">
+     <text style="fill: #9c9c9c; font: 15.84px 'Inter'; text-anchor: middle" x="148.800275" y="427.68" transform="rotate(-90 148.800275 427.68)">Age group</text>
     </g>
    </g>
    <g id="patch_3">
@@ -149,7 +155,7 @@ L 279.910752 646.821818
 L 279.910752 598.470243 
 L 276.48 598.470243 
 z
-" clip-path="url(#pe81f7a3db2)" style="fill: #6b6b6b"/>
+" clip-path="url(#p92ed312668)" style="fill: #6b6b6b"/>
    </g>
    <g id="patch_4">
     <path d="M 276.48 568.835406 
@@ -157,7 +163,7 @@ L 322.850116 568.835406
 L 322.850116 520.48383 
 L 276.48 520.48383 
 z
-" clip-path="url(#pe81f7a3db2)" style="fill: #6b6b6b"/>
+" clip-path="url(#p92ed312668)" style="fill: #6b6b6b"/>
    </g>
    <g id="patch_5">
     <path d="M 276.48 490.848994 
@@ -165,7 +171,7 @@ L 693.825849 490.848994
 L 693.825849 442.497418 
 L 276.48 442.497418 
 z
-" clip-path="url(#pe81f7a3db2)" style="fill: #6b6b6b"/>
+" clip-path="url(#p92ed312668)" style="fill: #6b6b6b"/>
    </g>
    <g id="patch_6">
     <path d="M 276.48 412.862582 
@@ -173,7 +179,7 @@ L 766.992076 412.862582
 L 766.992076 364.511006 
 L 276.48 364.511006 
 z
-" clip-path="url(#pe81f7a3db2)" style="fill: #6b6b6b"/>
+" clip-path="url(#p92ed312668)" style="fill: #6b6b6b"/>
    </g>
    <g id="patch_7">
     <path d="M 276.48 334.87617 
@@ -181,7 +187,7 @@ L 1028.538853 334.87617
 L 1028.538853 286.524594 
 L 276.48 286.524594 
 z
-" clip-path="url(#pe81f7a3db2)" style="fill: #e76624"/>
+" clip-path="url(#p92ed312668)" style="fill: #e76624"/>
    </g>
    <g id="patch_8">
     <path d="M 276.48 256.889757 
@@ -189,44 +195,44 @@ L 1061.402034 256.889757
 L 1061.402034 208.538182 
 L 276.48 208.538182 
 z
-" clip-path="url(#pe81f7a3db2)" style="fill: #e76624"/>
-   </g>
-   <g id="text_13">
-    <text style="fill: #efefef; font: 20.16px 'Inter'; text-anchor: start" x="291.910752" y="627.92228" transform="rotate(-0 291.910752 627.92228)">+0%</text>
-   </g>
-   <g id="text_14">
-    <text style="fill: #efefef; font: 20.16px 'Inter'; text-anchor: start" x="334.850116" y="549.935868" transform="rotate(-0 334.850116 549.935868)">+3%</text>
+" clip-path="url(#p92ed312668)" style="fill: #e76624"/>
    </g>
    <g id="text_15">
-    <text style="fill: #efefef; font: 20.16px 'Inter'; text-anchor: start" x="705.825849" y="471.949456" transform="rotate(-0 705.825849 471.949456)">+24%</text>
+    <text style="fill: #efefef; font: 20.16px 'Inter'; text-anchor: start" x="291.910752" y="627.92228" transform="rotate(-0 291.910752 627.92228)">+0%</text>
    </g>
    <g id="text_16">
-    <text style="fill: #efefef; font: 20.16px 'Inter'; text-anchor: start" x="778.992076" y="393.963044" transform="rotate(-0 778.992076 393.963044)">+29%</text>
+    <text style="fill: #efefef; font: 20.16px 'Inter'; text-anchor: start" x="334.850116" y="549.935868" transform="rotate(-0 334.850116 549.935868)">+3%</text>
    </g>
    <g id="text_17">
-    <text style="fill: #efefef; font: 20.16px 'Inter'; text-anchor: start" x="1040.538853" y="315.976632" transform="rotate(-0 1040.538853 315.976632)">+44%</text>
+    <text style="fill: #efefef; font: 20.16px 'Inter'; text-anchor: start" x="705.825849" y="471.949456" transform="rotate(-0 705.825849 471.949456)">+24%</text>
    </g>
    <g id="text_18">
+    <text style="fill: #efefef; font: 20.16px 'Inter'; text-anchor: start" x="778.992076" y="393.963044" transform="rotate(-0 778.992076 393.963044)">+29%</text>
+   </g>
+   <g id="text_19">
+    <text style="fill: #efefef; font: 20.16px 'Inter'; text-anchor: start" x="1040.538853" y="315.976632" transform="rotate(-0 1040.538853 315.976632)">+44%</text>
+   </g>
+   <g id="text_20">
     <text style="fill: #efefef; font: 20.16px 'Inter'; text-anchor: start" x="1073.402034" y="237.99022" transform="rotate(-0 1073.402034 237.99022)">+46%</text>
    </g>
    <g id="line2d_19">
     <path d="M 276.48 668.736 
 L 276.48 186.624 
-" clip-path="url(#pe81f7a3db2)" style="fill: none; stroke: #474747; stroke-width: 1.44; stroke-linecap: round"/>
+" clip-path="url(#p92ed312668)" style="fill: none; stroke: #474747; stroke-width: 1.44; stroke-linecap: round"/>
    </g>
   </g>
-  <g id="text_19">
+  <g id="text_21">
    <text style="fill: #efefef; font: 600 38.88px 'Inter'; text-anchor: start" x="124.416" y="66.096" transform="rotate(-0 124.416 66.096)">The new in-person players are young</text>
   </g>
-  <g id="text_20">
+  <g id="text_22">
    <text style="fill: #9c9c9c; font: 23.04px 'Inter'; text-anchor: start" x="124.416" y="112.752" transform="rotate(-0 124.416 112.752)">Change in active FIDE-rated players by age, 2019 to 2025</text>
   </g>
-  <g id="text_21">
+  <g id="text_23">
    <text style="fill: #9c9c9c; font: 14.4px 'Inter'; text-anchor: start" x="124.416" y="742.608" transform="rotate(-0 124.416 742.608)">Source: FIDE standard rating lists, January 2020 and January 2026</text>
   </g>
  </g>
  <defs>
-  <clipPath id="pe81f7a3db2">
+  <clipPath id="p92ed312668">
    <rect x="276.48" y="186.624" width="926.208" height="482.112"/>
   </clipPath>
  </defs>

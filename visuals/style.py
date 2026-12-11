@@ -212,3 +212,23 @@ def columns(ax, x, values, color: str, labels: dict | None = None):
         v = dict(zip(x, values))[k]
         ax.annotate(text, (k, v), xytext=(0, 10), textcoords="offset points", ha="center", va="bottom",
                     fontsize=LABEL * PX, color=TEXT)
+
+
+AXIS = TICK - 4  # axis title size (px)
+
+
+def axis_labels(ax, x: str | None = None, y: str | None = None):
+    """Axis titles: small, gray, never competing with the data. Every chart gets them."""
+    if x:
+        ax.set_xlabel(x, fontsize=AXIS * PX, color=TEXT_2, labelpad=10)
+    if y:
+        ax.set_ylabel(y, fontsize=AXIS * PX, color=TEXT_2, labelpad=14)
+
+
+def fig_axis_labels(fig, x: str | None = None, y: str | None = None, left: float = LEFT):
+    """One shared pair of axis titles for small multiples."""
+    if x:
+        fig.text((left + RIGHT) / 2, 0.085, x, ha="center", va="top", fontsize=AXIS * PX, color=TEXT_2)
+    if y:
+        fig.text(left - 0.055, (TOP + BOTTOM) / 2, y, rotation=90, ha="center", va="center",
+                 fontsize=AXIS * PX, color=TEXT_2)

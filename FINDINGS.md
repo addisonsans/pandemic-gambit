@@ -96,6 +96,43 @@ January 2023 happened with no lockdown and no TV show.
   and elsewhere affects country comparisons.
 - Figure: `visuals/out/12_google_trends.png` · Data: `data/raw/google_trends/` · Script: `src/google_trends.py`
 
+### F14 Twitch chess peaked in January 2021, then fell about 90% · `USE WITH CARE`
+- Twitch Chess category, averaged over the 7 days before each snapshot:
+
+  | Date | Avg viewers | Avg live channels | Hours watched (7 days) |
+  |---|---|---|---|
+  | Dec 2020 | 14.1k | 101 | 2.4M |
+  | **Jan 2021** | **36.7k** | **164** | **6.2M** |
+  | Aug 2021 | 11.5k | 84 | 1.9M |
+  | Jun 2022 | 5.2k | 52 | 0.87M |
+  | May 2023 | 7.5k | 87 | 1.25M |
+  | Oct 2024 | 3.0k | 51 | 0.49M |
+  | Sep 2026 | 3.6k | 52 | 0.61M |
+  | Dec 2026 (live) | 8.2k | 88 | 1.37M |
+
+- All-time peak: 370,111 concurrent viewers on 2021-02-15. Peak live channels: 337 on 2021-01-29.
+- **Viewers are down about 90% from the January 2021 peak** (to 3–4k in 2024–26), and streamers are down about two-thirds
+  (164 → about 50). The December 2026 reading is higher, but it's one week and may reflect the November 2026 event.
+- **This doesn't mean people stopped watching chess.** YouTube searches kept rising (F15), and Google searches too (F13).
+  Watching likely moved from Twitch live streams to YouTube, and big streamers may have moved platform. Not verified yet.
+- **Caveats:**
+  - These are sparse snapshots (one dot per archived copy), not monthly data.
+  - There's no pre-pandemic point: the first archived copy is Dec 2020. One news figure (NYT, article A016, not yet checked)
+    says 41.2M hours were watched Mar–Aug 2020, 4x the previous six months.
+- Figure: `visuals/out/13_twitch_chess.png` · Data: `data/raw/twitch/twitchtracker_chess_7day.csv` · Script: `src/twitch_wayback.py`
+
+### F15 On YouTube, chess interest kept rising · `USE WITH CARE`
+- YouTube searches for the Chess topic (peak month = 100), yearly average:
+
+  | 2016 | 2018 | 2019 | 2020 | 2021 | 2023 | 2025 | 2026 |
+  |---|---|---|---|---|---|---|---|
+  | 37 | 32 | 43 | 51 | 56 | 74 | 69 | 72 |
+
+- That's 2.3x from 2018 to 2026. It tracks Google web search closely, and YouTube is slightly stronger in 2020–21 and 2023.
+- **Peaks:** April 2023 (92), December 2024 and February 2025 (91), and November 2026 (100).
+- **Caveat:** Google's YouTube data is missing Jan–Jul 2017 (zeros in the source, shown as a gap).
+- Figure: `visuals/out/14_youtube_search.png` · Data: `data/raw/google_trends/chess_topic_youtube_world.csv`
+
 ---
 
 ## In person (FIDE)
@@ -206,7 +243,11 @@ January 2023 happened with no lockdown and no TV show.
 8. ~~Google Trends~~: done (F13). Still to do: identify what drove the Nov 2026 peak.
 9. **Chess.com's own numbers over time:** members, daily active users, games per day and records, from their blog,
    press releases and press coverage. One row per figure in `sources/news_articles.csv`, with the verbatim quote.
-10. **Twitch and YouTube chess viewing** since 2015, from SullyGnome, TwitchTracker or Streams Charts: monthly hours watched for the Chess category.
+10. Twitch: partly done (F14, sparse snapshots). Still needed:
+    - monthly hours watched and streamers since 2016 (TwitchTracker's monthly table, visible in a normal browser; a screenshot or CSV works)
+    - a pre-pandemic baseline
+    - whether big chess streamers moved to YouTube or Kick, and when
+    - YouTube chess channel views and subscribers over time (GothamChess, Hikaru, chess.com), from Social Blade or similar
 11. **App store rankings** for Chess.com and Lichess (the January 2023 #1 free app claim).
 12. **Female interest outside rated play:**
     - US Chess membership by gender over time

@@ -10,7 +10,7 @@ import pandas as pd
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent / "visuals"))
 import style  # noqa: E402
-from style import (CONTEXT, IN_PERSON, LABEL, PX, TEXT, TEXT_2, TICK, event, frame, hbars, line,  # noqa: E402
+from style import (axis_labels, CONTEXT, IN_PERSON, LABEL, PX, TEXT, TEXT_2, TICK, event, frame, hbars, line,  # noqa: E402
                    pandemic_band, save)
 
 style.OUT = HERE / "figures"
@@ -31,6 +31,7 @@ def girls_share():
     line(ax, x, t["10-13"], CONTEXT, "Age 10–13", lambda v: f"{v:.0f}%")
     line(ax, x, t["14-17"], CONTEXT, "Age 14–17", lambda v: f"{v:.0f}%")
     line(ax, x, t["all"], IN_PERSON, "All ages", lambda v: f"{v:.0f}%")
+    axis_labels(ax, "Year", "Female share of new players")
     return save(fig, "F09_girls_share_new")
 
 
@@ -49,6 +50,7 @@ def return_by_country():
     ax.set_xlim(0, 100)
     ax.xaxis.set_major_formatter(style.mticker.FuncFormatter(lambda v, _: f"{v:.0f}%"))
     ax.axvline(70.5, color=TEXT_2, linewidth=2 * PX, linestyle=(0, (4, 4)), zorder=5)
+    axis_labels(ax, "Players back by 2025", "Federation")
     return save(fig, "F07_return_by_country")
 
 
@@ -71,6 +73,7 @@ def lockdown_vs_return():
     ax.set_xlim(200, 1150)
     ax.set_ylim(30, 100)
     ax.yaxis.set_major_formatter(style.mticker.FuncFormatter(lambda v, _: f"{v:.0f}%"))
+    axis_labels(ax, "Days events were banned or capped, 2020–22", "Players back by 2025")
     return save(fig, "F08_lockdown_vs_return")
 
 
