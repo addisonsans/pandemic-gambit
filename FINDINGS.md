@@ -30,6 +30,18 @@ massive, short-lived spike: Twitch chess viewing peaked in January–February 20
 spike wasn't the story's peak. Search interest (F13, F15), Chess.com activity (F02) and young in-person players (F05, F06)
 all kept rising and are at or near records in 2025–26. The boom era (late 2020 to early 2021) is the part to dig into.
 
+**The thesis chart** (`visuals/out/16_flash_vs_growth.png`): four measures, each set to 2019 = 100, yearly averages.
+
+| Measure | 2021 | Latest |
+|---|---|---|
+| Twitch viewers | **677** (peak) | 142 (2026) |
+| Chess.com games per day | 321 | **601** (2025), still climbing |
+| Google searches | 123 | 184 (2026) |
+| In-person players (FIDE) | 60 (low point) | 124 (2025) |
+
+Twitch went up fast and came down. Everything else kept rising. Chess.com overtook Twitch's peak growth by 2025.
+Data: the same files as F02, F04, F13 and F14.
+
 ## The one-paragraph story so far
 The internet was already opening chess up before COVID. Lichess grew 5x from 2016 to 2019, and in-person rated
 chess was growing too. The pandemic blew up online play and shut in-person play for nearly two years. How many in-person
@@ -206,7 +218,7 @@ January 2023 happened with no lockdown and no TV show.
 
 - **Second-biggest day ever: Fri 3 Dec 2021,** 53.3k average viewers. Likely World Championship Game 6, Carlsen vs Nepomniachtchi,
   the longest game in world championship history. That's to be verified.
-- Figure: `visuals/out/15_twitch_weekday.png` · Data: `data/processed/twitch_weekday.csv` · Script: `src/twitch_weekday.py`
+- Figures: `visuals/out/15_twitch_weekday.png` (weekly cycle), `17_boom_daily.png` (Mar 2020–Dec 2021 day by day: the summer-2020 bump, the run-up after The Queen's Gambit, the PogChamps 3 peak and the World Championship spike) · Data: `data/processed/twitch_weekday.csv` · Script: `src/twitch_weekday.py`
 
 ---
 
@@ -287,6 +299,12 @@ January 2023 happened with no lockdown and no TV show.
   | 600+ days | 84 | 109 | about 160 |
 
 - New players arrived as soon as events reopened. Both groups then rose to the same level, which suggests a common global driver (possibly the January 2023 online boom) as well as reopening.
+- The full series, with 2019 = 100:
+  - 2016 starts above 100 in both groups: first-year numbers were drifting down before the pandemic.
+  - 2020: 37 vs 26
+  - 2021: 66 vs 42
+  - 2024: 154 vs 164. The long-lockdown group ends slightly higher, which is the catch-up.
+- Figure: `visuals/out/18_reopening.png` · Data: `data/processed/fide_first_year_by_lockdown.csv` · Script: `src/reopening.py`
 
 ### F11 Where the new players come from · `USE WITH CARE`
 - Of the increase in first-year players (2018–19 → 2024–25): India 19%, Spain 13%, France 8%, USA 3%. Russia, Iran and Turkey fell.

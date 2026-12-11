@@ -5,7 +5,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from style import (axis_labels, fig_axis_labels, START, CONTEXT, WATCHING, columns, hbars, EVENTS, IN_PERSON, ONLINE, compact, event, frame, line, pandemic_band, save,
+from style import (BASELINE, SURFACE, axis_labels, fig_axis_labels, START, CONTEXT, WATCHING, columns, hbars, EVENTS, IN_PERSON, ONLINE, compact, event, frame, line, pandemic_band, save,
                    y_compact, years_axis)
 
 DATA = Path(__file__).resolve().parents[1] / "data/processed"
@@ -361,8 +361,101 @@ def youtube_search():
     return save(fig, "14_youtube_search")
 
 
+def flash_vs_growth():
+    """The thesis in one chart: four measures, each indexed to 2019 = 100, one axis."""
+    import matplotlib.ticker as mt
+    from style import LABEL, PX, TEXT
+    root = Path(__file__).resolve().parents[1]
+    c = pd.read_csv(DATA / "chesscom_counters.csv").dropna(subset=["games today"])
+    cc = c.groupby(c["month"].str[:4].astype(int))["games today"].mean()
+    g = pd.read_csv(root / "data/raw/google_trends/chess_topic_world.csv", parse_dates=["date"])
+    gg = g.groupby(g["date"].dt.year)["chess_topic"].mean()
+    t = pd.read_csv(root / "data/raw/twitch/twitchtracker_chess_monthly.csv")
+    t = t[t["month"] < "2026-12"]  # partial month
+    tt = t.groupby(t["month"].str[:4].astype(int))["avg_viewers"].mean()
+    f = pd.read_csv(DATA / "fide_active_age_long.csv").groupby("year")["players"].sum()
+    d = pd.DataFrame({"twitch": tt, "google": gg, "chesscom": cc, "fide": f}).loc[2017:]
+    d = d / d.loc[2019] * 100
+    fig, ax = frame("The flash faded. The game kept growing.",
+                    "Four measures of chess, each set to 2019 = 100 (yearly averages)",
+                    "TwitchTracker (Chess category; 2026 = Jan–Nov); Chess.com games-today counter (archived); "
+                    "Google Trends (topic Chess); FIDE rating lists.")
+    pandemic_band(ax)
+    ax.axhline(100, color=BASELINE, linewidth=2 * PX, zorder=1, linestyle=(0, (4, 4)))
+    series = [("twitch", WATCHING, "Twitch viewers", 0), ("chesscom", ONLINE, "Chess.com games", 0),
+              ("google", CONTEXT, "Google searches", 14), ("fide", IN_PERSON, "In-person players", -6)]
+    for col, color, name, dy in series:
+        s = d[col].dropna()
+        x = [pd.Timestamp(f"{y}-01-01") for y in s.index]
+        line(ax, x, s.values, color, end=False)
+        ax.scatter([x[-1]], [s.values[-1]], s=(11 * 2 * PX) ** 2, color=color, edgecolor=SURFACE, linewidth=4 * PX, zorder=5)
+        ax.annotate(f"{name}  {s.values[-1]:.0f}", (x[-1], s.values[-1]), xytext=(18, dy), textcoords="offset points",
+                    va="center", fontsize=LABEL * PX * 0.85, color=TEXT, annotation_clip=False)
+    pk = d["twitch"].idxmax()
+    ax.annotate(f"Twitch peak {d['twitch'].max():.0f}", (pd.Timestamp(f"{pk}-01-01"), d["twitch"].max()), xytext=(16, 0),
+                textcoords="offset points", va="center", fontsize=LABEL * PX * 0.85, color=TEXT)
+    years_axis(ax, "2017-01-01", "2026-03-01")
+    ax.set_ylim(0, 720)
+    ax.yaxis.set_major_locator(mt.FixedLocator([0, 100, 200, 300, 400, 500, 600, 700]))
+    axis_labels(ax, "Year", "Index (2019 = 100)")
+    return save(fig, "16_flash_vs_growth")
+
+
+def boom_daily():
+    """The boom era day by day on Twitch: daily average viewers and its 7-day average, key events marked."""
+    import matplotlib.dates as mdates
+    from style import LABEL, PX, TEXT
+    t = pd.read_csv(Path(__file__).resolve().parents[1] / "data/raw/twitch/twitchtracker_chess_daily.csv",
+                    parse_dates=["date"]).set_index("date")["avg_viewers"]
+    t = t["2020-03-01":"2021-12-31"]
+    fig, ax = frame("Inside the boom: Twitch chess, day by day",
+                    "Twitch Chess category, average viewers per day (thin) and 7-day average (thick)",
+                    "TwitchTracker daily averages, game 743 (Chess). Counts only the Twitch Chess category.")
+    ax.plot(t.index, t.values, color=CONTEXT, linewidth=2 * PX, zorder=2)
+    line(ax, t.index, t.rolling(7, center=True, min_periods=4).mean().values, WATCHING, end=False)
+    event(ax, EVENTS["queens_gambit"], "The Queen's Gambit", align="left")
+    for when, text in (("2021-02-15", "PogChamps 3"), ("2021-12-03", "World Championship")):
+        v = t[when]
+        ax.annotate(f"{text}  {compact(v)}", (pd.Timestamp(when), v), xytext=(14 if text == "PogChamps 3" else -14, 0),
+                    textcoords="offset points", ha="left" if text == "PogChamps 3" else "right", va="center", fontsize=LABEL * PX * 0.8, color=TEXT)
+    ax.set_xlim(t.index[0], t.index[-1])
+    ax.xaxis.set_major_locator(mdates.MonthLocator([1, 4, 7, 10]))
+    ax.xaxis.set_major_formatter(mdates.DateFormatter("%b %Y"))
+    y_compact(ax, 60e3)
+    axis_labels(ax, "Date", "Average viewers per day")
+    return save(fig, "17_boom_daily")
+
+
+def reopening():
+    """F10: first-year FIDE players by lockdown length, 2019 = 100."""
+    from style import PX
+    import matplotlib.ticker as mt
+    t = pd.read_csv(DATA / "fide_first_year_by_lockdown.csv")
+    fig, ax = frame("Where events reopened first, new players came first",
+                    "First-year FIDE rated players, by how long the country restricted public events (2019 = 100)",
+                    "FIDE January rating lists (first appearance). Restriction days: OxCGRT 2020–22, public events "
+                    "cancelled or gatherings limited. 62 federations.")
+    pandemic_band(ax)
+    ax.axhline(100, color=BASELINE, linewidth=2 * PX, zorder=1, linestyle=(0, (4, 4)))
+    from style import LABEL, TEXT
+    for g, color, dy in (("Under 600 days", IN_PERSON, -14), ("600+ days", CONTEXT, 14)):
+        s = t[t["group"] == g].sort_values("year")
+        x = [pd.Timestamp(f"{y}-01-01") for y in s["year"]]
+        line(ax, x, s["index_2019"], color, end=False)
+        ax.scatter([x[-1]], [s["index_2019"].iloc[-1]], s=(22 * PX) ** 2, color=color, edgecolor=SURFACE,
+                   linewidth=4 * PX, zorder=5)
+        ax.annotate(f"{g}  {s['index_2019'].iloc[-1]:.0f}", (x[-1], s["index_2019"].iloc[-1]), xytext=(18, dy),
+                    textcoords="offset points", va="center", fontsize=LABEL * PX * 0.85, color=TEXT, annotation_clip=False)
+    years_axis(ax, "2016-01-01", "2025-06-01")
+    ax.set_ylim(0, 180)
+    ax.yaxis.set_major_locator(mt.FixedLocator([0, 50, 100, 150]))
+    axis_labels(ax, "Year", "First-year players (2019 = 100)")
+    return save(fig, "18_reopening")
+
+
 if __name__ == "__main__":
     for f in (lichess_games, fide_active, fide_new_players, fide_formats, fide_ages, fide_countries,
               lichess_variants, lichess_time_controls, chesscom_games, fide_age_groups, fide_first_year,
-              google_trends, twitch_chess, youtube_search, twitch_weekday):
+              google_trends, twitch_chess, youtube_search, twitch_weekday,
+              flash_vs_growth, boom_daily, reopening):
         print(f())
