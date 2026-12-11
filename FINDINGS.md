@@ -103,6 +103,8 @@ January 2023 happened with no lockdown and no TV show.
 - Figure: `visuals/out/12_google_trends.png` · Data: `data/raw/google_trends/` · Script: `src/google_trends.py`
 
 ### F14 Twitch chess peaked in January 2021, then fell about 90% · `USE WITH CARE`
+> **Weight:** streaming is one way to measure interest, not the story. Use Twitch to show the flash (how big and how short it was),
+> not as a measure of chess's overall health. Search, play (Lichess, Chess.com) and in-person data carry more weight.
 - Twitch Chess category, averaged over the 7 days before each snapshot:
 
   | Date | Avg viewers | Avg live channels | Hours watched (7 days) |
