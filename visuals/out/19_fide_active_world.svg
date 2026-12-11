@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1382.4pt" height="777.6pt" viewBox="0 0 1382.4 777.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-11T15:49:14.308201</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.4, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 777.6 
+L 1382.4 777.6 
+L 1382.4 0 
+L 0 0 
+z
+" style="fill: #191919"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 124.416 668.736 
+L 1202.688 668.736 
+L 1202.688 186.624 
+L 124.416 186.624 
+z
+" style="fill: #191919"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 659.016681 668.736 
+L 848.933148 668.736 
+L 848.933148 186.624 
+L 659.016681 186.624 
+z
+" clip-path="url(#paa0f0a122e)" style="fill: #232323"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="fill: #9c9c9c; font: 18.72px 'Inter'; text-anchor: middle" x="124.416" y="696.3548" transform="rotate(-0 124.416 696.3548)">2015</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="fill: #9c9c9c; font: 18.72px 'Inter'; text-anchor: middle" x="227.877956" y="696.3548" transform="rotate(-0 227.877956 696.3548)">2016</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="fill: #9c9c9c; font: 18.72px 'Inter'; text-anchor: middle" x="331.623369" y="696.3548" transform="rotate(-0 331.623369 696.3548)">2017</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="fill: #9c9c9c; font: 18.72px 'Inter'; text-anchor: middle" x="435.085325" y="696.3548" transform="rotate(-0 435.085325 696.3548)">2018</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="fill: #9c9c9c; font: 18.72px 'Inter'; text-anchor: middle" x="538.547281" y="696.3548" transform="rotate(-0 538.547281 696.3548)">2019</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6"/>
+     <g id="text_6">
+      <text style="fill: #9c9c9c; font: 18.72px 'Inter'; text-anchor: middle" x="642.009237" y="696.3548" transform="rotate(-0 642.009237 696.3548)">2020</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_7"/>
+     <g id="text_7">
+      <text style="fill: #9c9c9c; font: 18.72px 'Inter'; text-anchor: middle" x="745.75465" y="696.3548" transform="rotate(-0 745.75465 696.3548)">2021</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_8"/>
+     <g id="text_8">
+      <text style="fill: #9c9c9c; font: 18.72px 'Inter'; text-anchor: middle" x="849.216606" y="696.3548" transform="rotate(-0 849.216606 696.3548)">2022</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_9"/>
+     <g id="text_9">
+      <text style="fill: #9c9c9c; font: 18.72px 'Inter'; text-anchor: middle" x="952.678562" y="696.3548" transform="rotate(-0 952.678562 696.3548)">2023</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_10"/>
+     <g id="text_10">
+      <text style="fill: #9c9c9c; font: 18.72px 'Inter'; text-anchor: middle" x="1056.140517" y="696.3548" transform="rotate(-0 1056.140517 696.3548)">2024</text>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_11"/>
+     <g id="text_11">
+      <text style="fill: #9c9c9c; font: 18.72px 'Inter'; text-anchor: middle" x="1159.885931" y="696.3548" transform="rotate(-0 1159.885931 696.3548)">2025</text>
+     </g>
+    </g>
+    <g id="text_12">
+     <text style="fill: #9c9c9c; font: 15.84px 'Inter'; text-anchor: middle" x="663.552" y="721.69845" transform="rotate(-0 663.552 721.69845)">Year</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_12">
+      <path d="M 124.416 668.736 
+L 1202.688 668.736 
+" clip-path="url(#paa0f0a122e)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_13"/>
+     <g id="text_13">
+      <text style="fill: #9c9c9c; font: 18.72px 'Inter'; text-anchor: end" x="110.416" y="675.5454" transform="rotate(-0 110.416 675.5454)">0</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_14">
+      <path d="M 124.416 572.3136 
+L 1202.688 572.3136 
+" clip-path="url(#paa0f0a122e)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_15"/>
+     <g id="text_14">
+      <text style="fill: #9c9c9c; font: 18.72px 'Inter'; text-anchor: end" x="110.416" y="579.123" transform="rotate(-0 110.416 579.123)">50K</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_16">
+      <path d="M 124.416 475.8912 
+L 1202.688 475.8912 
+" clip-path="url(#paa0f0a122e)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_17"/>
+     <g id="text_15">
+      <text style="fill: #9c9c9c; font: 18.72px 'Inter'; text-anchor: end" x="110.416" y="482.7006" transform="rotate(-0 110.416 482.7006)">100K</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_18">
+      <path d="M 124.416 379.4688 
+L 1202.688 379.4688 
+" clip-path="url(#paa0f0a122e)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_19"/>
+     <g id="text_16">
+      <text style="fill: #9c9c9c; font: 18.72px 'Inter'; text-anchor: end" x="110.416" y="386.2782" transform="rotate(-0 110.416 386.2782)">150K</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_20">
+      <path d="M 124.416 283.0464 
+L 1202.688 283.0464 
+" clip-path="url(#paa0f0a122e)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_21"/>
+     <g id="text_17">
+      <text style="fill: #9c9c9c; font: 18.72px 'Inter'; text-anchor: end" x="110.416" y="289.8558" transform="rotate(-0 110.416 289.8558)">200K</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_22">
+      <path d="M 124.416 186.624 
+L 1202.688 186.624 
+" clip-path="url(#paa0f0a122e)" style="fill: none; stroke: #303030; stroke-width: 1.08; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_23"/>
+     <g id="text_18">
+      <text style="fill: #9c9c9c; font: 18.72px 'Inter'; text-anchor: end" x="110.416" y="193.4334" transform="rotate(-0 110.416 193.4334)">250K</text>
+     </g>
+    </g>
+    <g id="text_19">
+     <text style="fill: #9c9c9c; font: 15.84px 'Inter'; text-anchor: middle" x="45.5057" y="427.68" transform="rotate(-90 45.5057 427.68)">Active players</text>
+    </g>
+   </g>
+   <g id="patch_4">
+    <path d="M 124.416 668.736 
+L 1202.688 668.736 
+" style="fill: none; stroke: #474747; stroke-width: 1.44; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_20">
+    <text style="fill: #9c9c9c; font: 18.72px 'Inter'; text-anchor: middle" x="753.974915" y="173.16171" transform="rotate(-0 753.974915 173.16171)">Pandemic</text>
+   </g>
+   <g id="line2d_24">
+    <path d="M 124.416 415.25501 
+L 227.877956 380.849569 
+L 331.623369 364.718101 
+L 435.085325 353.444394 
+L 538.547281 342.866857 
+L 642.009237 464.249159 
+L 745.75465 473.029383 
+L 849.216606 384.775889 
+L 952.678562 341.273959 
+L 1056.140517 288.044937 
+L 1159.885931 263.520864 
+" clip-path="url(#paa0f0a122e)" style="fill: none; stroke: #e76624; stroke-width: 4.32; stroke-linecap: round"/>
+   </g>
+   <g id="text_21">
+    <text style="fill: #efefef; font: 500 20.16px 'Inter'; text-anchor: start" x="1177.885931" y="268.797114" transform="rotate(-0 1177.885931 268.797114)">210K</text>
+   </g>
+   <g id="text_22">
+    <text style="fill: #efefef; font: 17.136px 'Inter'; text-anchor: middle" x="538.547281" y="323.370042" transform="rotate(-0 538.547281 323.370042)">169K</text>
+   </g>
+   <g id="text_23">
+    <text style="fill: #efefef; font: 17.136px 'Inter'; text-anchor: middle" x="745.75465" y="501.495823" transform="rotate(-0 745.75465 501.495823)">101K</text>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="mb313a71be6" d="M 0 7.92 
+C 2.100409 7.92 4.115073 7.085499 5.600286 5.600286 
+C 7.085499 4.115073 7.92 2.100409 7.92 0 
+C 7.92 -2.100409 7.085499 -4.115073 5.600286 -5.600286 
+C 4.115073 -7.085499 2.100409 -7.92 0 -7.92 
+C -2.100409 -7.92 -4.115073 -7.085499 -5.600286 -5.600286 
+C -7.085499 -4.115073 -7.92 -2.100409 -7.92 0 
+C -7.92 2.100409 -7.085499 4.115073 -5.600286 5.600286 
+C -4.115073 7.085499 -2.100409 7.92 0 7.92 
+z
+" style="stroke: #191919; stroke-width: 2.88"/>
+    </defs>
+    <g clip-path="url(#paa0f0a122e)">
+     <use xlink:href="#mb313a71be6" x="1159.885931" y="263.520864" style="fill: #e76624; stroke: #191919; stroke-width: 2.88"/>
+    </g>
+   </g>
+  </g>
+  <g id="text_24">
+   <text style="fill: #efefef; font: 600 38.88px 'Inter'; text-anchor: start" x="124.416" y="66.096" transform="rotate(-0 124.416 66.096)">Active FIDE players worldwide</text>
+  </g>
+  <g id="text_25">
+   <text style="fill: #9c9c9c; font: 23.04px 'Inter'; text-anchor: start" x="124.416" y="112.752" transform="rotate(-0 124.416 112.752)">Players with at least one rated standard result that year</text>
+  </g>
+  <g id="text_26">
+   <text style="fill: #9c9c9c; font: 14.4px 'Inter'; text-anchor: start" x="124.416" y="742.608" transform="rotate(-0 124.416 742.608)">Source: FIDE January standard rating lists. Active = rating changed over the year, or first rating. 2024 rating reform converted back.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="paa0f0a122e">
+   <rect x="124.416" y="186.624" width="1078.272" height="482.112"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -453,9 +453,62 @@ def reopening():
     return save(fig, "18_reopening")
 
 
+def fide_active_world():
+    """One line: FIDE players worldwide who were active (a rated result that year), 2015-2025, no gaps."""
+    from style import LABEL, PX, TEXT
+    a = pd.read_csv(DATA / "fide_active_age_long.csv")
+    s = a[a["year"] >= 2015].groupby("year")["players"].sum()
+    x = [pd.Timestamp(f"{y}-01-01") for y in s.index]
+    fig, ax = frame("Active FIDE players worldwide",
+                    "Players with at least one rated standard result that year",
+                    "FIDE January standard rating lists. Active = rating changed over the year, or first rating. "
+                    "2024 rating reform converted back.")
+    pandemic_band(ax)
+    line(ax, x, s.values, IN_PERSON, value_fmt=compact)
+    for y, dy in ((2019, 16), (2021, -16)):
+        ax.annotate(f"{compact(s[y])}", (pd.Timestamp(f"{y}-01-01"), s[y]), xytext=(0, dy), textcoords="offset points",
+                    ha="center", va="bottom" if dy > 0 else "top", fontsize=LABEL * PX * 0.85, color=TEXT)
+    years_axis(ax, "2015-01-01", "2025-06-01")
+    y_compact(ax, 250e3)
+    axis_labels(ax, "Year", "Active players")
+    return save(fig, "19_fide_active_world")
+
+
+def fide_age_histogram():
+    """Active FIDE players by age group: 2019 vs 2025, side by side."""
+    from style import LABEL, PX, TEXT, GRID, TICK
+    a = pd.read_csv(DATA / "fide_active_age_long.csv")
+    a = a[a["age"] >= 0]
+    bins = [0, 10, 15, 20, 25, 35, 45, 55, 65, 200]
+    names = ["Under 10", "10–14", "15–19", "20–24", "25–34", "35–44", "45–54", "55–64", "65+"]
+    a["band"] = pd.cut(a["age"], bins, right=False, labels=names)
+    t = a[a["year"].isin([2019, 2025])].groupby(["band", "year"], observed=True)["players"].sum().unstack()
+    fig, ax = frame("Active players got younger",
+                    "Active FIDE players by age group, 2019 vs 2025",
+                    "FIDE January standard rating lists. Active = rating changed over the year, or first rating. "
+                    "Age = year minus birth year.")
+    import numpy as np
+    xs = np.arange(len(names)); w = 0.38
+    for off, yr, color in ((-w / 2 - 0.01, 2019, CONTEXT), (w / 2 + 0.01, 2025, IN_PERSON)):
+        ax.bar(xs + off, t[yr].values, width=w, color=color, zorder=3)
+    for i, n in enumerate(names):
+        ch = t.loc[n, 2025] / t.loc[n, 2019] - 1
+        ax.annotate(f"{ch:+.0%}", (xs[i] + w / 2, t.loc[n, 2025]), xytext=(0, 8), textcoords="offset points",
+                    ha="center", va="bottom", fontsize=(TICK - 6) * PX, color=TEXT)
+    ax.set_xticks(xs, names, fontsize=(TICK - 4) * PX)
+    ax.grid(axis="x", visible=False)
+    y_compact(ax, t.values.max() * 1.15)
+    for i, (yr, color) in enumerate(((2019, CONTEXT), (2025, IN_PERSON))):
+        ax.scatter([0.80 + i * 0.08], [1.06], s=(14 * PX) ** 2 * 4, marker="s", color=color, transform=ax.transAxes, clip_on=False)
+        ax.text(0.817 + i * 0.08, 1.06, str(yr), transform=ax.transAxes, va="center", fontsize=LABEL * PX * 0.85, color=TEXT)
+    axis_labels(ax, "Age group", "Active players")
+    return save(fig, "20_fide_age_histogram")
+
+
 if __name__ == "__main__":
     for f in (lichess_games, fide_active, fide_new_players, fide_formats, fide_ages, fide_countries,
               lichess_variants, lichess_time_controls, chesscom_games, fide_age_groups, fide_first_year,
               google_trends, twitch_chess, youtube_search, twitch_weekday,
-              flash_vs_growth, boom_daily, reopening):
+              flash_vs_growth, boom_daily, reopening, fide_active_world,
+              fide_age_histogram):
         print(f())

@@ -230,7 +230,7 @@ January 2023 happened with no lockdown and no TV show.
   - On FIDE's own flags: 173.5k (2019) → 212k (2025).
 - The 2016–19 pace (+4.4% a year) projects about 216k for 2025, and the actual figure is about 209k. **In-person chess is back on its old trend, not above it.**
 - Don't use FIDE's flag count for 2020. FIDE froze the flags, so it reads 188k when real activity was about 105k.
-- Figures: `visuals/out/02_fide_active.png`, `10_fide_age_groups.png` · Data: `data/processed/fide_active_age_long.csv`, `fide_summary.csv` · Scripts: `src/fide_baseline.py`, `src/fide_lists.py`
+- Figures: `visuals/out/19_fide_active_world.png` (single line, no 2020 gap; preferred over 02), `20_fide_age_histogram.png` (2019 vs 2025 by age group), `02_fide_active.png`, `10_fide_age_groups.png` · Data: `data/processed/fide_active_age_long.csv`, `fide_summary.csv` · Scripts: `src/fide_baseline.py`, `src/fide_lists.py`
 
 ### F05 The board got young · `SOLID`
 - Median age of active players: 36 (2005) → 32 (2019) → 26 (2025).
@@ -241,6 +241,22 @@ January 2023 happened with no lockdown and no TV show.
   - 50–64: 0%
 - 84% of the net growth since 2019 came from players under 30. Players aged 14–17 are now the largest age group.
 - Figures: `visuals/out/10_fide_age_groups.png`, `05_fide_ages.png`
+
+- **By age group, 2019 → 2025** (chart 20, active players):
+
+  | Age | Change |
+  |---|---|
+  | Under 10 | +29% |
+  | 10–14 | +33% |
+  | **15–19** | **+65%** |
+  | **20–24** | **+51%** |
+  | 25–34 | +29% |
+  | 35–44 | +4% |
+  | 45–54 | −9% |
+  | 55–64 | +5% |
+  | 65+ | +28% |
+
+  Teens and young adults grew most, and the middle-aged are flat. The 65+ rise is mostly existing players ageing into the band, not newcomers (see F06: first-year players aged 30+ were down 18%).
 
 ### F06 First-time players: a record wave, partly catch-up · `SOLID`
 - First-year players per year:
@@ -304,7 +320,22 @@ January 2023 happened with no lockdown and no TV show.
   - 2020: 37 vs 26
   - 2021: 66 vs 42
   - 2024: 154 vs 164. The long-lockdown group ends slightly higher, which is the catch-up.
+- **Robustness check (2026-12-11): it holds.** Shorter-lockdown countries got new players back sooner, in every version tested:
+  - **Threshold:** short vs long lockdown in 2022, pooled, at three cut-offs:
+
+    | Cut-off | Short | Long |
+    |---|---|---|
+    | 500 days | 111 | 91 |
+    | 600 days | 114 | 84 |
+    | 700 days | 103 | 77 |
+
+  - **Typical federation instead of pooled:** 105 vs 80 in 2022 (median federation, at least 30 first-year players in 2019).
+  - **Without the five biggest federations** (India, Russia, Spain, Iran, France): 107 vs 82.
+  - **Rank correlation** between lockdown days and a federation's 2022 index: −0.45. It fades to −0.33 in 2023 and −0.02 in 2024,
+    so the gap was about timing and had closed by 2024.
+- **Caveat:** Spain reached 304 in 2024 despite 896 lockdown days. This is probably a rating-policy change (open question 9), and it pulls the long group up in 2024–25.
 - Figure: `visuals/out/18_reopening.png` · Data: `data/processed/fide_first_year_by_lockdown.csv` · Script: `src/reopening.py`
+- Per-federation counts: `data/processed/fide_first_year_by_fed.csv`
 
 ### F11 Where the new players come from · `USE WITH CARE`
 - Of the increase in first-year players (2018–19 → 2024–25): India 19%, Spain 13%, France 8%, USA 3%. Russia, Iran and Turkey fell.
