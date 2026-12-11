@@ -102,39 +102,43 @@ January 2023 happened with no lockdown and no TV show.
   and elsewhere affects country comparisons.
 - Figure: `visuals/out/12_google_trends.png` · Data: `data/raw/google_trends/` · Script: `src/google_trends.py`
 
-### F14 Twitch chess peaked in January 2021, then fell about 90% · `USE WITH CARE`
+### F14 Twitch chess spiked in early 2021, fell back, but stayed above 2019 · `USE WITH CARE`
 > **Weight:** streaming is one way to measure interest, not the story. Use Twitch to show the flash (how big and how short it was),
 > not as a measure of chess's overall health. Search, play (Lichess, Chess.com) and in-person data carry more weight.
-- Twitch Chess category, averaged over the 7 days before each snapshot:
+- Twitch Chess category, yearly averages of TwitchTracker's monthly table (2026 is Jan–Nov):
 
-  | Date | Avg viewers | Avg live channels | Hours watched (7 days) |
+  | Year | Avg viewers | Avg live channels | Hours watched |
   |---|---|---|---|
-  | Dec 2020 | 14.1k | 101 | 2.4M |
-  | **Jan 2021** | **36.7k** | **164** | **6.2M** |
-  | Aug 2021 | 11.5k | 84 | 1.9M |
-  | Jun 2022 | 5.2k | 52 | 0.87M |
-  | May 2023 | 7.5k | 87 | 1.25M |
-  | Oct 2024 | 3.0k | 51 | 0.49M |
-  | Sep 2026 | 3.6k | 52 | 0.61M |
-  | Dec 2026 (live) | 8.2k | 88 | 1.37M |
+  | 2018 | 1.6k | 16 | 13.6M |
+  | 2019 | 2.4k | 22 | 20.6M |
+  | 2020 | 8.4k | 59 | 73.7M |
+  | **2021** | **16.0k** | **104** | **139.4M** |
+  | 2022 | 7.9k | 60 | 68.0M |
+  | 2023 | 8.0k | 75 | 69.8M |
+  | 2024 | 5.1k | 58 | 44.5M |
+  | 2025 | 3.9k | 55 | 34.2M |
+  | 2026 | 3.4k | 55 | 26.9M |
 
+- **Peak month: Feb 2021,** 32.7k average viewers, 156 average live channels, 22.0M hours watched.
+- **Down about 90% from the peak month,** but **still above 2019:** viewers about 1.5x, live channels about 2.5x.
+  This fits the thesis: the flash faded, but it didn't fall back to where it started.
+- **Checks out a news figure:** 41.1M hours watched Mar–Aug 2020, 4.2x the six months before. This matches the NYT figure (article A016: 41.2M, 4x).
 - All-time peak: 370,111 concurrent viewers on 2021-02-15 (Streams Charts: 21:30). Peak live channels: 337 on 2021-01-29.
   - **The peak was PogChamps 3,** Chess.com's amateur tournament for streamers and celebrities (xQc, MrBeast, Pokimane,
     Ludwig and others). It started on Feb 14, 2021 and ran through Feb 23.
   - Before that, the single-stream record belonged to BlockChamps (Jan 2021, 150k+ peak).
-  - Feb 2021 was a monthly record for the category: 21M hours watched. Sources: chess.com news; gameworldobserver.com, 2021-03-16. Not yet in the source registry.
+  - Sources: chess.com news; gameworldobserver.com, 2021-03-16. Not yet in the source registry.
   - So the biggest moment for watching chess was an online celebrity event, not elite chess.
 - **What these numbers cover:** only the Twitch Chess category. They miss YouTube, Kick, chess.com's own site, and streamers who
   play chess under another category (e.g. Just Chatting). Viewer figures are concurrent viewers (people watching at the same moment), not unique viewers.
-- **Viewers are down about 90% from the January 2021 peak** (to 3–4k in 2024–26), and streamers are down about two-thirds
-  (164 → about 50). The December 2026 reading is higher, but it's one week and may reflect the November 2026 event.
-- **This doesn't mean people stopped watching chess.** YouTube searches kept rising (F15), and Google searches too (F13).
-  Watching likely moved from Twitch live streams to YouTube, and big streamers may have moved platform. Not verified yet.
-- **Caveats:**
-  - These are sparse snapshots (one dot per archived copy), not monthly data.
-  - There's no pre-pandemic point: the first archived copy is Dec 2020. One news figure (NYT, article A016, not yet checked)
-    says 41.2M hours were watched Mar–Aug 2020, 4x the previous six months.
-- Figure: `visuals/out/13_twitch_chess.png` · Data: `data/raw/twitch/twitchtracker_chess_7day.csv` · Script: `src/twitch_wayback.py`
+- **Twitch falling doesn't mean people stopped watching chess.** YouTube searches kept rising (F15), and Google searches too (F13).
+  Watching likely moved toward YouTube, and big streamers may have moved platform. Not verified yet.
+- **Data notes:**
+  - The monthly table and daily chart were read from TwitchTracker in a normal browser on 2026-12-11.
+  - The table's month labels came out one month early when read from the page. Corrected using two checks: the 370k peak
+    (Feb 15) falls in the "Jan 2021" row, and the latest row covers 10 days (Dec 1–10).
+- Figure: `visuals/out/13_twitch_chess.png` · Data: `data/raw/twitch/twitchtracker_chess_monthly.csv` and
+  `twitchtracker_chess_daily.csv` (`twitchtracker_chess_7day.csv` holds the earlier archived snapshots)
 
 ### F15 On YouTube, chess interest kept rising · `USE WITH CARE`
 - YouTube searches for the Chess topic (peak month = 100), yearly average:
@@ -171,6 +175,38 @@ January 2023 happened with no lockdown and no TV show.
 - **Biggest recent spike:** 19–21 Sep 2026, up to +79%. The cause isn't identified yet. Check this before using it.
 - **Caveat:** daily values are scaled within each 90-day window, so use them for patterns within a window, not to compare levels across windows.
 - Data: `data/raw/google_trends/daily_*.csv` · Script: `src/google_trends_daily.py`
+
+### F17 On Twitch, Tuesday is chess night, and it got stronger after the boom · `USE WITH CARE`
+- Daily Twitch Chess viewers. Each day is compared with its own Monday–Sunday week (100 = average day); the median day is shown per era. Days are in UTC.
+
+  | Era | Mon | **Tue** | Wed | Thu | Fri | Sat | Sun |
+  |---|---|---|---|---|---|---|---|
+  | 2019 | 80 | **104** | 97 | 95 | 99 | 102 | 95 |
+  | Boom (Oct 2020–Jun 2021) | 100 | **112** | 103 | 103 | 94 | 88 | 100 |
+  | Jul 2021–2022 | 98 | **117** | 105 | 100 | 93 | 87 | 95 |
+  | 2023–24 | 96 | **133** | 96 | 102 | 94 | 88 | 84 |
+  | 2025–26 | 96 | **117** | 99 | 99 | 102 | 86 | 88 |
+
+- **Tuesday is the biggest day in every era since the boom.** It's the most common weekday among the top 10% of spike days:
+  - 2023–24: 27 Tuesdays among 74 spike days, vs about 11 expected by chance
+  - Boom era: 8 of 28
+  - 2019: 5 of 37, which is no Tuesday effect
+  
+  This fits Titled Tuesday, Chess.com's weekly online tournament for titled players. The tournament itself isn't verified
+  in the data: no stream-level check yet.
+- **Twitch's weekly cycle is the opposite of search's:** weekends are low on Twitch (Sat −12%, Sun −5 to −16%) but high
+  in Google searches (F16). That fits a split: a hard core watches scheduled events midweek, and casual players search and play on weekends.
+- **Event spikes in the boom era are midweek too.** Top days vs the surrounding month:
+
+  | Days | Spike | Event |
+  |---|---|---|
+  | 14–15 Feb 2021 | up to 55.3k avg, x1.85 | PogChamps 3 opening |
+  | 19–20 Apr 2021 | x1.7–1.8 | Not identified |
+  | 16 Jan 2021 | x1.75 | Not identified (BlockChamps?) |
+
+- **Second-biggest day ever: Fri 3 Dec 2021,** 53.3k average viewers. Likely World Championship Game 6, Carlsen vs Nepomniachtchi,
+  the longest game in world championship history. That's to be verified.
+- Figure: `visuals/out/15_twitch_weekday.png` · Data: `data/processed/twitch_weekday.csv` · Script: `src/twitch_weekday.py`
 
 ---
 
@@ -282,10 +318,9 @@ January 2023 happened with no lockdown and no TV show.
 8. ~~Google Trends~~: done (F13). Still to do: identify what drove the Nov 2026 peak.
 9. **Chess.com's own numbers over time:** members, daily active users, games per day and records, from their blog,
    press releases and press coverage. One row per figure in `sources/news_articles.csv`, with the verbatim quote.
-10. Twitch: partly done (F14, sparse snapshots). Still needed:
-    - monthly hours watched and streamers since 2016 (TwitchTracker's monthly table, visible in a normal browser; a screenshot or CSV works)
-    - a pre-pandemic baseline
-    - **daily data for Jan–Mar 2021 and a normal later month,** to test the weekly cycle (e.g. Titled Tuesday spikes) and event spikes. TwitchTracker's Daily chart or Streams Charts would have it.
+10. Twitch: mostly done. Monthly and daily data since Nov 2016 are in the repo (F14, F17). Still needed:
+    - the events behind the spikes on 16 Jan 2021, 19–20 Apr 2021 and 3 Dec 2021
+    - which streams make up Tuesday's audience (Titled Tuesday vs other shows)
     - whether big chess streamers moved to YouTube or Kick, and when
     - YouTube chess channel views and subscribers over time (GothamChess, Hikaru, chess.com), from Social Blade or similar
 11. **App store rankings** for Chess.com and Lichess (the January 2023 #1 free app claim).

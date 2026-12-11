@@ -276,34 +276,67 @@ def google_trends():
 
 
 def twitch_chess():
-    """Two panels on their own scales (different measures): average viewers and average live channels."""
+    """Two panels on their own scales (different measures): monthly average viewers and average live channels."""
     import matplotlib.dates as mdates
-    from style import LEFT, RIGHT, TOP, BOTTOM, TICK, LABEL, PX, TEXT, TEXT_2
-    t = pd.read_csv(Path(__file__).resolve().parents[1] / "data/raw/twitch/twitchtracker_chess_7day.csv",
-                    parse_dates=["date"])
-    fig, ax0 = frame("Twitch chess peaked in January 2021",
-                     "Twitch Chess category, average over the 7 days before each archived snapshot",
-                     "TwitchTracker (game 743) via Internet Archive snapshots, plus TwitchTracker API for Dec 2026. "
-                     "Each dot is one snapshot.")
+    from style import LEFT, RIGHT, TOP, BOTTOM, TICK, LABEL, PX, TEXT
+    t = pd.read_csv(Path(__file__).resolve().parents[1] / "data/raw/twitch/twitchtracker_chess_monthly.csv")
+    t["date"] = pd.to_datetime(t["month"])
+    t = t[t["date"] < "2026-12-01"]  # Dec 2026 is a partial month
+    fig, ax0 = frame("Twitch chess was the flash in the pan",
+                     "Twitch Chess category, monthly averages",
+                     "TwitchTracker, game 743 (Chess), monthly table. Counts only the Twitch Chess category: "
+                     "not YouTube, Kick, or chess played under other categories.")
     ax0.remove()
     gx = 0.07
     w = (RIGHT - LEFT - gx) / 2
-    for i, (col, name, top) in enumerate((("avg_viewers", "Average viewers", 40e3),
-                                          ("avg_channels", "Average live channels (streamers)", 200))):
+    for i, (col, name, top) in enumerate((("avg_viewers", "Average viewers", 35e3),
+                                          ("avg_streams", "Average live channels (streamers)", 160))):
         ax = fig.add_axes([LEFT + i * (w + gx), BOTTOM, w, TOP - BOTTOM - 0.04])
+        pandemic_band(ax, "")
         line(ax, t["date"], t[col], WATCHING, value_fmt=compact)
-        ax.scatter(t["date"], t[col], s=(10 * PX) ** 2, color=WATCHING, zorder=4)
-        ax.set_xlim(pd.Timestamp("2020-12-01"), pd.Timestamp("2027-03-01"))
-        ax.xaxis.set_major_locator(mdates.YearLocator())
+        ax.xaxis.set_major_locator(mdates.YearLocator(2))
         ax.xaxis.set_major_formatter(mdates.DateFormatter("%Y"))
         y_compact(ax, top)
         ax.tick_params(labelsize=(TICK - 4) * PX)
         ax.text(0, 1.04, name, transform=ax.transAxes, fontsize=LABEL * PX, fontweight="semibold", color=TEXT)
         peak = t.loc[t[col].idxmax()]
-        ax.annotate(f"Peak {compact(peak[col])}", (peak["date"], peak[col]), xytext=(12, 0),
+        ax.annotate(f"Peak {compact(peak[col])}, {peak['date']:%b %Y}", (peak["date"], peak[col]), xytext=(14, 0),
                     textcoords="offset points", va="center", fontsize=(TICK - 4) * PX, color=TEXT)
-        axis_labels(ax, "Date of snapshot", name.split(" (")[0])
+        axis_labels(ax, "Month", name.split(" (")[0])
     return save(fig, "13_twitch_chess")
+
+
+def twitch_weekday():
+    """Small multiples: each weekday vs its week's average, three eras. Tuesday highlighted (Titled Tuesday)."""
+    from style import LEFT, RIGHT, TOP, BOTTOM, TICK, LABEL, PX, TEXT, GRID, BASELINE
+    t = pd.read_csv(DATA / "twitch_weekday.csv", index_col="era")
+    eras = [("2019", "2019"), ("Boom (Oct 2020-Jun 2021)", "Boom: Oct 2020–Jun 2021"), ("2023-24", "2023–24")]
+    fig, ax0 = frame("On Twitch, Tuesday is chess night",
+                     "Twitch Chess category: each day's viewers vs that week's average (median day, by era)",
+                     "TwitchTracker daily averages, game 743 (Chess). Days in UTC. Full Monday–Sunday weeks only.")
+    ax0.remove()
+    gx = 0.04
+    w = (RIGHT - LEFT - 2 * gx) / 3
+    days = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
+    for i, (key, name) in enumerate(eras):
+        vals = (t.loc[key] - 100).tolist()
+        ax = fig.add_axes([LEFT + i * (w + gx), BOTTOM, w, TOP - BOTTOM - 0.04])
+        ax.bar(range(7), vals, width=0.7, color=[WATCHING if d == "Tue" else CONTEXT for d in days], zorder=3)
+        ax.axhline(0, color=BASELINE, linewidth=2 * PX, zorder=4)
+        ax.set_xticks(range(7), days, fontsize=(TICK - 4) * PX)
+        ax.set_ylim(-20, 40)
+        ax.grid(axis="x", visible=False)
+        ax.grid(axis="y", color=GRID, linewidth=1.5 * PX)
+        ax.spines["bottom"].set_visible(False)
+        ax.yaxis.set_major_formatter(__import__("matplotlib.ticker").ticker.FuncFormatter(
+            lambda v, _: f"{v:+.0f}%" if v else "0"))
+        ax.tick_params(axis="y", labelsize=(TICK - 4) * PX, labelleft=(i == 0))
+        ax.text(0, 1.04, name, transform=ax.transAxes, fontsize=LABEL * PX, fontweight="semibold", color=TEXT)
+        tue = vals[1]
+        ax.annotate(f"{tue:+.0f}%", (1, tue), xytext=(0, 10 if tue >= 0 else -10), textcoords="offset points",
+                    ha="center", va="bottom" if tue >= 0 else "top", fontsize=LABEL * PX * 0.9, color=TEXT)
+        axis_labels(ax, "Day of week (UTC)", "Viewers vs week's average" if i == 0 else None)
+    return save(fig, "15_twitch_weekday")
 
 
 def youtube_search():
@@ -331,5 +364,5 @@ def youtube_search():
 if __name__ == "__main__":
     for f in (lichess_games, fide_active, fide_new_players, fide_formats, fide_ages, fide_countries,
               lichess_variants, lichess_time_controls, chesscom_games, fide_age_groups, fide_first_year,
-              google_trends, twitch_chess, youtube_search):
+              google_trends, twitch_chess, youtube_search, twitch_weekday):
         print(f())
