@@ -245,6 +245,24 @@ def fide_first_year():
     return save(fig, "11_fide_first_year")
 
 
+def google_trends():
+    c = pd.read_csv(Path(__file__).resolve().parents[1] / "data/raw/google_trends/chess_topic_world.csv",
+                    parse_dates=["date"])
+    fig, ax = frame("Interest in chess never came back down",
+                    "Worldwide Google searches for chess (all languages), peak month = 100",
+                    "Google Trends, topic \"Chess\" (/m/01lb5), monthly, Jan 2015–Nov 2026. Relative values, not counts.")
+    pandemic_band(ax)
+    event(ax, EVENTS["lockdowns"], "Lockdowns", y=0.97)
+    event(ax, EVENTS["queens_gambit"], "The Queen's Gambit", y=0.97, align="left")
+    event(ax, "2023-01-01", "Chess.com boom", y=0.84)
+    event(ax, "2024-11-25", "Gukesh–Ding\nWorld Championship", y=0.97)
+    years_axis(ax)
+    ax.set_ylim(0, 110)
+    ax.yaxis.set_major_locator(__import__("matplotlib.ticker").ticker.FixedLocator([0, 25, 50, 75, 100]))
+    line(ax, c["date"], c["chess_topic"], WATCHING, "Searches", lambda v: f"{v:.0f}")
+    return save(fig, "12_google_trends")
+
+
 if __name__ == "__main__":
     for f in (lichess_games, fide_active, fide_new_players, fide_formats, fide_ages, fide_countries,
               lichess_variants, lichess_time_controls, chesscom_games, fide_age_groups):

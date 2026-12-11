@@ -62,6 +62,40 @@ January 2023 happened with no lockdown and no TV show.
 - The time-control mix is stable: blitz about 47%, bullet 36–38%, rapid about 13%. Classical fell from about 3% to 0.5%.
 - Figures: `visuals/out/07_lichess_variants.png`, `08_lichess_time_controls.png`
 
+### F13 Searches for chess kept climbing after the pandemic · `USE WITH CARE`
+- Google searches for the Chess topic (all languages; peak month = 100), yearly average:
+
+  | 2015–19 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 (to Nov) |
+  |---|---|---|---|---|---|---|---|
+  | 39–42 | 49 | 52 | 54 | 70 | 66 | 69 | 78 |
+
+- **Spikes, in order of size:**
+  - Lockdowns: 44 → 52 (Feb → Apr 2020), the smallest.
+  - The Queen's Gambit: 43 → 74 (Oct → Dec 2020).
+  - Jan–Apr 2023 Chess.com boom: 82.
+  - Gukesh–Ding World Championship (Nov–Dec 2024): 93.
+  - Nov 2026: 100, the highest on record. Cause not yet identified.
+- **Every spike after 2020 settles at a higher level than the one before it.** The pandemic wasn't the peak. Interest in 2025–26 is about 70% above 2015–19.
+- **World Championship months spike every time** (Nov 2016, Nov 2018, Nov–Dec 2024).
+- **By country** (ranking of search interest; values are relative to the top country each year):
+
+  | Country | 2019 rank | 2025 rank |
+  |---|---|---|
+  | India | 68th | 26th |
+  | Belgium | 63rd | 31st |
+  | France | 52nd | 28th |
+  | Vietnam | 41st | 14th |
+  | Uzbekistan | 25th | 7th |
+
+  The Balkans and the Caucasus lead in both years (Armenia, Bosnia, Serbia).
+- **Site searches** (chess.com vs lichess vs chess24, one shared scale) are navigational and don't measure usage.
+  - Lichess searches went flat after 2023, matching its game counts.
+  - chess.com searches keep rising (33 → 48 from 2024 to 2026).
+  - chess24 fell to about zero after Chess.com bought it.
+- **Caveats:** these are relative values, not search counts, and are shares of all Google searches. Internet growth in India
+  and elsewhere affects country comparisons.
+- Figure: `visuals/out/12_google_trends.png` · Data: `data/raw/google_trends/` · Script: `src/google_trends.py`
+
 ---
 
 ## In person (FIDE)
@@ -169,8 +203,7 @@ January 2023 happened with no lockdown and no TV show.
 5. Twitch and YouTube chess viewing since 2015: the spectator side, which has no chart yet.
 6. How has chess teaching changed? (From Addison's script outline. No data yet.)
 7. Check the North American Open attendance figures (article A041) and the Seattle club article (A039). Grok's directive covers these.
-8. **Google Trends** for "chess", worldwide and by country, monthly since 2015. It's the one measure of interest that
-   covers every site and casual players. Export the CSV to `data/raw/google_trends/`.
+8. ~~Google Trends~~: done (F13). Still to do: identify what drove the Nov 2026 peak.
 9. **Chess.com's own numbers over time:** members, daily active users, games per day and records, from their blog,
    press releases and press coverage. One row per figure in `sources/news_articles.csv`, with the verbatim quote.
 10. **Twitch and YouTube chess viewing** since 2015, from SullyGnome, TwitchTracker or Streams Charts: monthly hours watched for the Chess category.
