@@ -596,10 +596,49 @@ def event_timeline():
     return save(fig, "22_event_timeline")
 
 
+
+def before_after_countries():
+    """Active FIDE players per federation: 2019, the 2021 low, 2025, in players. Return rate as a text note."""
+    from style import LABEL, PX, TEXT, TICK, TEXT_2, SURFACE, BASELINE, RING
+    f = pd.read_csv(DATA / "fide_active_by_fed.csv", index_col=0)
+    r = pd.read_csv(DATA / "fide_return_by_fed.csv", index_col=0)
+    # list year N holds activity in year N-1
+    top = f.sort_values("2026", ascending=False).head(12).iloc[::-1]
+    names = {"ESP": "Spain", "IND": "India", "FRA": "France", "GER": "Germany", "RUS": "Russia*", "ITA": "Italy",
+             "POL": "Poland", "CZE": "Czechia", "USA": "United States", "NED": "Netherlands", "IRI": "Iran", "TUR": "Turkey"}
+    fig, ax = frame("Before and after, country by country",
+                    "Active FIDE-rated players in 2019, 2021 and 2025 (12 largest federations)",
+                    "FIDE standard rating lists. Active = rated result that year. Came back = share of 2018–19 players "
+                    "rated again by 2025. *Russia: sanctions from 2022.")
+    ys = range(len(top))
+    for y, (fed, row) in zip(ys, top.iterrows()):
+        v19, v21, v25 = row["2020"], row["2022"], row["2026"]
+        ax.plot([min(v19, v21, v25), max(v19, v21, v25)], [y, y], color=BASELINE, lw=3, zorder=2, solid_capstyle="round")
+        ax.scatter([v19], [y], s=(16 * PX) ** 2 * 4, color=CONTEXT, zorder=3, edgecolor=SURFACE, linewidth=RING * PX * 2)
+        ax.scatter([v21], [y], s=(22 * PX) ** 2 * 4, facecolor="none", edgecolor=TEXT_2, linewidth=2.2, zorder=6)
+        ax.scatter([v25], [y], s=(16 * PX) ** 2 * 4, color=IN_PERSON, zorder=5, edgecolor=SURFACE, linewidth=RING * PX * 2)
+        ax.text(1.02, y, f"{r.loc[fed, 'back_by_2025']:.0f}%", transform=ax.get_yaxis_transform(), va="center",
+                fontsize=(TICK - 4) * PX, color=TEXT)
+    ax.text(1.02, len(top) - 0.3, "Came back", transform=ax.get_yaxis_transform(), va="bottom",
+            fontsize=(TICK - 8) * PX, color=TEXT_2)
+    ax.set_yticks(list(ys), [names.get(c, c) for c in top.index], fontsize=(TICK - 4) * PX)
+    ax.set_ylim(-0.6, len(top) - 0.4)
+    ax.grid(axis="y", visible=False)
+    ax.set_xlim(0, 20000)
+    ax.set_xticks([0, 5000, 10000, 15000, 20000])
+    ax.xaxis.set_major_formatter(lambda v, _: compact(v))
+    for i, (lab, kw) in enumerate((("2019", dict(color=CONTEXT)), ("2021", dict(facecolor=SURFACE, edgecolor=TEXT_2, linewidth=2.2)),
+                                   ("2025", dict(color=IN_PERSON)))):
+        x0 = 0.56 + i * 0.13
+        ax.scatter([x0], [1.06], s=(14 * PX) ** 2 * 4, transform=ax.transAxes, clip_on=False, **kw)
+        ax.text(x0 + 0.017, 1.06, lab, transform=ax.transAxes, va="center", fontsize=LABEL * PX * 0.85, color=TEXT)
+    axis_labels(ax, "Active players", "Federation")
+    return save(fig, "23_before_after_countries")
+
 if __name__ == "__main__":
     for f in (lichess_games, fide_active, fide_new_players, fide_formats, fide_ages, fide_countries,
               lichess_variants, lichess_time_controls, chesscom_games, fide_age_groups, fide_first_year,
               google_trends, twitch_chess, youtube_search, twitch_weekday,
               flash_vs_growth, boom_daily, reopening, fide_active_world,
-              fide_age_histogram, event_lift, event_timeline):
+              fide_age_histogram, event_lift, event_timeline, before_after_countries):
         print(f())

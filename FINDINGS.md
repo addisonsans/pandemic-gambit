@@ -390,6 +390,11 @@ January 2023 happened with no lockdown and no TV show.
 - **Highest:** Netherlands 89%, Slovakia 89%, Czechia 87%, Austria 86%.
 - **Big federations:** USA 71%, Germany 75%, France 78%, Spain 84%.
 - It isn't explained by young player pools. Each country's expected rate from its age mix only ranges 64–75%, while the actual rates run 38–89%.
+- **Coming back and growing are different things.** Active players in 2019 → 2021 → 2025 (chart 23):
+  - India: 11.9k → 5.4k → 18.0k. Only 51% of its old players came back, yet it is 52% bigger: newcomers more than replaced the ones who left.
+  - Netherlands: 3.0k → 3.0k → 4.5k with 89% back, so mostly the same players plus new ones.
+  - Spain hardly dipped (15.6k → 15.8k → 18.4k). Iran and Turkey are still below 2019. Russia (11.1k → 7.0k) is the sanctions story.
+  - Figure: `visuals/out/23_before_after_countries.png`
 - Figure: `findings/figures/F07_return_by_country.png` · Data: `data/processed/fide_return_by_fed.csv`, `fide_return_checks.csv` · Script: `src/return_checks.py`
 
 ### F08 Longer shutdowns, fewer players back · `USE WITH CARE`
