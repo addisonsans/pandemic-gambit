@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>The Pandemic Gambit: Storyboard v1</title>
+<title>The Pandemic Gambit: Storyboard v2</title>
 <style>
   @font-face { font-family: Inter; src: url("fonts/Inter-Regular.ttf"); font-weight: 400; }
   @font-face { font-family: Inter; src: url("fonts/Inter-SemiBold.ttf"); font-weight: 600; }
@@ -38,6 +38,7 @@
   .beat { display:grid; grid-template-columns:150px 1fr; gap:28px; padding:32px 0; border-top:1px solid var(--line); scroll-margin-top:20px; }
   .when { font-size:28px; font-weight:600; font-variant-numeric:tabular-nums; }
   .when small { display:block; color:var(--text2); font-size:14px; font-weight:400; margin-top:4px; }
+  .beat > div { min-width:0; }
   .beat h2 { font-size:24px; font-weight:600; margin:0 0 8px; display:flex; align-items:center; gap:12px; }
   .tag { font-size:12px; font-weight:600; padding:3px 9px; border-radius:99px; border:1px solid var(--c); color:var(--text); }
   .beat p { margin:0 0 16px; color:#d6d6d6; font-size:16px; max-width:820px; }
@@ -49,6 +50,12 @@
              justify-content:center; text-align:center; color:var(--text2); font-size:13px; padding:14px; }
   .ev { display:flex; flex-wrap:wrap; gap:8px; margin-top:14px; }
   .pill { font-size:13px; padding:4px 10px; border-radius:6px; background:var(--card); border-left:4px solid var(--s); }
+  .people { display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:10px; margin:6px 0 18px; }
+  .person { background:var(--card); border-radius:8px; padding:12px 14px; border-left:4px solid var(--s); }
+  .person b { display:block; font-size:15px; }
+  .person span { display:block; color:#d6d6d6; font-size:13px; margin-top:4px; }
+  .person i { display:block; color:var(--text2); font-size:12px; font-style:normal; margin-top:6px; }
+  .lab { font-size:12px; font-weight:600; color:var(--text2); text-transform:uppercase; letter-spacing:.06em; margin:4px 0 8px; }
   .note { margin-top:48px; padding:22px 26px; background:var(--card); border-radius:8px; border-left:4px solid var(--gap); }
   .note h3 { margin:0 0 10px; font-size:18px; }
   .note li { color:#d6d6d6; margin-bottom:6px; }
@@ -56,8 +63,8 @@
 </head>
 <body>
 <main>
-  <h1>The Pandemic Gambit: Storyboard v1</h1>
-  <p class="sub">10 minutes, 7 beats. Every beat is tied to evidence; the dots show whether that evidence is confirmed.</p>
+  <h1>The Pandemic Gambit: Storyboard v2</h1>
+  <p class="sub">10 minutes, 8 beats. Thesis: chess had a flash-in-the-pan moment, and it still keeps growing. Each beat has the people who carry it and the data behind it. The dots show whether the evidence is confirmed.</p>
 
   <div class="timeline" id="tl"></div>
   <div class="ticks"><span>0:00</span><span>2:00</span><span>4:00</span><span>6:00</span><span>8:00</span><span>10:00</span></div>
@@ -83,7 +90,7 @@
     <h3>Not cleared for use yet</h3>
     <ul>
       <li><b>BBC: women went from 10% to 16.5% of FIDE players.</b> The FIDE rating lists show 8.8% of active players, flat since 2019. Waiting on Grok for the BBC's exact wording.</li>
-      <li><b>North American Open attendance</b> (664 → 985) and the <b>Seattle Chess Club</b> article: we couldn't open the pages.</li>
+      <li><b>North American Open</b> (664 → 891 → 985): Grok has a screenshot (A041); still check the record year.</li><li><b>Gukesh</b>: the facts are well known but need a source in the register before going on screen.</li>
       <li><b>Sportico: 10M → 17M games a day "per FIDE"</b>: the attribution looks off.</li>
       <li><b>Chess.com member counts</b> are accounts the company reports, not active players. Say so on screen.</li>
     </ul>
@@ -92,34 +99,62 @@
 <script>
 const S = "../media/screenshots/", C = "out/";
 const beats = [
-  { t:"0:00", d:40, title:"Cold open: the board stops", lead:"gray", on:.2, status:"part",
-    text:"March 2020. The Candidates tournament is halted after seven rounds as Russia closes its airspace. The US Championship is postponed. In-person chess stops mid-game.",
-    shots:[[S+"M0038_fide-fide-stops-the-candidates-tournament.png","FIDE stops the Candidates"],[S+"M0037_uschess-2020-candidates-paused-after-seven-rounds.png","US Chess"],[S+"M0036_uschess-u-s-championship-and-u-s.png","US Championship postponed"],[null,"Footage of the halt and empty halls (Grok, part 2.5)"]],
-    ev:[["A036–A038 headlines","ok"],["Footage","gap"]] },
-  { t:"0:40", d:60, title:"Exposition: chess was already growing", lead:"gray", on:.5, status:"ok",
-    text:"An old game with one shared rulebook. All it needed was a board and an opponent, and the internet supplied the opponent. Both halves were growing before COVID: Lichess went from 6.5M to 36M games a month (2016–19), and active FIDE players from 114k to 174k.",
-    shots:[[C+"01_lichess_games.png","01 Lichess games"],[C+"02_fide_active.png","02 FIDE active"]],
+  { t:"0:00", d:40, title:"Cold open: the board stops", lead:"otb", on:.1, status:"ok",
+    text:"26 March 2020, Yekaterinburg. Eight players are seven rounds into the Candidates, the tournament that picks the world title challenger. Russia is about to close its airspace, and FIDE stops play overnight. A week earlier US Chess postponed its national championships. Open tournaments and club nights, which most working chess players live on, stop with them.",
+    people:[["The eight Candidates","Frozen mid-tournament, at 2:42am GMT, with no date to resume.","A037, A038","ok"],
+            ["The working pros","The players' association says elite players kept earning online, while players who lived on opens and leagues lost their income.","A042","ok"]],
+    shots:[[S+"M0038_fide-fide-stops-the-candidates-tournament.png","FIDE stops the Candidates"],[S+"M0037_uschess-2020-candidates-paused-after-seven-rounds.png","US Chess"],[S+"M0042_chesstechnews-what-can-chess-professionals-do-now.png","Pros lose income"],[null,"Footage of the halt / empty halls (Grok)"]],
+    ev:[["A036–A038","ok"],["A042","ok"],["Footage","gap"]] },
+  { t:"0:40", d:50, title:"Before: already growing, nearly empty rooms", lead:"gray", on:.5, status:"ok",
+    text:"Chess was growing before COVID, both online and over the board. Lichess went from 6.5M to 36M games a month between 2016 and 2019, and active FIDE players from 114k to 174k. Streaming it was still a niche: in March 2020 the strongest streamer in the game averaged about 2,000 live viewers.",
+    people:[["Hikaru Nakamura","A top-ten grandmaster streaming to an average of about 2,000 people in March 2020.","A014","ok"]],
+    shots:[[C+"01_lichess_games.png","Lichess games"],[C+"19_fide_active_world.png","FIDE active players"],[S+"M0014_wired-the-grandmaster-who-got-twitch-hooked.png","WIRED on Hikaru"]],
     ev:[["Lichess counts","ok"],["FIDE lists","ok"]] },
-  { t:"1:40", d:110, title:"The split", lead:"online", on:.75, status:"ok",
-    text:"Online play explodes while in-person play stalls. Lichess grows 66% in two months, then 36% more after The Queen's Gambit, doubling from 40M games in Nov 2019 to 78M in Nov 2020. Chess.com triples. Meanwhile new FIDE-rated players fall from 31k to 9.7k.",
-    shots:[[C+"09_chesscom_games.png","09 Chess.com"],[C+"03_fide_new_players.png","03 FIDE new players"],[S+"M0002_foxnews-online-chess-classes-see-record-interest.png","Queen's Gambit sign-ups"],[S+"M0016_thenewyorktime-chess-yes-chess-is-now-a.png","Twitch boom"]],
-    ev:[["C001, C011","ok"],["Bloomberg figure matches our data","ok"],["Chess.com sign-ups (company figures)","part"]] },
-  { t:"3:30", d:120, title:"The return", lead:"otb", on:.15, status:"part",
-    text:"In-person chess doesn't just recover; it passes its old peak. Active players go from 149k (2021) to 212k (2025), 22% above 2019, and 48.6k new rated players arrive in 2024. Locally, the Arlington Chess Club is up 40% to about 225 members, with an 'influx' since it reopened.",
-    shots:[[C+"02_fide_active.png","02 FIDE active"],[C+"03_fide_new_players.png","03 new players"],[S+"M0040_arlnow-after-70-years-arlington-chess-club.png","Arlington club +40%"],[null,"Packed tournament hall, 2022–25 (Grok)"]],
-    ev:[["FIDE lists","ok"],["Arlington (A040)","ok"],["North American Open (A041)","gap"],["Other clubs (Grok 2.2)","gap"]] },
-  { t:"5:30", d:120, title:"Who came back is different", lead:"otb", on:.1, status:"ok",
-    text:"Younger: the median age of active players falls from 33 to 27; ages 18–29 are up 46% and 12–17 up 44%. Where: the US is up 74% and India 52%; Russia is down 37% because of sanctions. Faster formats: rapid and blitz grew most, but they were already growing faster before 2020.",
-    shots:[[C+"05_fide_ages.png","05 Ages"],[C+"06_fide_countries.png","06 Countries"],[C+"04_fide_formats.png","04 Formats"]],
-    ev:[["FIDE lists","ok"],["Per-capita countries","gap"]] },
-  { t:"7:30", d:90, title:"Online after the boom", lead:"online", on:.9, status:"ok",
-    text:"Lichess levels off at about 90M games a month. Chess.com keeps going: a second boom in January 2023 (10M active members in one day, servers failing), then up 35% from late 2023 to late 2025. It reaches 200M members, and 85% of new sign-ups come from outside the US. Chess960 is the only variant still growing.",
-    shots:[[C+"09_chesscom_games.png","09 Chess.com"],[C+"07_lichess_variants.png","07 Variants"],[S+"M0022_chesscom-chess-is-booming-and-our-servers.png","Servers struggling (A022)"],[S+"M0046_techcrunch-chess-com-reaches-200-million-members.png","200M members (A046)"]],
-    ev:[["C011–C014","ok"],["A022 confirmed","ok"],["A046 confirmed","ok"]] },
-  { t:"9:00", d:60, title:"The link (thesis)", lead:"gray", on:.5, status:"gap",
-    text:"Online play brought people in, and many of them ended up playing in person. So far the evidence is indirect: in-person chess is bigger and younger than before, and clubs say new members arrived once they reopened. To prove it we need people who say this happened to them, and federation membership numbers.",
-    shots:[[C+"01_lichess_games.png","Online"],[C+"02_fide_active.png","In person"],[null,"First-hand accounts: started online, joined a club (Grok 2.1)"],[null,"US Chess membership by year (Grok 2.3)"]],
-    ev:[["Reddit/X accounts","gap"],["Federation membership","gap"]] },
+  { t:"1:30", d:120, title:"The flash", lead:"online", on:.85, status:"ok",
+    text:"Locked-in gamers find chess through other streamers. Hikaru teaches xQc and other big Twitch names on stream. Chess.com sees an opening and runs PogChamps, an amateur tournament for streamers. The old guard push back. Then in October The Queen's Gambit arrives: chess sets sell out, and sign-ups break records nearly every day of November. Twitch peaks in February 2021 during PogChamps 3, at 370k viewers.",
+    people:[["Hikaru Nakamura + xQc","Hikaru coaches xQc on stream, and his own following grows from 2,000 average viewers to 366k followers by June.","A014, A015","ok"],
+            ["PogChamps streamers","16 streamers play for $50k (June 2020). VoyBoy and MoistCr1tikal win. The chess category passes 150k concurrent viewers for the first time.","A020, A021","ok"],
+            ["Alexandra Botez","Goes from 61k to 450k Twitch followers during 2020, and earns six figures streaming chess by early 2021.","A017, A043","ok"],
+            ["Levy Rozman (GothamChess)","COVID ends his in-person teaching, so he moves to Twitch and YouTube. His videos get recommended to people who have just watched the show.","A019","ok"],
+            ["Ben Finegold: the backlash","An old-guard grandmaster who criticises the Twitch newcomers loudly, and is banned from Twitch in June 2020.","A034, A035","ok"],
+            ["People who took up the game","62M households watch the show. One toy maker's chess sales rise more than tenfold. The NYT profiles women who started playing because of it.","A007, A010, A011","ok"]],
+    shots:[[C+"17_boom_daily.png","The boom, day by day"],[C+"22_event_timeline.png","Events timeline"],[S+"M0016_thenewyorktime-chess-yes-chess-is-now-a.png","NYT: streaming obsession"],[S+"M0017_newyorkpost-alexandra-botez-is-taking-the-chess.png","Botez"],[S+"M0035_thegamer-chess-gm-benjamin-finegold-has-been.png","Finegold banned"],[S+"M0007_npr-can-t-find-a-chess-set.png","Sold-out sets"]],
+    ev:[["Twitch daily (TwitchTracker)","ok"],["Google daily","ok"],["Chess.com sign-ups (company figures)","part"]] },
+  { t:"3:30", d:50, title:"The flash fades", lead:"online", on:.8, status:"part",
+    text:"The watching dies down. Twitch chess falls back almost to where it was in 2019, and now only big title fights move it. This is the flash-in-the-pan part, and we say it plainly. Then we turn: the people who were playing never left.",
+    people:[["Streamers who moved on","Who stopped streaming chess, or moved to YouTube (for example, Ludwig's chessboxing event ran on YouTube)?","need source","gap"]],
+    shots:[[C+"16_flash_vs_growth.png","Thesis: four panels"],[C+"13_twitch_chess.png","Twitch monthly"]],
+    ev:[["Twitch monthly","ok"],["Streamer platform moves","gap"]] },
+  { t:"4:20", d:100, title:"The board comes back", lead:"otb", on:.1, status:"part",
+    text:"Clubs reopen to new faces. The number of active FIDE players drops to 101k in 2021, then rises to 210k, the most ever. New rated players arrive in record waves. Clubs report the same thing locally: the people who joined on screen show up in person.",
+    people:[["Seattle Chess Club","Loses its home in the shutdown, restarts in borrowed space in June 2021, and gets newcomers brought in by The Queen's Gambit.","A039","ok"],
+            ["Arlington Chess Club (70 years old)","Membership is up more than 40%, to about 225, and monthly tournaments are up at least 20%.","A040","ok"],
+            ["North American Open, Las Vegas","664 players in 2014, 891 in 2021, then a record 985.","A041","part"],
+            ["Marshall Chess Club, NYC","A record set after reopening (NYT 2022). Exact figure to be checked.","A013","part"],
+            ["A real newcomer","Someone who learned during lockdown and now plays rated games in person: on camera or quoted.","Grok 2.1","gap"]],
+    shots:[[C+"19_fide_active_world.png","Active FIDE players"],[C+"18_reopening.png","Reopening"],[C+"11_fide_first_year.png","First-year players"],[S+"M0039_theseattletime-boosted-by-interest-from-the-queen.png","Seattle"],[S+"M0040_arlnow-after-70-years-arlington-chess-club.png","Arlington"],[S+"M0041_lasvegasreview-netflix-alleged-cheating-and-a-big.png","North American Open"]],
+    ev:[["FIDE lists","ok"],["A039, A040","ok"],["A041 numbers","part"],["First-hand accounts","gap"]] },
+  { t:"6:00", d:80, title:"Who came back is different", lead:"otb", on:.1, status:"part",
+    text:"Players are younger now. The median age of active players drops from 33 to 27, and 18–29s are up 46%. More of them are in India and the US, and fewer in Russia, because of sanctions. The face of the new game: Gukesh, from India, becomes the youngest undisputed world champion in December 2024.",
+    people:[["Gukesh Dommaraju","Wins the 2024 Candidates in Toronto, then the world title at 18, a symbol of where the young players came from.","need source","gap"],
+            ["Nemo Zhou","A woman grandmaster who started streaming in 2020 and now has more than 2M followers.","A049","ok"],
+            ["Young players (BBC)","Kids learning in schools, framed as the boom's next generation.","A050","part"]],
+    shots:[[C+"20_fide_age_histogram.png","Age histogram"],[C+"06_fide_countries.png","Countries"],[S+"M0049_bbcnews-the-women-bringing-chess-into-the.png","Nemo Zhou (BBC)"],[S+"M0050_bbcnews-how-chess-boom-is-building-young.png","Young minds (BBC)"]],
+    ev:[["FIDE lists","ok"],["Gukesh source","gap"],["BBC women's-share claim","gap"]] },
+  { t:"7:20", d:80, title:"Online keeps growing", lead:"online", on:.85, status:"ok",
+    text:"Online play never fell back to where it was. In January 2023 a second wave crashes Chess.com's servers, after the Carlsen–Niemann scandal, TikTok and a cat bot. Chess.com buys Carlsen's company, passes 200M members and records 20M games a day. Games per day are about 6x 2019.",
+    people:[["Magnus Carlsen vs Hans Niemann","Carlsen resigns after one move and accuses Niemann, which follows a lawsuit, a settlement and a FIDE probe. Chess as a soap opera.","A027–A033","ok"],
+            ["Mittens the cat bot","A bot on Chess.com that went viral; it helped crash the servers in Jan 2023.","A024","ok"],
+            ["Chess.com staff","'Honestly, this sucks': the site buys about $2M in servers to keep up.","A023, A026","ok"],
+            ["Carlsen, esports star","Wins the first Chess Esports World Cup (2025) in Riyadh, $250k.","A047","ok"]],
+    shots:[[C+"09_chesscom_games.png","Chess.com games/day"],[C+"21_event_lift.png","What moves Twitch now"],[S+"M0027_thewashingtonp-magnus-carlsen-resigns-from-match-after.png","Carlsen resigns"],[S+"M0024_wired-celebrities-tiktok-and-a-cat-bot.png","Cat bot"],[S+"M0046_techcrunch-chess-com-reaches-200-million-members.png","200M members"]],
+    ev:[["Chess.com counters","ok"],["A022–A033","ok"],["A046","ok"]] },
+  { t:"8:40", d:80, title:"The link (thesis)", lead:"gray", on:.5, status:"gap",
+    text:"The flash faded, but the game kept growing. More people play now, online and in person, and the people at the board are younger than before. To show that online brought people to the board we need someone it happened to, plus membership numbers.",
+    people:[["A real newcomer (again)","Close the loop: the same person from beat 4, now at a weekend open.","Grok 2.1","gap"],
+            ["A club organiser or tournament director","Someone who saw the post-2021 newcomers at their own door.","Grok 2.2","gap"]],
+    shots:[[C+"16_flash_vs_growth.png","Thesis: four panels"],[null,"US Chess membership by year (Grok 2.3)"]],
+    ev:[["First-hand accounts","gap"],["Federation membership","gap"]] },
 ];
 const lead = { online:"var(--online)", otb:"var(--otb)", gray:"var(--gray)" };
 const st = { ok:"var(--ok)", part:"var(--part)", gap:"var(--gap)" };
@@ -136,14 +171,15 @@ beats.forEach((b,i) => {
   const shots = b.shots.map(([src,cap]) => src
     ? `<figure><a href="${src}" target="_blank"><img src="${src}" alt="${cap}" loading="lazy"></a><figcaption>${cap}</figcaption></figure>`
     : `<figure><div class="missing">${cap}</div><figcaption>missing</figcaption></figure>`).join("");
+  const ppl = `<div class="lab">People on screen</div><div class="people">` + b.people.map(([n,w,src,st2]) => `<div class="person" style="--s:${st[st2]}"><b>${n}</b><span>${w}</span><i>${src}</i></div>`).join("") + `</div>`;
   const ev = b.ev.map(([e,s]) => `<span class="pill" style="--s:${st[s]}">${e}</span>`).join("");
   const m = Math.floor(b.d/60), s = String(b.d%60).padStart(2,"0");
   document.getElementById("beats").insertAdjacentHTML("beforeend",
     `<section class="beat" id="b${i}"><div class="when">${b.t}<small>${m}:${s} long</small></div><div>
       <h2>${i}. ${b.title} <span class="tag" style="--c:${st[b.status]}">${stLabel[b.status]}</span></h2>
-      <p>${b.text}</p><div class="shots">${shots}</div><div class="ev">${ev}</div></div></section>`);
+      <p>${b.text}</p>${ppl}<div class="lab">On screen: charts &amp; headlines</div><div class="shots">${shots}</div><div class="ev">${ev}</div></div></section>`);
 });
-document.getElementById("bal").textContent = `Overall: ${Math.round(100*onSec/total)}% online / ${Math.round(100-100*onSec/total)}% in-person`;
+document.getElementById("bal").textContent = (()=>{const o=Math.round(100*onSec/total);return `Overall: ${o}% online / ${100-o}% in-person`})();
 </script>
 </body>
 </html>
