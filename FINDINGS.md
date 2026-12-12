@@ -146,6 +146,12 @@ January 2023 happened with no lockdown and no TV show.
 - All-time peak: 370,111 concurrent viewers on 2021-02-15 (Streams Charts: 21:30). Peak live channels: 337 on 2021-01-29.
   - **The peak was PogChamps 3,** Chess.com's amateur tournament for streamers and celebrities (xQc, MrBeast, Pokimane,
     Ludwig and others). It started on Feb 14, 2021 and ran through Feb 23.
+  - **Which match:** there is no xQc vs MrBeast game in any source we found (C022). The peak match was **xQc vs Rubius** in the
+    group stage on Mon 2021-02-15: Chess Watch says "The peak of the competition was reached during the game between xQc and
+    Rubius in the group stage: 375.1K viewers simultaneously watched the match" (A070, C021). Chess.com's schedule has it at
+    12:20-1:35 Pacific Time (A071, C023), which is about 20:20-21:35 UTC if p.m., consistent with the 21:30 reading above (a.m./p.m. and Streams Charts' time zone are inferred, not stated).
+  - 375,110 (Esports Charts / Chess Watch, all channels) and 370,111 (Twitch Chess category) are different measures of the same peak. Don't mix them.
+  - xQc's best-known chess game is a different one: his 6-move loss to MoistCr1tikal on 2020-06-10 (PogChamps 1, C024).
   - Before that, the single-stream record belonged to BlockChamps (Jan 2021, 150k+ peak).
   - Sources: chess.com news; gameworldobserver.com, 2021-03-16. Not yet in the source registry.
   - So the biggest moment for watching chess was an online celebrity event, not elite chess.
@@ -262,6 +268,51 @@ January 2023 happened with no lockdown and no TV show.
   Data: `data/processed/twitch_event_lift.csv`
 
 ---
+
+### F20 Who led YouTube chess: thechesswebsite and ChessNetwork, then agadmator, then GothamChess · `USE WITH CARE`
+- **There is no official YouTube chess leaderboard.** This is a reconstruction: subscribers of a hand-picked set of about 20 large
+  chess channels, read from Wayback Machine copies of each channel page (nearest snapshot to each date, within 60 days unless
+  noted) and from live YouTube pages on 2026-12-11. Subscribers are not views and not viewing time.
+- **The lead changed hands three times in the period we can see:**
+
+  | Moment | #1 | #2 | #3 |
+  |---|---|---|---|
+  | Sep 2017 (read off a video frame, C019) | thechesswebsite 228,890 | ChessNetwork 175,226 | Chess.com 126,890 |
+  | 13 Dec 2018 (near three-way tie, C025) | ChessNetwork 327,857 | agadmator 327,587 | thechesswebsite 308,266 |
+  | 29 Dec 2018 (C025) | agadmator 342,620 | ChessNetwork about 329.6K (21 Dec) | thechesswebsite not sampled |
+  | Dec 2019 | agadmator 520K | Chess Talk 440K | ChessNetwork 386K |
+  | Jun 2020 (lockdown) | agadmator 674K | Chess Talk 640K (21 Jul) | thechesswebsite 435K |
+  | Dec 2020 (after The Queen's Gambit, 23 Oct) | agadmator 895K | Chess Talk 719K | Samay Raina 549K* (ChessBase India 533K; GMHikaru 477K; GothamChess 273K) |
+  | 7 Feb 2021 | agadmator, first chess channel to 1M (C016) | GMHikaru 806K (15 Feb) | GothamChess 592K |
+  | Jun 2021 | agadmator 1.13M | GothamChess 1.03M | GMHikaru 1.02M |
+  | Sep 2021 | GothamChess 1.17M, #1 on 18 Sep (C015) | agadmator 1.16M | GMHikaru 1.11M |
+  | Dec 2022 | GothamChess 1.86M | GMHikaru 1.46M | Chess Talk 1.33M |
+  | Nov 2023 | GothamChess 4.35M | GMHikaru 2.16M | Rey Enigma 1.62M |
+  | May 2024 (Chess.com News table, C018) | GothamChess 4.93M | GMHikaru 2.35M | Rey Enigma 1.81M |
+  | 11 Dec 2026 (live) | GothamChess 9.4M | GMHikaru 3.43M | ChessBase India 3.16M (Chess.com 3.09M) |
+
+  \* Samay Raina is mostly a comedian: 12.5M now, but he is not a chess channel, so he is left out of the figure and the ranks above (except where noted).
+- **The pandemic boom did not reward the old leaders.** Growth multiples from mid-Dec 2020 (the Queen's Gambit weeks) to mid-Jun 2021:
+  GothamChess 273K → 1.03M (3.8x), GMHikaru 477K → 1.02M (2.1x), BotezLive 196K → 345K (1.8x), Chess.com 466K → 698K (1.5x),
+  agadmator 895K → 1.13M (1.3x), ChessNetwork 434K → 454K (1.05x). The winners were the streamer-style and personality channels.
+  GothamChess's first YouTube video was in April 2020 (Wikipedia, A079), so it went from a new channel to #1 in about 17 months.
+- **After 2021 the old leaders flattened.** agadmator: 1.13M (Jun 2021) → 1.35M (2026), about +19%. GothamChess: 1.03M → 9.4M.
+  GothamChess also jumped in Dec 2022–Feb 2023 (1.86M → 2.94M), the same window as Chess.com's January 2023 boom (F02).
+  The timing matches; we have no evidence of cause.
+- **Cross-checks:** Chess.com's May 2024 top-12 table matches our parse for six channels (GothamChess 4.93M, GMHikaru 2.35M,
+  Rey Enigma 1.81M, Chess.com 1.77M, Chess Talk 1.66M, ChessBase India 1.62M vs our 1.61M). Sam Copeland's 2021-09-18 "1,170,000"
+  for GothamChess vs our 1.16M for the same week.
+- **Link to F14:** Twitch chess fell about 90% after Feb 2021 while the same channels' YouTube subscriber counts kept rising
+  (GothamChess, GMHikaru). This supports "watching moved to YouTube", but subscribers are not viewing, so keep it as support, not proof.
+- **Caveats:**
+  - The channel set is hand-picked. Magnus Carlsen, Alencuatro and many non-English channels were not sampled over time.
+  - Wayback copies are sparse before 2018 and in 2026 (new page layout we can't parse). Counts before Nov 2018 for agadmator
+    are missing between mid-2016 and Nov 2018. The Dec 2018 crossover is bracketed (13–29 Dec), not pinned to a day.
+  - Pre-2018 ranks come from one video (Sam Copeland's bar-chart race, A067), hand-read from frames and seen only up to Sep 2017.
+  - Chess Talk's Jun 2020 point is a 21 Jul snapshot.
+  - Subscriber counts above 1,000 are rounded by YouTube; the exact figures are only shown on pages from before 2019.
+  - The Wayback values rely on our parsing; the cross-checks above are the main validation.
+- Figure: `findings/figures/F20_youtube_chess_leaders.png` · Data: `data/raw/youtube_chess/` · Script: `findings/figures.py` (`youtube_leaders`), scraping code in `src/youtube_wayback_subs/`
 
 ## In person (FIDE)
 
@@ -453,13 +504,14 @@ correlation. The only direct accounts are press anecdotes and the federation's o
 6. How has chess teaching changed? (From Addison's script outline. No data yet.)
 7. Check the North American Open attendance figures (article A041) and the Seattle club article (A039). Grok's directive covers these.
 8. ~~Google Trends~~: done (F13). Still to do: identify what drove the Nov 2026 peak.
+   - Lead only, not a finding: the FIDE World Championship ran 24 Nov-10 Dec 2026, and Chess Watch's most-watched list (A073) puts it first at a 1,111,722 peak. Check it against the Nov 2026 search peak (F13, F15).
 9. **Chess.com's own numbers over time:** members, daily active users, games per day and records, from their blog,
    press releases and press coverage. One row per figure in `sources/news_articles.csv`, with the verbatim quote.
 10. Twitch: mostly done. Monthly and daily data since Nov 2016 are in the repo (F14, F17). Still needed:
     - the events behind the spikes on 16 Jan 2021, 19–20 Apr 2021 and 3 Dec 2021
     - which streams make up Tuesday's audience (Titled Tuesday vs other shows)
     - whether big chess streamers moved to YouTube or Kick, and when
-    - YouTube chess channel views and subscribers over time (GothamChess, Hikaru, chess.com), from Social Blade or similar
+    - ~~YouTube chess channel subscribers over time~~: done (F20, from Wayback). Still needed: channel *views* over time (Social Blade blocked scripted access), and Magnus Carlsen and non-English channels
 11. **App store rankings** for Chess.com and Lichess (the January 2023 #1 free app claim).
 12. **Female interest outside rated play:**
     - US Chess membership by gender over time
