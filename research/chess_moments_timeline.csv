@@ -1,0 +1,17 @@
+date,moment,why_it_matters,finding_ids,article_ids,media_ids,visual_note
+2016-01-01,Lichess pre-COVID climb (through 2019),Shows online growth predates pandemic,F01,A005,,Chart 01 / F01
+2019-01-01,In-person rated play on pre-COVID trend,Baseline for F04 return-to-trend claim,F04,,,Chart 02
+2020-03-26,FIDE stops Candidates; US champs postponed,OTB world stops,,A036;A037;A038,M0036;M0037;M0038,Headline stack
+2020-03-17,Chess.com CEO: record registrations in lockdown,First online spike = pandemic,F01,A001,M0001,CEO blog screenshot
+2020-06-14,PogChamps 1 launches; Hikaru/Twitch features,Spectator boom / celebrity bridge begins,F14,A014;A015;A020,M0014;M0015;M0020,Twitch headlines
+2020-10-23,The Queen's Gambit premieres on Netflix,Cultural ignition for interest,F13,A051;A053,M0051;M0063,Netflix headline
+2020-11-23,Netflix: 62M households; Google chess queries doubled,Hard interest numbers for QG beat,F13,A051;A052;A053,M0051;M0052,Headline stack
+2020-12-01,BotezLive ~73k→500k (Dexerto) / 61k→581k (SPIN) across 2020,Streamer growth; not FIDE female share,F14,A057;A058,M0056;M0066,Botez headline; M0066 VISUAL NEEDED
+2021-02-15,"PogChamps 3 / Twitch Chess peak (370,111 peak viewers; Feb hours 21.97M)",VIEWING PEAK — flash climax; celebrities not elite classical,F14,A054;A055;A065;A066,M0071;M0072;M0074;M0076;M0053,Daily chart Jan–Mar 2021 + overview peak callout
+2022-10-01,Twitch Oct 2022 comparison month (4.80M hours; −78% vs Feb 2021 peak month),"Through-line: flash on Twitch, lasting elsewhere",F13;F14;F02,A066,M0073;M0075,Daily Oct 2022 chart vs 2021 window
+2022-09-20,Carlsen resigns vs Niemann; cheating news cycle,Keeps chess mainstream into 2023,,A027;A028;A029,M0027;M0028;M0029,Scandal headlines
+2023-01-20,Chess.com Jan 2023 boom / server struggle,"Second boom: no lockdown, no TV show",F02,A022;A023;A024,M0022;M0023;M0024,Server headlines
+2023-02-02,Chess.com #1 free iOS app in 28 countries; >11.4M active users,App-store proof of durable mobile play,F02,A060;A061,M0057,App Store screenshot
+2023-10-17,GothamChess 4.29M subs / 1B+ views; 300M views claimed Jan 2023,YouTube teaching scale outlasts Twitch peak,F14,A059;A060,M0064,VISUAL NEEDED M0064
+2024-01-01,FIDE rating rewrite (floor 1400),Method caveat only,F12,,,VISUAL NEEDED rule graphic
+2025-04-24,Chess.com 200M members,Long-run play growth,F02,A046,M0046,TechCrunch headline
