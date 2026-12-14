@@ -1,0 +1,181 @@
+list,activity_year,age_band,active
+standard,2014,50+,32232
+standard,2014,30-49,32004
+standard,2014,under 18,26611
+standard,2014,18-29,20821
+standard,2014,unknown,2510
+standard,2015,50+,37765
+standard,2015,30-49,35468
+standard,2015,under 18,35358
+standard,2015,18-29,23197
+standard,2015,unknown,2901
+standard,2016,50+,43114
+standard,2016,under 18,43073
+standard,2016,30-49,38434
+standard,2016,18-29,25387
+standard,2016,unknown,2740
+standard,2017,50+,46614
+standard,2017,under 18,45700
+standard,2017,30-49,40371
+standard,2017,18-29,26745
+standard,2017,unknown,2525
+standard,2018,50+,49000
+standard,2018,under 18,48249
+standard,2018,30-49,40295
+standard,2018,18-29,27753
+standard,2018,unknown,2311
+standard,2019,under 18,51290
+standard,2019,50+,51146
+standard,2019,30-49,40571
+standard,2019,18-29,28440
+standard,2019,unknown,2095
+standard,2020,50+,57094
+standard,2020,under 18,51573
+standard,2020,30-49,43808
+standard,2020,18-29,33715
+standard,2020,unknown,2198
+standard,2021,50+,47198
+standard,2021,under 18,39354
+standard,2021,30-49,34267
+standard,2021,18-29,27293
+standard,2021,unknown,1265
+standard,2022,50+,45317
+standard,2022,under 18,41404
+standard,2022,30-49,34043
+standard,2022,18-29,29734
+standard,2022,unknown,1220
+standard,2023,50+,50819
+standard,2023,under 18,50486
+standard,2023,30-49,37524
+standard,2023,18-29,34328
+standard,2023,unknown,1293
+standard,2024,under 18,62690
+standard,2024,50+,53379
+standard,2024,30-49,39543
+standard,2024,18-29,37914
+standard,2024,unknown,1118
+standard,2025,under 18,71204
+standard,2025,50+,56356
+standard,2025,30-49,41675
+standard,2025,18-29,41540
+standard,2025,unknown,1150
+rapid,2014,under 18,9059
+rapid,2014,50+,7782
+rapid,2014,30-49,7573
+rapid,2014,18-29,5927
+rapid,2014,unknown,810
+rapid,2015,under 18,14310
+rapid,2015,50+,10409
+rapid,2015,30-49,10137
+rapid,2015,18-29,7457
+rapid,2015,unknown,980
+rapid,2016,under 18,20609
+rapid,2016,50+,13880
+rapid,2016,30-49,13664
+rapid,2016,18-29,9377
+rapid,2016,unknown,1239
+rapid,2017,under 18,25903
+rapid,2017,30-49,17281
+rapid,2017,50+,17023
+rapid,2017,18-29,11243
+rapid,2017,unknown,1252
+rapid,2018,under 18,31501
+rapid,2018,50+,19986
+rapid,2018,30-49,19355
+rapid,2018,18-29,13025
+rapid,2018,unknown,1210
+rapid,2019,under 18,37867
+rapid,2019,50+,23236
+rapid,2019,30-49,21949
+rapid,2019,18-29,15404
+rapid,2019,unknown,1228
+rapid,2020,under 18,40066
+rapid,2020,50+,26941
+rapid,2020,30-49,24967
+rapid,2020,18-29,19282
+rapid,2020,unknown,1347
+rapid,2021,under 18,31604
+rapid,2021,30-49,18820
+rapid,2021,50+,18440
+rapid,2021,18-29,16076
+rapid,2021,unknown,864
+rapid,2022,under 18,36962
+rapid,2022,30-49,22518
+rapid,2022,50+,20971
+rapid,2022,18-29,20561
+rapid,2022,unknown,954
+rapid,2023,under 18,51424
+rapid,2023,30-49,28207
+rapid,2023,18-29,26990
+rapid,2023,50+,26743
+rapid,2023,unknown,1079
+rapid,2024,under 18,64031
+rapid,2024,30-49,31428
+rapid,2024,18-29,31413
+rapid,2024,50+,29539
+rapid,2024,unknown,1018
+rapid,2025,under 18,77576
+rapid,2025,18-29,36556
+rapid,2025,30-49,34979
+rapid,2025,50+,33176
+rapid,2025,unknown,1071
+blitz,2014,under 18,6932
+blitz,2014,30-49,6106
+blitz,2014,18-29,5297
+blitz,2014,50+,4799
+blitz,2014,unknown,683
+blitz,2015,under 18,10557
+blitz,2015,30-49,8243
+blitz,2015,18-29,6879
+blitz,2015,50+,6732
+blitz,2015,unknown,1035
+blitz,2016,under 18,14248
+blitz,2016,30-49,10248
+blitz,2016,50+,8316
+blitz,2016,18-29,8082
+blitz,2016,unknown,1042
+blitz,2017,under 18,16839
+blitz,2017,30-49,12378
+blitz,2017,50+,9692
+blitz,2017,18-29,9406
+blitz,2017,unknown,1070
+blitz,2018,under 18,19672
+blitz,2018,30-49,12697
+blitz,2018,50+,10902
+blitz,2018,18-29,9914
+blitz,2018,unknown,826
+blitz,2019,under 18,24651
+blitz,2019,30-49,15008
+blitz,2019,50+,12664
+blitz,2019,18-29,12086
+blitz,2019,unknown,884
+blitz,2020,under 18,25792
+blitz,2020,30-49,17314
+blitz,2020,50+,15118
+blitz,2020,18-29,14768
+blitz,2020,unknown,945
+blitz,2021,under 18,18589
+blitz,2021,30-49,11877
+blitz,2021,18-29,11041
+blitz,2021,50+,9965
+blitz,2021,unknown,485
+blitz,2022,under 18,23266
+blitz,2022,18-29,14653
+blitz,2022,30-49,14492
+blitz,2022,50+,11581
+blitz,2022,unknown,603
+blitz,2023,under 18,31825
+blitz,2023,18-29,17847
+blitz,2023,30-49,16877
+blitz,2023,50+,14137
+blitz,2023,unknown,627
+blitz,2024,under 18,38847
+blitz,2024,18-29,21041
+blitz,2024,30-49,19093
+blitz,2024,50+,16201
+blitz,2024,unknown,654
+blitz,2025,under 18,47614
+blitz,2025,18-29,24755
+blitz,2025,30-49,21545
+blitz,2025,50+,18128
+blitz,2025,unknown,675

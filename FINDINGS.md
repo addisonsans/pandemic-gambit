@@ -486,6 +486,29 @@ January 2023 happened with no lockdown and no TV show.
   - FIDE's rapid and blitz rating rules over 2019–2023. More events getting rated may account for part of the rise.
   - Which federations drive the fast-chess rise. Per-country counts by quarter are in `fide_quarterly_by_fed.csv`, but only for standard so far.
 
+### F22 The board was getting younger long before the pandemic, and the kids play fast · `USE WITH CARE` (2026-12-14)
+**Source:** FIDE January lists. `fide_first_year.csv` (first rating by age, 2005–2025); `fide_active_age_by_control.csv` (`src/fide_age_by_control.py`; active players by age, per list, 2014–2025).
+- **Not a pandemic effect, a 20-year trend.** Under-18 share of first-time rated players (known age):
+  - 26% (2005) → 41% (2011) → 47% (2015) → 53% (2019) → 54% (2023) → 60% (2025)
+  - From 2014 to 2019 the share rose about 6 points, and from 2019 to 2025 about 7. The pandemic didn't bend the line.
+- **What the pandemic did change is volume.** Under-18 newcomers were flat at 14.8–16.5K a year from 2015 to 2019, then 26.9K in 2024 and 28.2K in 2025, +78% on 2019. Same direction, bigger wave.
+- **Kids drive the fast-chess rise more than anyone else, but adults sped up too.** Active players 2019 → 2025:
+
+  | | under 18 | 18+ |
+  |---|---|---|
+  | standard | 51,290 → 71,204 (+39%) | 120,157 → 139,571 (+16%) |
+  | rapid | 37,867 → 77,576 (+105%) | 60,589 → 104,711 (+73%) |
+  | blitz | 24,651 → 47,614 (+93%) | 39,758 → 64,428 (+62%) |
+
+  - Under-18s roughly doubled in rapid and blitz, against +39% in classical.
+  - Each format's growth came about half from kids: rapid 47%, blitz 48%, standard 52% of the added players.
+- **The crossover:** since 2023, more under-18s are active in rated **rapid** than in rated **classical**: 51,424 vs 50,486 in 2023, then 77,576 vs 71,204 in 2025. For adults, classical still leads (139,571 vs 104,711).
+- Under-18 share of active blitz players: 30% (2014) → 38% (2019) → 43% (2025). A steady climb, like first ratings.
+- **Caveats:**
+  - Activity year 2020 looks inflated on every list, likely FIDE relaxing inactivity flags during COVID. Don't use 2020 as a level.
+  - The rapid and blitz rating-rule question from F21 still applies.
+  - Unknown birth year is about 1–2% of players.
+
 ## Between online and in person
 
 ### F19 The online audience is young, and so are the new rated players. A link between them is not shown. · `USE WITH CARE`
