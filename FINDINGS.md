@@ -459,6 +459,21 @@ January 2023 happened with no lockdown and no TV show.
 - Any rating-based number that crosses 2024 must be converted back to the old scale first.
 - The jump in new players' median first rating (about 1290 → 1570) is the rule change, not stronger newcomers. Don't use it.
 
+### F21 Over the board, fast chess grew faster than classical; online, the mix didn't move · `USE WITH CARE` (first pass, 2026-12-14)
+**Source:** FIDE January lists, active players per list (`data/processed/fide_time_controls.csv`); Lichess time-control sample (`lichess_time_controls.csv`).
+- **Active FIDE players, 2019 → 2025 activity year** (totals, then the change):
+  - standard 173,542 → 211,925: +38,383, **+22%**
+  - rapid 99,684 → 183,358: +83,674, **+84%**
+  - blitz 65,293 → 112,717: +47,424, **+73%**
+- So the fastest *percent* growth is rapid, then blitz. Rapid also added the most players. "The rise in blitz" is real, but it belongs to a wider shift toward faster rated OTB chess, not to blitz alone.
+- **Ratio to standard:** for every 100 active standard players there were 38 blitz players in 2019 and 53 in 2025. For rapid the ratio went from 57 to 87.
+- **The pandemic hit blitz harder:** 2021 active vs 2019 was blitz −20% (51,957), rapid −14% (85,804), standard −14% (149,377). Blitz also recovered later: it passed 2019 only in 2023.
+- **Online, blitz's share stayed flat:** about 47% of Lichess games from 2015 to 2026 (F03). Online blitz grew with the whole boom but didn't gain share. The shift to faster time controls is an OTB story.
+- **Not yet checked (do before using):**
+  - FIDE's rules for rating rapid and blitz events changed over these years. Part of the growth may be more events getting *rated*, not more people playing.
+  - Which federations drive it (India, Spain, etc.)?
+  - From 2020 to 2021, how much of the rapid and blitz activity was FIDE-rated online or hybrid play? The monthly lists (`src/fide_monthly.py`, downloading 2026-12-14) will show this month by month.
+
 ## Between online and in person
 
 ### F19 The online audience is young, and so are the new rated players. A link between them is not shown. · `USE WITH CARE`
