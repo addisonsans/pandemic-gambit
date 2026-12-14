@@ -39,10 +39,12 @@ def read(kind: str, y: int, m: int) -> pd.DataFrame:
         lines = z.read(z.namelist()[0]).decode("latin-1").splitlines()
     header = lines[0]
     cols = {"id": "ID Number", "fed": "Fed", "games": "Gms", "bday": "B-day", "flag": "Flag"}
+    # Slice each field from its header to the start of the NEXT header in the file (any column, e.g. the
+    # K column after Gms), so neighbouring values never run together. Fields are left-aligned (checked).
+    import re
+    all_starts = [m.start() for m in re.finditer(r"\S+", header) if m.group() != "Number"]
     starts = {k: header.index(v) for k, v in cols.items()}
-    order = sorted(starts, key=starts.get)
-    nxt = {k: starts[order[i + 1]] if i + 1 < len(order) else None for i, k in enumerate(order)}
-    # Every field, Gms included, is left-aligned under its header (checked on the Jan 2021 list).
+    nxt = {k: next((x for x in all_starts if x > a), None) for k, a in starts.items()}
     rows = [{k: line[starts[k]:nxt[k]].strip() for k in cols} for line in lines[1:] if line.strip()]
     df = pd.DataFrame(rows)
     df["id"] = df["id"].str.split().str[0]

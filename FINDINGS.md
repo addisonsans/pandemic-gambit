@@ -459,7 +459,7 @@ January 2023 happened with no lockdown and no TV show.
 - Any rating-based number that crosses 2024 must be converted back to the old scale first.
 - The jump in new players' median first rating (about 1290 → 1570) is the rule change, not stronger newcomers. Don't use it.
 
-### F21 Over the board, fast chess grew faster than classical; online, the mix didn't move · `USE WITH CARE` (first pass, 2026-12-14)
+### F21 Over the board, fast chess grew while classical stalled; online, the mix didn't move · `USE WITH CARE` (2026-12-14)
 **Source:** FIDE January lists, active players per list (`data/processed/fide_time_controls.csv`); Lichess time-control sample (`lichess_time_controls.csv`).
 - **Active FIDE players, 2019 → 2025 activity year** (totals, then the change):
   - standard 173,542 → 211,925: +38,383, **+22%**
@@ -469,10 +469,22 @@ January 2023 happened with no lockdown and no TV show.
 - **Ratio to standard:** for every 100 active standard players there were 38 blitz players in 2019 and 53 in 2025. For rapid the ratio went from 57 to 87.
 - **The pandemic hit blitz harder:** 2021 active vs 2019 was blitz −20% (51,957), rapid −14% (85,804), standard −14% (149,377). Blitz also recovered later: it passed 2019 only in 2023.
 - **Online, blitz's share stayed flat:** about 47% of Lichess games from 2015 to 2026 (F03). Online blitz grew with the whole boom but didn't gain share. The shift to faster time controls is an OTB story.
-- **Not yet checked (do before using):**
-  - FIDE's rules for rating rapid and blitz events changed over these years. Part of the growth may be more events getting *rated*, not more people playing.
-  - Which federations drive it (India, Spain, etc.)?
-  - From 2020 to 2021, how much of the rapid and blitz activity was FIDE-rated online or hybrid play? The monthly lists (`src/fide_monthly.py`, downloading 2026-12-14) will show this month by month.
+- **Monthly lists confirm it, in rated *games* too** (`data/processed/fide_monthly.csv`, the Gms column of 60 monthly lists; games counted in the month they were rated):
+
+  | rated OTB games | 2019 | 2023 | change |
+  |---|---|---|---|
+  | standard | 3,010,068 | 2,859,023 | **−5%** |
+  | rapid | 1,684,577 | 2,288,490 | **+36%** |
+  | blitz | 1,338,974 | 1,673,099 | **+25%** |
+
+  - Share of all rated OTB games: rapid 27.9% → 33.6%, blitz 22.2% → 24.5%. By 2023 classical was still playing **fewer** rated games than in 2019, while both fast controls were well above.
+  - Same month, Dec 2019 → Dec 2023 (removes the seasonal swing): blitz players 14,550 → 17,675 (+21%), rapid 21,353 → 27,976 (+31%), standard 54,563 → 52,676 (−3%).
+- **The shutdown, month by month:** players with a rated standard game went from 54,070 (Feb 2020) to 2,843 (Apr) and 1,021 (May), a 98% drop. Rapid and blitz fell more than 99% (May 2020: 63 rapid and 37 blitz players worldwide).
+- **FIDE-rated online play is too small to matter here:** all of Q2 2020 has 5,573 rapid and 8,496 blitz games, about 2% of a normal quarter. Whatever FIDE rated online in 2020–21 can't explain the growth.
+- **When each was back at its 2019 level (same month a year earlier):** blitz from about Jul 2022 (12,157 vs 11,084 in Jul 2019), rapid from about May 2022, standard players from Jan 2023 (54,708 vs 52,047). Standard games are mixed month to month in 2023 and still 5% short for the year.
+- **Still open:**
+  - FIDE's rapid and blitz rating rules over 2019–2023. More events getting rated may account for part of the rise.
+  - Which federations drive the fast-chess rise. Per-country counts by quarter are in `fide_quarterly_by_fed.csv`, but only for standard so far.
 
 ## Between online and in person
 
