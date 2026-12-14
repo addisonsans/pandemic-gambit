@@ -469,6 +469,12 @@ January 2023 happened with no lockdown and no TV show.
 - **Ratio to standard:** for every 100 active standard players there were 38 blitz players in 2019 and 53 in 2025. For rapid the ratio went from 57 to 87.
 - **The pandemic hit blitz harder:** 2021 active vs 2019 was blitz −20% (51,957), rapid −14% (85,804), standard −14% (149,377). Blitz also recovered later: it passed 2019 only in 2023.
 - **Online, blitz's share stayed flat:** about 47% of Lichess games from 2015 to 2026 (F03). Online blitz grew with the whole boom but didn't gain share. The shift to faster time controls is an OTB story.
+- **Online blitz grew in volume, but only with everything else, and it stopped in 2021.** Lichess rated games × the sampled blitz share (Jan and Jul samples; Lichess only, games not players):
+  - 2019: 16–17M blitz games a month
+  - 2021: about 46M a month (×2.7)
+  - 2022–2026: flat to slightly down, 41–49M a month
+  - Share stayed around 47–52% throughout.
+  - So online, blitz boomed with the pandemic and then plateaued. Over the board, blitz keeps climbing every year (active players 65K in 2019, 81K in 2023, 113K in 2025) and is outgrowing classical. The ongoing rise is an OTB story.
 - **Monthly lists confirm it, in rated *games* too** (`data/processed/fide_monthly.csv`, the Gms column of 60 monthly lists; games counted in the month they were rated):
 
   | rated OTB games | 2019 | 2023 | change |
