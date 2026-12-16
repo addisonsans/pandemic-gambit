@@ -126,3 +126,6 @@ Slovakia 89%, Czechia 87%, Austria 86%. USA 71%, Germany 75%, France 78%, Spain 
 
 ## 2026-12-11 — Who led YouTube chess (Grok, branch grok/youtube-chess-leaders)
 F20 (was F18; renumbered on merge, F18 is Twitch events). Subscriber series for ~20 chess channels from Wayback (2017-2026) plus live reads. Leaders: thechesswebsite/ChessNetwork to 2018, agadmator Dec 2018 to Sep 2021, GothamChess since (9.4M now). Also checked the PogChamps 3 peak: the Feb 15 2021 peak match was xQc vs Rubius; no xQc vs MrBeast game exists in any source. Notes: `research/2026-12-11_grok_youtube-chess-leaders.md`. Data: `data/raw/youtube_chess/`.
+
+## 2026-12-12 — Free Commons B-roll stills (Grok, branch grok/broll-free-media)
+41 Wikimedia Commons stills in `media/images/` (M0201-M0243; M0231 and M0236 intentionally unused). Every new row is rights `cc` or `public-domain`, use `b-roll`, status `candidate`, added by grok. License text is in each row's `rights_notes`. Notes: `research/2026-12-12_grok_broll-free-media.md`.
